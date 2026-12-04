@@ -1,0 +1,54 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rea-image"
+version = "0.1.0"
+description = "Evidence-based image reverse engineering and model-independent prompt reconstruction."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+authors = [{ name = "REA Image contributors" }]
+keywords = ["image-analysis", "prompt-engineering", "computer-vision", "mcp", "reverse-engineering"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Developers",
+  "Intended Audience :: End Users/Desktop",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Multimedia :: Graphics",
+]
+dependencies = [
+  "numpy>=1.24,<3",
+  "opencv-python-headless>=4.8,<5",
+  "Pillow>=10.0",
+  "pydantic>=2.6,<3",
+  "mcp>=1.2,<2",
+]
+
+[project.optional-dependencies]
+knowledge = ["PyMuPDF>=1.24"]
+dev = ["pytest>=8", "PyMuPDF>=1.24"]
+
+[project.scripts]
+rea-image = "rea_image.cli:main"
+rea-image-mcp = "rea_image.mcp_server:main"
+
+[tool.setuptools.packages.find]
+include = ["rea_image*"]
+
+[tool.setuptools.package-data]
+rea_image = [
+  "knowledge/data/**/*.md",
+  "knowledge/data/**/*.json",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+filterwarnings = [
+  "ignore::DeprecationWarning",
+]

@@ -1,0 +1,178 @@
+# CLI reference
+
+```text
+rea-image [--version] <command> ...
+```
+
+All commands write progress to stderr and data to stdout. `--format json` keeps stdout valid JSON even when the command fails, so scripts can parse one envelope.
+
+## Global behaviour
+
+- Supported inputs: JPEG, MPO, PNG, WebP, TIFF, BMP, GIF, PPM and JPEG 2000.
+- Animated inputs use the first frame and say so in the metadata.
+- EXIF orientation is applied before analysis and before the reference is written.
+- GPS coordinates are never emitted; only `gps_present` is recorded.
+- Existing generated files are protected unless `--overwrite` is passed.
+- `--quiet` hides informational logs; `--verbose` adds debug logs. Both go to stderr.
+
+Exit codes:
+
+| Code | Meaning |
+| --- | --- |
+| `0` | Success |
+| `1` | Unexpected failure |
+| `2` | Input error: missing, unsupported, corrupt or too large |
+| `3` | Configuration error |
+| `4` | Provider error |
+| `5` | Output error, including overwrite protection |
+| `6` | Analysis error |
+| `130` | Interrupted |
+
+## `analyse`
+
+```powershell
+rea-image analyse image.png
+rea-image analyse image.png -o out
+rea-image analyse image.png -o out --format json
+rea-image analyse image.png --format markdown
+rea-image analyse image.png --no-vlm
+rea-image analyse image.png --vlm
+rea-image analyse image.png --semantic description.json
+rea-image analyse image.png --no-knowledge --max-side 1200
+```
+
+| Option | Default | Meaning |
+| --- | --- | --- |
+| `-o, --output DIR` | none | Write the complete artefact tree |
+| `--format` | `text` | `text`, `json` or `markdown` on stdout |
+| `--max-side` | `1600` | Long side of the RGB analysis copy |
+| `--semantic FILE` | none | JSON description supplied by an agent or person |
+| `--vlm` | off | Force a configured vision provider |
+| `--no-vlm` | off | Never call a provider |
+| `--no-knowledge` | off | Skip knowledge retrieval |
+| `--overwrite` | off | Replace existing generated files |
+| `--quiet`, `--verbose` | off | Logging level |
+
+Without `-o`, `analyse` prints a summary and the universal prompt. With `-o`, it prints the summary and the paths it wrote.
+
+## `prompt`
+
+```powershell
+rea-image prompt image.png
+rea-image prompt image.png --negative
+rea-image prompt image.png --adapt midjourney
+rea-image prompt image.png --adapt stable_diffusion
+rea-image prompt image.png --format json
+rea-image prompt image.png -o out
+```
+
+`--adapt` choices: `midjourney`, `stable_diffusion`, `flux_dalle_gemini`, `concise`. With `-o`, the full artefact tree is written so the prompt has a durable home.
+
+`--format json` returns:
+
+```json
+{
+  "ok": true,
+  "universal": "...",
+  "negative": "...",
+  "sections": {"main_subject": "...", "...": "..."},
+  "adaptations": {"midjourney": "...", "...": "..."},
+  "quality": {"score": 100, "passed": true, "issues": [], "warnings": [], "coverage": {}},
+  "output": null
+}
+```
+
+## `export`
+
+```powershell
+rea-image export image.png --format txt -o out
+rea-image export image.png --format json -o out
+rea-image export image.png --format markdown -o out
+rea-image export image.png --format html -o out
+rea-image export image.png -o out
+```
+
+Always writes the complete tree. `--format` chooses what is printed after the export:
+
+- `txt` prints the path to `image_prompt.txt`.
+- `json` prints the full analysis JSON.
+- `markdown` prints `IMAGE.md`.
+- `html` prints the path to `report.html`.
+- `summary` (default) prints the output directory.
+
+If `-o` is omitted, the directory is `<image-stem>-rea-image` next to the input.
+
+## `review` and `apply-review`
+
+```powershell
+rea-image review photo.jpg -o out
+# Fill out/review/review_answers.json
+rea-image apply-review photo.jpg -o out
+rea-image apply-review photo.jpg -o out --answers other.json
+rea-image apply-review photo.jpg -o out --no-overwrite
+```
+
+`review` writes the full dossier plus:
+
+```text
+out/review/
+├── README.md
+├── review_tasks.json       # questions, hints, required flags
+├── review_answers.json     # blank template with measured hints
+├── overview.jpg
+├── overview_grid.jpg       # normalized 3x3 grid
+└── subject_crop.jpg
+```
+
+`main_subject` and `scene_description` are required. Every other field may stay `null`. Applying answers reruns the analysis with `source="agent_review"` and rewrites the tree. `apply-review` overwrites by default because regeneration is its purpose.
+
+## `knowledge`
+
+```powershell
+rea-image knowledge --stats
+rea-image knowledge --search "soft window light portrait"
+rea-image knowledge --search "warm grade" --category color_grading --limit 3
+rea-image knowledge --ingest notes.pdf --category lighting
+rea-image knowledge --ingest notes.md --category composition
+rea-image knowledge --index
+rea-image knowledge --user-dir ./my-knowledge --stats
+```
+
+Categories used by the built-in corpus:
+
+`photography`, `lighting`, `composition`, `camera`, `color_grading`, `image_quality`, `prompt_examples`.
+
+Custom categories are allowed for user documents. PDF ingestion requires PyMuPDF.
+
+## `mcp`
+
+```powershell
+rea-image mcp
+```
+
+Runs the MCP server over stdio. Equivalent entry points:
+
+```powershell
+rea-image-mcp
+python -m rea_image.mcp_server
+```
+
+## Environment
+
+```dotenv
+REA_IMAGE_ANALYSIS_MAX_SIDE=1600
+REA_IMAGE_CACHE_DIR=
+REA_IMAGE_KNOWLEDGE_DIR=
+REA_IMAGE_VLM=off            # off | on | auto
+REA_IMAGE_VLM_PROVIDER=openai
+REA_IMAGE_VLM_BASE_URL=https://api.openai.com/v1
+REA_IMAGE_VLM_API_KEY=
+REA_IMAGE_VLM_MODEL=gpt-4o-mini
+REA_IMAGE_VLM_TIMEOUT=120
+REA_IMAGE_VLM_MAX_TOKENS=4000
+REA_IMAGE_VLM_MAX_SIDE=1600
+GEMINI_API_KEY=
+REA_IMAGE_GEMINI_MODEL=gemini-2.0-flash
+```
+
+A local `.env` in the working directory is loaded without overriding already-set environment variables.

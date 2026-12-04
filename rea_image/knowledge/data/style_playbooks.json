@@ -1,0 +1,85 @@
+{
+  "default": {
+    "terms": ["photographic", "natural perspective", "controlled lighting", "physically plausible materials"],
+    "pitfalls": ["generic glossy AI finish", "invented props", "floating objects", "over-smoothing"],
+    "negative": ["extra objects", "invented text", "watermark", "oversaturated colours", "plastic surfaces", "HDR halos", "warped geometry"]
+  },
+  "portrait photography": {
+    "terms": ["portrait photograph", "natural skin texture", "catchlights", "subject separation", "environmental context"],
+    "lighting": ["soft key from the lit side", "open shadow-side fill", "subtle rim separation when visible"],
+    "pitfalls": ["identity drift", "plastic skin", "changed eye colour", "altered face shape", "extra fingers"],
+    "negative": ["different person", "beauty-filter skin", "smooth plastic face", "altered facial proportions", "extra fingers", "changed eye colour", "distorted ears", "invented jewellery"]
+  },
+  "commercial / product photography": {
+    "terms": ["commercial product photograph", "controlled set", "precise silhouette", "clean edge definition", "material-accurate finish"],
+    "lighting": ["large soft source", "controlled shadow edge", "fill card on the shadow side"],
+    "pitfalls": ["changed packaging proportions", "invented label text", "wrong reflection", "floating product", "impossible shadow"],
+    "negative": ["changed product proportions", "invented logo", "garbled label text", "extra product", "floating object", "wrong shadow direction", "messy background"]
+  },
+  "editorial photography": {
+    "terms": ["editorial photograph", "deliberate styling", "strong subject separation", "considered colour palette"],
+    "lighting": ["directional key", "controlled contrast", "selective fill"],
+    "pitfalls": ["fashion-magazine clichés that are not in the frame", "invented wardrobe", "changed styling"],
+    "negative": ["invented clothing", "extra accessories", "different styling", "changed background set", "fake film border"]
+  },
+  "fashion photography": {
+    "terms": ["fashion photograph", "styled wardrobe", "confident stance", "clean subject read"],
+    "lighting": ["shaped key light", "shadow-side fill", "rim or background separation when visible"],
+    "pitfalls": ["altered garment cut", "invented fabric pattern", "changed pose", "extra limbs"],
+    "negative": ["changed garment design", "invented pattern", "different pose", "extra limbs", "distorted hands", "duplicated subject"]
+  },
+  "cinematic still": {
+    "terms": ["cinematic still", "motivated lighting", "controlled contrast", "filmic tonal rolloff", "production-design detail"],
+    "lighting": ["motivated practical source", "directional key", "deep shadow with retained detail"],
+    "pitfalls": ["anamorphic flares that are not present", "blockbuster colour grade", "invented set dressing", "letterboxing not in the source"],
+    "negative": ["invented lens flare", "extra letterbox bars", "blockbuster teal-orange grade unless measured", "added smoke", "extra characters", "changed aspect ratio"]
+  },
+  "architectural photography": {
+    "terms": ["architectural photograph", "vertical alignment", "structured geometry", "material palette", "deep focus"],
+    "lighting": ["directional daylight or architectural lighting", "shadow geometry", "material highlight control"],
+    "pitfalls": ["bent verticals", "invented building details", "impossible perspective", "over-corrected lines"],
+    "negative": ["bent verticals", "warped building", "impossible perspective", "invented windows", "extra structures", "tilt-shift miniature effect"]
+  },
+  "landscape photography": {
+    "terms": ["landscape photograph", "atmospheric depth", "natural colour", "deep focus", "environmental scale"],
+    "lighting": ["directional natural light", "atmospheric haze", "sky-to-ground balance"],
+    "pitfalls": ["invented mountains", "fantasy sky", "over-saturated sunset", "HDR halos"],
+    "negative": ["invented landmarks", "fantasy sky", "extra sun", "over-saturated sunset", "HDR halos", "tilt-shift effect"]
+  },
+  "lifestyle photography": {
+    "terms": ["lifestyle photograph", "candid natural moment", "environmental context", "natural colour"],
+    "lighting": ["window light or open shade", "soft ambient fill"],
+    "pitfalls": ["posed stock-photo smiles", "invented props", "changed room"],
+    "negative": ["stock-photo pose", "fake smile", "invented props", "different room", "over-staged scene"]
+  },
+  "documentary photography": {
+    "terms": ["documentary photograph", "observed moment", "natural colour", "environmental honesty"],
+    "lighting": ["available light", "unmanipulated contrast"],
+    "pitfalls": ["cinematic colour grade", "invented narrative details", "posed expressions"],
+    "negative": ["cinematic grade", "invented people", "posed expression", "added dramatic lighting", "changed environment"]
+  },
+  "minimalist photography": {
+    "terms": ["minimalist photograph", "generous negative space", "restrained palette", "precise placement", "clean surfaces"],
+    "lighting": ["soft directional light", "gentle shadow", "high tonal control"],
+    "pitfalls": ["added texture", "extra objects", "busy background", "over-saturated accent"],
+    "negative": ["extra objects", "busy background", "added texture", "oversaturated colours", "cluttered composition"]
+  },
+  "food photography": {
+    "terms": ["food photograph", "fresh surface detail", "natural texture", "appetising highlight", "table setting"],
+    "lighting": ["window-style side light", "soft shadow", "subtle backlight on edges"],
+    "pitfalls": ["plastic food", "invented garnish", "wrong plate", "over-glossy sauce"],
+    "negative": ["plastic food", "invented garnish", "extra dishes", "over-glossy sauce", "changed plate", "messy crumbs not in reference"]
+  },
+  "still-life photography": {
+    "terms": ["still-life photograph", "arranged objects", "material contrast", "controlled background", "careful negative space"],
+    "lighting": ["soft directional light", "controlled shadow", "subtle fill"],
+    "pitfalls": ["invented objects", "changed arrangement", "impossible shadows"],
+    "negative": ["extra objects", "changed arrangement", "impossible shadow", "invented flowers", "floating objects"]
+  },
+  "beauty / editorial photography": {
+    "terms": ["beauty editorial photograph", "skin texture", "precise makeup detail", "clean highlight control"],
+    "lighting": ["large beauty dish or softbox", "controlled fill", "specular highlight shaping"],
+    "pitfalls": ["airbrushed skin", "changed makeup", "altered features"],
+    "negative": ["airbrushed skin", "changed makeup", "altered facial features", "plastic skin", "overexposed highlights"]
+  }
+}
