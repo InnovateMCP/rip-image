@@ -11,8 +11,8 @@ This document records the repository identity, keyword research, competitor posi
   - Matches the Python package (`rea-image`), console scripts (`rea-image`, `rea-image-mcp`), and MCP server name (`FastMCP("rea-image")`).
   - Short, memorable, lowercase, easy to type.
   - Alternative if you want `mcp` in the repo slug: `rea-image-mcp`. (`rea-image` is cleaner because it is both a standalone Python CLI and an MCP server.)
-- **GitHub About Description (157 chars, fits comfortably under GitHub's limit):**
-  > MCP server and CLI for evidence-based image reverse engineering—measures pixels & EXIF locally and generates model-independent reconstruction prompts.
+- **GitHub About Description (144 chars, fits comfortably under GitHub's limit):**
+  > MCP server and CLI that measures image colors, lighting, camera, and quality locally and writes clear prompts to recreate them—no API key required.
 - **Website URL:** Leave blank (none exists yet; do not invent a URL).
 - **GitHub Topics (recommended 12–15 topics):**
   `mcp`, `model-context-protocol`, `mcp-server`, `image-analysis`, `computer-vision`, `reverse-engineering`, `prompt-engineering`, `image-to-prompt`, `exif`, `opencv`, `python`, `fastmcp`, `ai-tools`, `claude-desktop`, `cursor`
