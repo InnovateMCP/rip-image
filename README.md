@@ -30,19 +30,36 @@ When you ask a normal AI chatbot to describe a photo or write a prompt, it guess
 
 ---
 
-## Visual example
+## Examples (3 real outputs)
 
-Here is a real output generated from [`tests/fixtures/still_life.png`](tests/fixtures/still_life.png):
+Every example below includes the input image, measured stats, generated prompt, and full report (`IMAGE.md`, `analysis.json`, `report.html`, `evidence/`).
 
-![Measured summary and dominant color palette from still_life.png](docs/screenshots/still-life-measurements.png)
+### 1. Still Life (`3:4` portrait)
+- **Measured:** `1200 × 1600 px`, `still-life` / `commercial` (`0.95` symmetry), backlit (`5.75:1`), `100/100` prompt score.
+- **Files:** [`IMAGE.md`](docs/examples/still-life/IMAGE.md) · [`image_prompt.txt`](docs/examples/still-life/image_prompt.txt) · [`analysis.json`](docs/examples/still-life/analysis.json)
 
+![Still life measurement summary and color palette](docs/screenshots/still-life-measurements.png)
+
+### 2. Brutalist Architecture (`43:24` landscape)
+- **Measured:** `1376 × 768 px`, `architectural photography` (`0.89` symmetry), high-contrast sunlight (`11.63:1`), `very sharp`, `100/100` prompt score.
+- **Files:** [`IMAGE.md`](docs/examples/architecture/IMAGE.md) · [`image_prompt.txt`](docs/examples/architecture/image_prompt.txt) · [`analysis.json`](docs/examples/architecture/analysis.json)
+
+![Architectural colonnade measurement summary and color palette](docs/screenshots/architecture-measurements.png)
+
+### 3. Minimalist Product (`3:4` portrait)
+- **Measured:** `896 × 1200 px`, `commercial / product photography`, matte-black kettle occupying `23.9%` of the frame with generous off-white space, `100/100` prompt score.
+- **Files:** [`IMAGE.md`](docs/examples/minimalist-product/IMAGE.md) · [`image_prompt.txt`](docs/examples/minimalist-product/image_prompt.txt) · [`analysis.json`](docs/examples/minimalist-product/analysis.json)
+
+![Minimalist product measurement summary and color palette](docs/screenshots/product-measurements.png)
+
+### Offline review grid (`rea-image review`)
 When running offline without an API key, `rea-image review` also creates a 3×3 grid and a close-up crop of the main subject so you or your AI assistant can inspect it easily:
 
 | 3×3 Grid (`overview_grid.jpg`) | Subject Crop (`subject_crop.jpg`) |
 | --- | --- |
 | <img src="docs/screenshots/still-life-review-grid.jpg" alt="Normalized 3x3 composition grid overlay" width="300"> | <img src="docs/screenshots/still-life-subject-crop.jpg" alt="Cropped main subject image" width="220"> |
 
-See the full captured outputs in [`docs/demonstrations/mcp-tools-demo.md`](docs/demonstrations/mcp-tools-demo.md), [`docs/demonstrations/cli-demo.md`](docs/demonstrations/cli-demo.md), and [`docs/examples/still-life/IMAGE.md`](docs/examples/still-life/IMAGE.md).
+Live captured terminal & MCP tool runs: [`docs/demonstrations/mcp-tools-demo.md`](docs/demonstrations/mcp-tools-demo.md) and [`docs/demonstrations/cli-demo.md`](docs/demonstrations/cli-demo.md).
 
 ---
 

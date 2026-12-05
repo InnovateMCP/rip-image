@@ -1,0 +1,79 @@
+{
+  "module": "background",
+  "source": {
+    "filename": "input.jpg",
+    "sha256": "ac775493e908ee5953d2abfb8f5ce31afc1af358b9557cdfe87f8ccbdcf24913",
+    "width": 896,
+    "height": 1200
+  },
+  "generated_at": "2026-12-05T04:53:30.571626+00:00",
+  "count": 5,
+  "categories": {
+    "observed": 1,
+    "inferred": 4,
+    "uncertain": 0
+  },
+  "evidence": [
+    {
+      "claim": "Background palette: light grey #dbd6cc, light grey #d4cdc3, light grey #e1ddd5",
+      "value": [
+        {
+          "hex": "#dbd6cc",
+          "name": "light grey",
+          "share": 0.3279
+        },
+        {
+          "hex": "#d4cdc3",
+          "name": "light grey",
+          "share": 0.281
+        },
+        {
+          "hex": "#e1ddd5",
+          "name": "light grey",
+          "share": 0.2547
+        }
+      ],
+      "category": "observed",
+      "confidence": 0.8,
+      "source": "k-means over background pixels",
+      "module": "background",
+      "detail": ""
+    },
+    {
+      "claim": "Background texture: smooth, low-detail background; moderate background detail",
+      "value": "smooth, low-detail background",
+      "category": "inferred",
+      "confidence": 0.62,
+      "source": "background edge energy",
+      "module": "background",
+      "detail": ""
+    },
+    {
+      "claim": "Background depth: background slightly softer than the subject (background/subject sharpness ratio 0.52)",
+      "value": 0.523,
+      "category": "inferred",
+      "confidence": 0.65,
+      "source": "foreground/background edge energy",
+      "module": "background",
+      "detail": ""
+    },
+    {
+      "claim": "Subject/background separation: strong tonal or colour separation from the subject",
+      "value": 0.69,
+      "category": "inferred",
+      "confidence": 0.6,
+      "source": "Lab colour distance + luminance difference",
+      "module": "background",
+      "detail": ""
+    },
+    {
+      "claim": "Background gradient: even, flat background tone",
+      "value": "even, flat background tone",
+      "category": "inferred",
+      "confidence": 0.55,
+      "source": "quadrant luminance",
+      "module": "background",
+      "detail": ""
+    }
+  ]
+}

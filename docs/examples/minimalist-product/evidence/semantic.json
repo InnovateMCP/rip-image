@@ -1,0 +1,149 @@
+{
+  "module": "semantic",
+  "source": {
+    "filename": "input.jpg",
+    "sha256": "ac775493e908ee5953d2abfb8f5ce31afc1af358b9557cdfe87f8ccbdcf24913",
+    "width": 896,
+    "height": 1200
+  },
+  "generated_at": "2026-12-05T04:53:30.576663+00:00",
+  "count": 14,
+  "categories": {
+    "observed": 0,
+    "inferred": 14,
+    "uncertain": 0
+  },
+  "evidence": [
+    {
+      "claim": "Semantic reader described main subject",
+      "value": "a matte-black gooseneck pour-over coffee kettle resting on a pale limestone block",
+      "category": "inferred",
+      "confidence": 0.78,
+      "source": "agent",
+      "module": "semantic",
+      "detail": "Description supplied by a vision model or the reviewing agent; it is not a pixel measurement."
+    },
+    {
+      "claim": "Semantic reader described subject appearance",
+      "value": "conical matte-black body, round flat lid with small knob, slender curved gooseneck spout on the left, angled handle on the right",
+      "category": "inferred",
+      "confidence": 0.78,
+      "source": "agent",
+      "module": "semantic",
+      "detail": "Description supplied by a vision model or the reviewing agent; it is not a pixel measurement."
+    },
+    {
+      "claim": "Semantic reader described subject pose",
+      "value": "upright on the stone plinth, viewed straight-on in side profile",
+      "category": "inferred",
+      "confidence": 0.78,
+      "source": "agent",
+      "module": "semantic",
+      "detail": "Description supplied by a vision model or the reviewing agent; it is not a pixel measurement."
+    },
+    {
+      "claim": "Semantic reader described scene description",
+      "value": "a minimalist studio tabletop with a smooth warm off-white plaster backdrop and a pale travertine/limestone block",
+      "category": "inferred",
+      "confidence": 0.78,
+      "source": "agent",
+      "module": "semantic",
+      "detail": "Description supplied by a vision model or the reviewing agent; it is not a pixel measurement."
+    },
+    {
+      "claim": "Semantic reader described materials and textures",
+      "value": "powder-coated matte black metal, honed porous limestone, lightly textured warm plaster",
+      "category": "inferred",
+      "confidence": 0.78,
+      "source": "agent",
+      "module": "semantic",
+      "detail": "Description supplied by a vision model or the reviewing agent; it is not a pixel measurement."
+    },
+    {
+      "claim": "Semantic reader described photography style",
+      "value": "commercial / product photography",
+      "category": "inferred",
+      "confidence": 0.78,
+      "source": "agent",
+      "module": "semantic",
+      "detail": "Description supplied by a vision model or the reviewing agent; it is not a pixel measurement."
+    },
+    {
+      "claim": "Semantic reader described lighting direction",
+      "value": "soft directional light from camera left",
+      "category": "inferred",
+      "confidence": 0.78,
+      "source": "agent",
+      "module": "semantic",
+      "detail": "Description supplied by a vision model or the reviewing agent; it is not a pixel measurement."
+    },
+    {
+      "claim": "Semantic reader described lighting quality",
+      "value": "soft, warm-neutral diffused light with gentle falloff and a soft shadow extending to the right",
+      "category": "inferred",
+      "confidence": 0.78,
+      "source": "agent",
+      "module": "semantic",
+      "detail": "Description supplied by a vision model or the reviewing agent; it is not a pixel measurement."
+    },
+    {
+      "claim": "Semantic reader described camera angle",
+      "value": "table-height straight-on eye level with the kettle",
+      "category": "inferred",
+      "confidence": 0.78,
+      "source": "agent",
+      "module": "semantic",
+      "detail": "Description supplied by a vision model or the reviewing agent; it is not a pixel measurement."
+    },
+    {
+      "claim": "Semantic reader described lens appearance",
+      "value": "normal-to-short-telephoto commercial perspective with clean straight edges",
+      "category": "inferred",
+      "confidence": 0.78,
+      "source": "agent",
+      "module": "semantic",
+      "detail": "Description supplied by a vision model or the reviewing agent; it is not a pixel measurement."
+    },
+    {
+      "claim": "Semantic reader described depth of field",
+      "value": "kettle and front stone edge crisp, plaster background subtly softer",
+      "category": "inferred",
+      "confidence": 0.78,
+      "source": "agent",
+      "module": "semantic",
+      "detail": "Description supplied by a vision model or the reviewing agent; it is not a pixel measurement."
+    },
+    {
+      "claim": "Semantic reader described colour notes",
+      "value": "restrained warm neutral palette of cream plaster, pale beige stone, and deep matte black",
+      "category": "inferred",
+      "confidence": 0.78,
+      "source": "agent",
+      "module": "semantic",
+      "detail": "Description supplied by a vision model or the reviewing agent; it is not a pixel measurement."
+    },
+    {
+      "claim": "Semantic reader described mood",
+      "value": "calm, minimalist, refined",
+      "category": "inferred",
+      "confidence": 0.78,
+      "source": "agent",
+      "module": "semantic",
+      "detail": "Description supplied by a vision model or the reviewing agent; it is not a pixel measurement."
+    },
+    {
+      "claim": "Semantic reader supplied a normalized subject box",
+      "value": [
+        0.35,
+        0.52,
+        0.55,
+        0.31
+      ],
+      "category": "inferred",
+      "confidence": 0.78,
+      "source": "agent",
+      "module": "semantic",
+      "detail": ""
+    }
+  ]
+}

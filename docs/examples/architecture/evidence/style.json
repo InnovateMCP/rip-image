@@ -1,0 +1,48 @@
+{
+  "module": "style",
+  "source": {
+    "filename": "input.jpg",
+    "sha256": "922160bdd63f3e22c828ec9c118d1d23fa5162bda73eb3c4af2eed5af9ea724c",
+    "width": 1376,
+    "height": 768
+  },
+  "generated_at": "2026-12-05T04:53:28.215259+00:00",
+  "count": 3,
+  "categories": {
+    "observed": 1,
+    "inferred": 2,
+    "uncertain": 0
+  },
+  "evidence": [
+    {
+      "claim": "Photographic style reads as architectural photography (confidence 78%)",
+      "value": "architectural photography",
+      "category": "observed",
+      "confidence": 0.8,
+      "source": "semantic reader + composition/lighting/colour cues",
+      "module": "style",
+      "detail": ""
+    },
+    {
+      "claim": "Style cues: strong symmetry and structured lines, semantic reader: architectural photography",
+      "value": [
+        "strong symmetry and structured lines",
+        "semantic reader: architectural photography"
+      ],
+      "category": "inferred",
+      "confidence": 0.55,
+      "source": "measured cues",
+      "module": "style",
+      "detail": ""
+    },
+    {
+      "claim": "Mood reads as monumental, calm, geometric",
+      "value": "monumental, calm, geometric",
+      "category": "inferred",
+      "confidence": 0.45,
+      "source": "tone, saturation and lighting",
+      "module": "style",
+      "detail": ""
+    }
+  ]
+}

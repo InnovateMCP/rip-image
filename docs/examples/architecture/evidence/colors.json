@@ -1,0 +1,74 @@
+{
+  "module": "colors",
+  "source": {
+    "filename": "input.jpg",
+    "sha256": "922160bdd63f3e22c828ec9c118d1d23fa5162bda73eb3c4af2eed5af9ea724c",
+    "width": 1376,
+    "height": 768
+  },
+  "generated_at": "2026-12-05T04:53:28.215259+00:00",
+  "count": 4,
+  "categories": {
+    "observed": 2,
+    "inferred": 2,
+    "uncertain": 0
+  },
+  "evidence": [
+    {
+      "claim": "Dominant palette: tan #a38562 (26%), tan #be9e7a (20%), charcoal #2c2d26 (16%)",
+      "value": [
+        {
+          "hex": "#a38562",
+          "name": "tan",
+          "share": 0.2611
+        },
+        {
+          "hex": "#be9e7a",
+          "name": "tan",
+          "share": 0.2017
+        },
+        {
+          "hex": "#2c2d26",
+          "name": "charcoal",
+          "share": 0.1559
+        }
+      ],
+      "category": "observed",
+      "confidence": 0.86,
+      "source": "k-means colour clustering",
+      "module": "colors",
+      "detail": ""
+    },
+    {
+      "claim": "Mean saturation 0.33, contrast 0.20, brightness 0.50",
+      "value": {
+        "saturation": 0.332,
+        "contrast": 0.199,
+        "brightness": 0.5
+      },
+      "category": "observed",
+      "confidence": 0.9,
+      "source": "pixel_measurement",
+      "module": "colors",
+      "detail": ""
+    },
+    {
+      "claim": "Apparent colour temperature is neutral (roughly 6400 K, inferred from neutral pixels); white balance reads as near-neutral",
+      "value": 6400,
+      "category": "inferred",
+      "confidence": 0.58,
+      "source": "neutral-pixel estimate",
+      "module": "colors",
+      "detail": ""
+    },
+    {
+      "claim": "Colour grade reads as natural grade close to source colours; tonal distribution is balanced tonal range",
+      "value": "natural grade close to source colours",
+      "category": "inferred",
+      "confidence": 0.63,
+      "source": "heuristic from saturation, black level, tint and contrast",
+      "module": "colors",
+      "detail": ""
+    }
+  ]
+}

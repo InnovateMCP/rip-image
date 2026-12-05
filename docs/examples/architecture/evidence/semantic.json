@@ -1,0 +1,149 @@
+{
+  "module": "semantic",
+  "source": {
+    "filename": "input.jpg",
+    "sha256": "922160bdd63f3e22c828ec9c118d1d23fa5162bda73eb3c4af2eed5af9ea724c",
+    "width": 1376,
+    "height": 768
+  },
+  "generated_at": "2026-12-05T04:53:28.215259+00:00",
+  "count": 14,
+  "categories": {
+    "observed": 0,
+    "inferred": 14,
+    "uncertain": 0
+  },
+  "evidence": [
+    {
+      "claim": "Semantic reader described main subject",
+      "value": "a symmetrical board-formed brutalist concrete colonnade receding in one-point perspective",
+      "category": "inferred",
+      "confidence": 0.78,
+      "source": "agent",
+      "module": "semantic",
+      "detail": "Description supplied by a vision model or the reviewing agent; it is not a pixel measurement."
+    },
+    {
+      "claim": "Semantic reader described subject appearance",
+      "value": "tall rectangular concrete pillars and overhead crossbeams with horizontal formwork lines and small tie holes",
+      "category": "inferred",
+      "confidence": 0.78,
+      "source": "agent",
+      "module": "semantic",
+      "detail": "Description supplied by a vision model or the reviewing agent; it is not a pixel measurement."
+    },
+    {
+      "claim": "Semantic reader described subject pose",
+      "value": "aligned straight along a central walkway toward a distant dark doorway",
+      "category": "inferred",
+      "confidence": 0.78,
+      "source": "agent",
+      "module": "semantic",
+      "detail": "Description supplied by a vision model or the reviewing agent; it is not a pixel measurement."
+    },
+    {
+      "claim": "Semantic reader described scene description",
+      "value": "an outdoor architectural courtyard under a clear deep blue sky with warm sunlight and crisp geometric shadows",
+      "category": "inferred",
+      "confidence": 0.78,
+      "source": "agent",
+      "module": "semantic",
+      "detail": "Description supplied by a vision model or the reviewing agent; it is not a pixel measurement."
+    },
+    {
+      "claim": "Semantic reader described materials and textures",
+      "value": "rough board-formed concrete, honed pale travertine stone tiles",
+      "category": "inferred",
+      "confidence": 0.78,
+      "source": "agent",
+      "module": "semantic",
+      "detail": "Description supplied by a vision model or the reviewing agent; it is not a pixel measurement."
+    },
+    {
+      "claim": "Semantic reader described photography style",
+      "value": "architectural photography",
+      "category": "inferred",
+      "confidence": 0.78,
+      "source": "agent",
+      "module": "semantic",
+      "detail": "Description supplied by a vision model or the reviewing agent; it is not a pixel measurement."
+    },
+    {
+      "claim": "Semantic reader described lighting direction",
+      "value": "hard directional sunlight from camera right",
+      "category": "inferred",
+      "confidence": 0.78,
+      "source": "agent",
+      "module": "semantic",
+      "detail": "Description supplied by a vision model or the reviewing agent; it is not a pixel measurement."
+    },
+    {
+      "claim": "Semantic reader described lighting quality",
+      "value": "warm, crisp sunlight casting sharp diagonal shadows across the walkway",
+      "category": "inferred",
+      "confidence": 0.78,
+      "source": "agent",
+      "module": "semantic",
+      "detail": "Description supplied by a vision model or the reviewing agent; it is not a pixel measurement."
+    },
+    {
+      "claim": "Semantic reader described camera angle",
+      "value": "eye-level straight-on one-point perspective centred in the corridor",
+      "category": "inferred",
+      "confidence": 0.78,
+      "source": "agent",
+      "module": "semantic",
+      "detail": "Description supplied by a vision model or the reviewing agent; it is not a pixel measurement."
+    },
+    {
+      "claim": "Semantic reader described lens appearance",
+      "value": "normal-to-wide architectural perspective with deep focus and straight verticals",
+      "category": "inferred",
+      "confidence": 0.78,
+      "source": "agent",
+      "module": "semantic",
+      "detail": "Description supplied by a vision model or the reviewing agent; it is not a pixel measurement."
+    },
+    {
+      "claim": "Semantic reader described depth of field",
+      "value": "deep focus throughout from foreground pillars to the far end",
+      "category": "inferred",
+      "confidence": 0.78,
+      "source": "agent",
+      "module": "semantic",
+      "detail": "Description supplied by a vision model or the reviewing agent; it is not a pixel measurement."
+    },
+    {
+      "claim": "Semantic reader described colour notes",
+      "value": "warm beige stone and sunlit concrete contrasted against cool shadow faces and deep blue sky",
+      "category": "inferred",
+      "confidence": 0.78,
+      "source": "agent",
+      "module": "semantic",
+      "detail": "Description supplied by a vision model or the reviewing agent; it is not a pixel measurement."
+    },
+    {
+      "claim": "Semantic reader described mood",
+      "value": "monumental, calm, geometric",
+      "category": "inferred",
+      "confidence": 0.78,
+      "source": "agent",
+      "module": "semantic",
+      "detail": "Description supplied by a vision model or the reviewing agent; it is not a pixel measurement."
+    },
+    {
+      "claim": "Semantic reader supplied a normalized subject box",
+      "value": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "category": "inferred",
+      "confidence": 0.78,
+      "source": "agent",
+      "module": "semantic",
+      "detail": ""
+    }
+  ]
+}

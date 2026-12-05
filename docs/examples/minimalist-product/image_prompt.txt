@@ -1,0 +1,31 @@
+A commercial product photograph of a matte-black gooseneck pour-over coffee kettle resting on a pale limestone block with photographic, natural perspective, controlled lighting.
+
+Conical matte-black body, round flat lid with small knob, slender curved gooseneck spout on the left, angled handle on the right. Upright on the stone plinth, viewed straight-on in side profile. The kettle sits near the right-lower quadrant on a sharp-edged stone block, leaving generous empty wall space above and to the left. Preserve the subject's exact visible proportions, features, pose and material character from the reference; do not substitute a different person or object.
+
+Place the subject in the right third, about 38% from the right edge and in the lower third, about 68% from the top edge. The subject occupies approximately 24% of the frame area, matching the reference scale. Use medium-close framing. Keep the subject fully inside the frame.
+
+Compose for a portrait frame at 3:4. Subject on a rule-of-thirds intersection. Symmetry reads as strong bilateral symmetry with a score of 0.93. Keep roughly 47% of the frame as quiet negative space. Visual balance: visually heavier on the right, offset by quieter space on the left. Horizon placement: low in the frame (about 84% from the top), suggesting an upward camera tilt. Subject and background partly separated.
+
+Camera angle: table-height straight-on eye level with the kettle. Camera below the subject. Horizon roll is about 0.0 degrees.
+
+Apparent lens character: apparent wide-angle perspective (inferred); apparent wide-angle field of view; strong converging perspective; visible perspective convergence; verticals lean toward a vanishing point. Visible lens behaviour: normal-to-short-telephoto commercial perspective with clean straight edges. Depth of field: moderate depth of field. Sharpest detail sits above the subject centre. Do not force a specific focal length; preserve the apparent perspective and depth-of-field behaviour.
+
+Key light comes soft directional light from camera left. Lighting pattern reads as backlit / rim-lit composition. Lit-to-shadow ratio is about 149.76:1, approximately 7.2 stops. Soft, warm-neutral diffused light with gentle falloff and a soft shadow extending to the right. Minimal fill; deep shadows with strong separation. Ambient level: low ambient fill; deep shadows. Visible or implied sources: large soft diffused window light from camera left. Apparent light colour: neutral, around 6200 K as an estimate.
+
+Shadows fall toward the upper right. Shadow character: subject-side shadows; edge detail is hard to separate from the bright background; not measurable against a bright background. Highlight clipping is 0.0% and shadow clipping is 0.2%. Highlights retain detail without significant clipping. Reflections: a few small specular highlights.
+
+A minimalist studio tabletop with a smooth warm off-white plaster backdrop and a pale travertine/limestone block. Background palette: light grey #dbd6cc, light grey #d4cdc3, light grey #e1ddd5. Background texture: smooth, low-detail background. Background complexity: moderate background detail. Background depth: background slightly softer than the subject. Background gradient: even, flat background tone. Subject-to-background separation: strong tonal or colour separation from the subject. Visible secondary elements in the background: smooth warm off-white plaster wall, pale stone block.
+
+Dominant palette light grey #ddd8cf at about 60%, light grey #cfc8bd at about 22%, muted tan #b8a790 at about 11%; secondary near-black #10100c, dark grey #4a4a46, grey #827c73. Colour temperature reads as neutral; white balance appears near-neutral. Tonal tint: neutral shadows and neutral highlights.
+
+Apply a muted, low-saturation grade. Use muted colour with moderate contrast. High-key / bright overall. Black point 3 and white point 90 on a 0 to 100 lightness scale. Keep the grade consistent across the whole frame; do not introduce a different LUT or a split tone that is not measured.
+
+Powder-coated matte black metal, honed porous limestone, lightly textured warm plaster. Preserve the visible surface response of every material: skin, fabric weave, metal, glass, stone, wood, food or packaging as applicable. Materials must react plausibly to the measured light direction, with highlights and micro-texture matching the reference rather than a generic glossy finish.
+
+Depth of field reads as moderate depth of field. Focus plane: sharpest detail sits above the subject centre. Background slightly softer than the subject. Approximately 7% of the frame is in the sharp focus band. Preserve the amount and distribution of background blur; do not add artificial bokeh or sharpen the background beyond the reference.
+
+Image quality: sharp. Noise and grain: very low noise; clean, smooth tonal areas. Compression character: no significant compression artifacts. Dynamic range: 0.87 across the measured lightness range. Overall quality target: high visual quality. Match the reference's level of detail; do not add artificial sharpening, denoising, HDR glow or a painterly finish.
+
+Use a 3:4 portrait aspect ratio. Reference dimensions are 896 by 1200 pixels. Keep the original framing and do not add letterboxing or extra borders.
+
+Use the reference image as the authoritative source for subject identity, pose, placement, scale, crop, lighting direction, background layout, colour palette and grade. Preserve the visual hierarchy and the relative positions and sizes of all objects. Do not add, remove, duplicate or substitute objects, people, text, logos or scenery. Do not change the framing, camera angle or aspect ratio. If a property is not specified above, follow the reference rather than inventing detail. Render a single photographic image, not a collage, illustration, UI mock-up, contact sheet or text overlay.

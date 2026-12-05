@@ -1,0 +1,1404 @@
+{
+  "schema_version": "1.0",
+  "created_at": "2026-12-05T04:53:30.544833+00:00",
+  "source": {
+    "filename": "input.jpg",
+    "path": null,
+    "sha256": "ac775493e908ee5953d2abfb8f5ce31afc1af358b9557cdfe87f8ccbdcf24913",
+    "format": "JPEG",
+    "width": 896,
+    "height": 1200,
+    "analysis_width": 896,
+    "analysis_height": 1200,
+    "file_size_bytes": 560606
+  },
+  "metadata": {
+    "file_name": "input.jpg",
+    "extension": ".jpg",
+    "file_size_bytes": 560606,
+    "format": "JPEG",
+    "mode": "RGB",
+    "width": 896,
+    "height": 1200,
+    "megapixels": 1.08,
+    "aspect_ratio": "3:4",
+    "aspect_decimal": 0.7467,
+    "orientation": "portrait",
+    "orientation_tag": null,
+    "dpi_x": 300.0,
+    "dpi_y": 300.0,
+    "has_alpha": false,
+    "is_animated": false,
+    "frame_count": 1,
+    "bit_depth": 8,
+    "icc_profile_present": false,
+    "exif_present": false,
+    "gps_present": false,
+    "gps_redacted": true,
+    "exif": {
+      "make": null,
+      "model": null,
+      "lens": null,
+      "focal_length_mm": null,
+      "focal_length_35mm": null,
+      "f_number": null,
+      "exposure_time": null,
+      "iso": null,
+      "datetime_original": null,
+      "software": null,
+      "flash": null,
+      "white_balance": null,
+      "color_space": null,
+      "orientation_tag": null
+    },
+    "exif_orientation": "normal",
+    "orientation_transposed": false,
+    "analysis_width": 896,
+    "analysis_height": 1200,
+    "warnings": []
+  },
+  "subject": {
+    "primary_box": [
+      0.35,
+      0.52,
+      0.55,
+      0.31
+    ],
+    "box_pixels": [
+      313,
+      624,
+      492,
+      372
+    ],
+    "area_share": 0.239,
+    "center": [
+      0.625,
+      0.675
+    ],
+    "placement": "lower right",
+    "isolation": 0.7238,
+    "mask_available": true,
+    "subject_sharpness_ratio": 1.911,
+    "color_contrast": 0.6905,
+    "secondary_regions": [],
+    "face_count": 0,
+    "face_boxes": [],
+    "semantic_kind": null,
+    "notes": "",
+    "box_source": "semantic reader"
+  },
+  "composition": {
+    "subject_box": [
+      0.35,
+      0.52,
+      0.55,
+      0.31
+    ],
+    "subject_center": [
+      0.625,
+      0.675
+    ],
+    "subject_placement": "lower right",
+    "subject_scale": "large within the frame (23.9% of frame area)",
+    "rule_of_thirds": "subject on a rule-of-thirds intersection",
+    "thirds_distance": 0.0425,
+    "symmetry": "strong bilateral symmetry",
+    "symmetry_score": 0.928,
+    "negative_space": 0.469,
+    "balance": "visually heavier on the right, offset by quieter space on the left",
+    "balance_left_right": 0.3696,
+    "balance_top_bottom": 0.0314,
+    "visual_mass": [
+      0.6105,
+      0.6469
+    ],
+    "framing": "medium-close framing",
+    "crop": "subject is fully contained within the frame",
+    "horizon": "low in the frame (about 84% from the top), suggesting an upward camera tilt",
+    "leading_lines": false,
+    "line_angle": 0.0,
+    "vanishing_point_hint": null,
+    "depth_layers": "subject and background partly separated",
+    "background_complexity": "busy, highly detailed background",
+    "edge_density": 0.1224,
+    "visual_balance_score": 0.74,
+    "notes": "",
+    "symmetry_luma": 0.851,
+    "symmetry_vertical": 0.86,
+    "line_count": 7,
+    "subject_margin": 0.1,
+    "face_count": 0
+  },
+  "camera": {
+    "angle": "low angle, looking slightly upward",
+    "camera_height": "camera below the subject",
+    "roll_degrees": 0.0,
+    "perspective": "strong converging perspective",
+    "perspective_strength": 1.0,
+    "apparent_focal_length": "apparent wide-angle perspective (inferred)",
+    "focal_length_class": "wide-angle",
+    "focal_length_35mm_exif": null,
+    "lens_character": "apparent wide-angle perspective (inferred); moderate depth of field; visible perspective convergence; verticals lean toward a vanishing point",
+    "distortion": "visible perspective convergence; verticals lean toward a vanishing point",
+    "depth_of_field": "moderate depth of field",
+    "dof_strength": 0.45,
+    "focus_plane": "sharpest detail sits above the subject centre",
+    "in_focus_area": 0.07,
+    "subject_distance": "medium-close to the camera",
+    "vanishing_point_count": 0,
+    "vanishing_points": [],
+    "vignetting": "no significant vignetting",
+    "exif_summary": null,
+    "notes": "",
+    "vertical_line_count": 10,
+    "perspective_slant": 0.23,
+    "focus_map": [
+      [
+        0.0308,
+        0.0309,
+        0.0309,
+        0.0305,
+        0.0353,
+        0.0365,
+        0.0368,
+        0.038,
+        0.0377,
+        0.0374
+      ],
+      [
+        0.0277,
+        0.028,
+        0.0296,
+        0.0294,
+        0.0343,
+        0.0361,
+        0.0372,
+        0.0375,
+        0.0361,
+        0.037
+      ],
+      [
+        0.0264,
+        0.0288,
+        0.0286,
+        0.0291,
+        0.0314,
+        0.0328,
+        0.0352,
+        0.0364,
+        0.0362,
+        0.0353
+      ],
+      [
+        0.0259,
+        0.0262,
+        0.0289,
+        0.0284,
+        0.0295,
+        0.0312,
+        0.0345,
+        0.0354,
+        0.0357,
+        0.034
+      ],
+      [
+        0.0268,
+        0.0252,
+        0.0275,
+        0.0285,
+        0.0289,
+        0.0273,
+        0.0283,
+        0.0346,
+        0.0354,
+        0.0348
+      ],
+      [
+        0.0255,
+        0.0251,
+        0.0248,
+        0.8843,
+        0.2843,
+        0.5543,
+        0.4212,
+        0.4868,
+        0.4407,
+        0.0348
+      ],
+      [
+        0.0261,
+        0.0258,
+        0.0262,
+        0.0327,
+        1.0,
+        0.2443,
+        0.0338,
+        0.5987,
+        0.8707,
+        0.0367
+      ],
+      [
+        0.025,
+        0.025,
+        0.0249,
+        0.0453,
+        0.877,
+        0.3803,
+        0.0425,
+        0.2545,
+        0.572,
+        0.0857
+      ],
+      [
+        0.0261,
+        0.0264,
+        0.0252,
+        0.0855,
+        0.0679,
+        0.1739,
+        0.1341,
+        0.126,
+        0.1016,
+        0.0906
+      ],
+      [
+        0.027,
+        0.029,
+        0.0278,
+        0.1112,
+        0.1102,
+        0.0872,
+        0.0803,
+        0.1132,
+        0.1246,
+        0.1022
+      ]
+    ],
+    "vignette_ratio": 1.063
+  },
+  "lighting": {
+    "key_light_direction": "from behind the subject (backlit; background brighter than subject)",
+    "key_light_angle_degrees": 135.0,
+    "light_quality": "moderately hard directional light",
+    "contrast_ratio": "149.76:1",
+    "contrast_stops": 7.23,
+    "fill": "minimal fill; deep shadows with strong separation",
+    "rim_light": "no distinct rim light",
+    "ambient_light": "low ambient fill; deep shadows",
+    "shadow_direction": "shadows fall toward the upper right",
+    "shadow_softness": "subject-side shadows; edge detail is hard to separate from the bright background",
+    "shadow_length": "not measurable against a bright background",
+    "highlights": "highlights retain detail without significant clipping",
+    "clipped_highlights_pct": 0.0,
+    "clipped_shadows_pct": 0.19,
+    "exposure": "bright, high-key exposure",
+    "color_temperature": "neutral",
+    "temperature_kelvin_estimate": 6200,
+    "natural_or_artificial": "artificial lighting with several visible point sources",
+    "reflections": "a few small specular highlights",
+    "light_sources": [
+      "12 small bright point sources"
+    ],
+    "lighting_pattern": "backlit / rim-lit composition",
+    "notes": "",
+    "rim_score": 1.274,
+    "specular_count": 2,
+    "shadow_share": 0.049,
+    "softness_spread": 0.449,
+    "backlit": true,
+    "brightest_quadrant": "bottom_left"
+  },
+  "background": {
+    "environment": null,
+    "dominant_colors": [
+      {
+        "hex": "#dbd6cc",
+        "rgb": [
+          219,
+          214,
+          204
+        ],
+        "name": "light grey",
+        "share": 0.3279,
+        "role": "background",
+        "lightness": 0.859,
+        "saturation": 0.0
+      },
+      {
+        "hex": "#d4cdc3",
+        "rgb": [
+          212,
+          205,
+          195
+        ],
+        "name": "light grey",
+        "share": 0.281,
+        "role": "background",
+        "lightness": 0.832,
+        "saturation": 0.0
+      }
+    ],
+    "palette": [
+      {
+        "hex": "#dbd6cc",
+        "rgb": [
+          219,
+          214,
+          204
+        ],
+        "name": "light grey",
+        "share": 0.3279,
+        "role": "background",
+        "lightness": 0.859,
+        "saturation": 0.0
+      },
+      {
+        "hex": "#d4cdc3",
+        "rgb": [
+          212,
+          205,
+          195
+        ],
+        "name": "light grey",
+        "share": 0.281,
+        "role": "background",
+        "lightness": 0.832,
+        "saturation": 0.0
+      },
+      {
+        "hex": "#e1ddd5",
+        "rgb": [
+          225,
+          221,
+          213
+        ],
+        "name": "light grey",
+        "share": 0.2547,
+        "role": "background",
+        "lightness": 0.883,
+        "saturation": 0.0
+      }
+    ],
+    "texture": "smooth, low-detail background",
+    "complexity": "moderate background detail",
+    "depth": "background slightly softer than the subject",
+    "gradient": "even, flat background tone",
+    "separation": "strong tonal or colour separation from the subject",
+    "background_objects": [],
+    "negative_space": 0.469,
+    "blur": 0.477,
+    "edge_density": 0.187,
+    "notes": "",
+    "background_sharpness_ratio": 0.523,
+    "color_separation": 0.69,
+    "brightness_std": 0.0331
+  },
+  "colors": {
+    "dominant_colors": [
+      {
+        "hex": "#ddd8cf",
+        "rgb": [
+          221,
+          216,
+          207
+        ],
+        "name": "light grey",
+        "share": 0.5973,
+        "role": "dominant",
+        "lightness": 0.867,
+        "saturation": 0.067
+      },
+      {
+        "hex": "#cfc8bd",
+        "rgb": [
+          207,
+          200,
+          189
+        ],
+        "name": "light grey",
+        "share": 0.2177,
+        "role": "dominant",
+        "lightness": 0.812,
+        "saturation": 0.086
+      },
+      {
+        "hex": "#b8a790",
+        "rgb": [
+          184,
+          167,
+          144
+        ],
+        "name": "muted tan",
+        "share": 0.1072,
+        "role": "dominant",
+        "lightness": 0.722,
+        "saturation": 0.216
+      }
+    ],
+    "secondary_colors": [
+      {
+        "hex": "#10100c",
+        "rgb": [
+          16,
+          16,
+          12
+        ],
+        "name": "near-black",
+        "share": 0.0458,
+        "role": "secondary",
+        "lightness": 0.063,
+        "saturation": 0.314
+      },
+      {
+        "hex": "#4a4a46",
+        "rgb": [
+          74,
+          74,
+          70
+        ],
+        "name": "dark grey",
+        "share": 0.0164,
+        "role": "secondary",
+        "lightness": 0.286,
+        "saturation": 0.039
+      },
+      {
+        "hex": "#827c73",
+        "rgb": [
+          130,
+          124,
+          115
+        ],
+        "name": "grey",
+        "share": 0.0156,
+        "role": "secondary",
+        "lightness": 0.506,
+        "saturation": 0.118
+      }
+    ],
+    "accent_colors": [],
+    "color_count": 6,
+    "saturation": 0.0893,
+    "contrast": 0.1877,
+    "brightness": 0.7829,
+    "dynamic_range": 0.8706,
+    "black_point": 3.14,
+    "white_point": 90.2,
+    "shadow_tint": "neutral",
+    "highlight_tint": "neutral",
+    "color_temperature": "neutral",
+    "temperature_kelvin_estimate": 6200,
+    "white_balance": "near-neutral",
+    "grading_style": "muted, low-saturation grade",
+    "tonal_style": "high-key / bright overall",
+    "mean_rgb": [
+      200.9,
+      194.2,
+      183.5
+    ],
+    "mean_lab": [
+      78.3,
+      0.6,
+      6.4
+    ],
+    "histogram": {
+      "lightness": [
+        0.01817,
+        0.01618,
+        0.00464,
+        0.00313,
+        0.00249,
+        0.00234,
+        0.00197,
+        0.00197,
+        0.00191,
+        0.00182,
+        0.00234,
+        0.0026,
+        0.00238,
+        0.00235,
+        0.00197,
+        0.00168,
+        0.00217,
+        0.00343,
+        0.00294,
+        0.00313,
+        0.0048,
+        0.03059,
+        0.0563,
+        0.01204,
+        0.01634,
+        0.10553,
+        0.20566,
+        0.29881,
+        0.17382,
+        0.015,
+        0.00113,
+        0.00039
+      ]
+    },
+    "hue_distribution": {},
+    "notes": ""
+  },
+  "quality": {
+    "sharpness_score": 0.571,
+    "sharpness": "sharp",
+    "edge_clarity": 0.077,
+    "texture_detail": 1.0,
+    "noise_level": 0.0,
+    "noise": "very low noise",
+    "grain": "clean, smooth tonal areas",
+    "compression_artifacts": "no significant compression artifacts",
+    "blockiness": 0.984,
+    "dynamic_range": 0.871,
+    "motion_blur": "no significant directional motion blur detected",
+    "depth_blur": "moderate depth of field",
+    "resolution_class": "moderate resolution",
+    "material_realism": "not assessed without semantic vision",
+    "overall": "high visual quality",
+    "notes": "",
+    "lap_var": 66.18,
+    "tenengrad": 1320.21,
+    "clipped_pct": 0.19,
+    "motion_coherence": 0.321,
+    "quality_score": 0.807
+  },
+  "style": {
+    "primary": "commercial / product photography",
+    "confidence": 0.78,
+    "alternatives": [
+      "architectural photography"
+    ],
+    "cues": [
+      "semantic reader: commercial / product photography"
+    ],
+    "mood": "calm, minimalist, refined",
+    "genre_notes": "Style is inferred from measurable cues, not from a classifier trained on the photographer's intent. Secondary possibilities: architectural photography.",
+    "score_table": {
+      "commercial / product photography": 0.87,
+      "architectural photography": 0.5,
+      "portrait photography": 0.08
+    }
+  },
+  "semantic": {
+    "main_subject": "a matte-black gooseneck pour-over coffee kettle resting on a pale limestone block",
+    "subject_appearance": "conical matte-black body, round flat lid with small knob, slender curved gooseneck spout on the left, angled handle on the right",
+    "subject_pose": "upright on the stone plinth, viewed straight-on in side profile",
+    "clothing_accessories": null,
+    "secondary_subjects": [],
+    "objects_relationships": "the kettle sits near the right-lower quadrant on a sharp-edged stone block, leaving generous empty wall space above and to the left",
+    "scene_description": "a minimalist studio tabletop with a smooth warm off-white plaster backdrop and a pale travertine/limestone block",
+    "background_objects": [
+      "smooth warm off-white plaster wall",
+      "pale stone block"
+    ],
+    "materials_textures": "powder-coated matte black metal, honed porous limestone, lightly textured warm plaster",
+    "photography_style": "commercial / product photography",
+    "light_sources": [
+      "large soft diffused window light from camera left"
+    ],
+    "light_direction": "soft directional light from camera left",
+    "light_quality": "soft, warm-neutral diffused light with gentle falloff and a soft shadow extending to the right",
+    "camera_angle": "table-height straight-on eye level with the kettle",
+    "lens_appearance": "normal-to-short-telephoto commercial perspective with clean straight edges",
+    "depth_of_field": "kettle and front stone edge crisp, plaster background subtly softer",
+    "color_notes": "restrained warm neutral palette of cream plaster, pale beige stone, and deep matte black",
+    "text_or_logos": null,
+    "mood": "calm, minimalist, refined",
+    "subject_box": [
+      0.35,
+      0.52,
+      0.55,
+      0.31
+    ],
+    "uncertainties": [],
+    "notes": null,
+    "source": "agent",
+    "confidence": 0.78
+  },
+  "evidence": [
+    {
+      "claim": "Original dimensions: 896 x 1200 px (1.08 MP)",
+      "value": {
+        "width": 896,
+        "height": 1200
+      },
+      "category": "observed",
+      "confidence": 1.0,
+      "source": "pixel_measurement",
+      "module": "metadata",
+      "detail": ""
+    },
+    {
+      "claim": "Aspect ratio: 3:4 (0.7467)",
+      "value": 0.7467,
+      "category": "observed",
+      "confidence": 1.0,
+      "source": "pixel_measurement",
+      "module": "metadata",
+      "detail": ""
+    },
+    {
+      "claim": "File format: JPEG; colour mode: RGB",
+      "value": "JPEG",
+      "category": "observed",
+      "confidence": 1.0,
+      "source": "file_header",
+      "module": "metadata",
+      "detail": ""
+    },
+    {
+      "claim": "Frame orientation: portrait",
+      "value": "portrait",
+      "category": "observed",
+      "confidence": 1.0,
+      "source": "pixel_measurement",
+      "module": "metadata",
+      "detail": ""
+    },
+    {
+      "claim": "No EXIF metadata is present; camera, lens and exposure cannot be confirmed from the file",
+      "value": null,
+      "category": "uncertain",
+      "confidence": 0.95,
+      "source": "exif",
+      "module": "metadata",
+      "detail": ""
+    },
+    {
+      "claim": "Primary subject region: x=0.62, y=0.68, width=0.55, height=0.31 (normalized)",
+      "value": {
+        "center": [
+          0.625,
+          0.675
+        ],
+        "box": [
+          0.35,
+          0.52,
+          0.55,
+          0.31
+        ]
+      },
+      "category": "observed",
+      "confidence": 0.9,
+      "source": "semantic reader + pixels",
+      "module": "subject",
+      "detail": ""
+    },
+    {
+      "claim": "Subject occupies approximately 23.9% of the frame",
+      "value": 0.239,
+      "category": "observed",
+      "confidence": 0.78,
+      "source": "segmentation",
+      "module": "subject",
+      "detail": ""
+    },
+    {
+      "claim": "Subject isolation score 0.72 (colour separation 0.69, relative sharpness 1.91)",
+      "value": {
+        "isolation": 0.724,
+        "color_contrast": 0.69,
+        "sharpness_ratio": 1.911
+      },
+      "category": "inferred",
+      "confidence": 0.68,
+      "source": "pixel_measurement",
+      "module": "subject",
+      "detail": ""
+    },
+    {
+      "claim": "Subject box was supplied by the semantic reader and refined against pixels",
+      "value": [
+        0.35,
+        0.52,
+        0.55,
+        0.31
+      ],
+      "category": "inferred",
+      "confidence": 0.85,
+      "source": "semantic_reader",
+      "module": "subject",
+      "detail": ""
+    },
+    {
+      "claim": "Subject placement: lower right; subject on a rule-of-thirds intersection",
+      "value": {
+        "center": [
+          0.625,
+          0.675
+        ],
+        "placement": "lower right"
+      },
+      "category": "observed",
+      "confidence": 0.8,
+      "source": "saliency centroid + subject mask",
+      "module": "composition",
+      "detail": ""
+    },
+    {
+      "claim": "Subject scale: large within the frame; medium-close framing; subject is fully contained within the frame",
+      "value": 0.239,
+      "category": "observed",
+      "confidence": 0.82,
+      "source": "subject mask area",
+      "module": "composition",
+      "detail": ""
+    },
+    {
+      "claim": "Bilateral symmetry score 0.93 (strong bilateral symmetry)",
+      "value": 0.928,
+      "category": "inferred",
+      "confidence": 0.6,
+      "source": "mirror comparison of luminance and edges",
+      "module": "composition",
+      "detail": ""
+    },
+    {
+      "claim": "Negative space around the subject: 47%; busy, highly detailed background",
+      "value": 0.469,
+      "category": "inferred",
+      "confidence": 0.62,
+      "source": "background edge density",
+      "module": "composition",
+      "detail": ""
+    },
+    {
+      "claim": "visually heavier on the right, offset by quieter space on the left; visual balance score 0.74",
+      "value": {
+        "left_share": 0.3696,
+        "top_share": 0.0314,
+        "balance": 0.7400624301884238
+      },
+      "category": "inferred",
+      "confidence": 0.55,
+      "source": "saliency mass distribution",
+      "module": "composition",
+      "detail": ""
+    },
+    {
+      "claim": "Horizon / dominant horizontal line: low in the frame (about 84% from the top), suggesting an upward camera tilt",
+      "value": "low in the frame (about 84% from the top), suggesting an upward camera tilt",
+      "category": "inferred",
+      "confidence": 0.45,
+      "source": "Hough line geometry",
+      "module": "composition",
+      "detail": ""
+    },
+    {
+      "claim": "Dominant palette: light grey #ddd8cf (60%), light grey #cfc8bd (22%), muted tan #b8a790 (11%)",
+      "value": [
+        {
+          "hex": "#ddd8cf",
+          "name": "light grey",
+          "share": 0.5973
+        },
+        {
+          "hex": "#cfc8bd",
+          "name": "light grey",
+          "share": 0.2177
+        },
+        {
+          "hex": "#b8a790",
+          "name": "muted tan",
+          "share": 0.1072
+        }
+      ],
+      "category": "observed",
+      "confidence": 0.86,
+      "source": "k-means colour clustering",
+      "module": "colors",
+      "detail": ""
+    },
+    {
+      "claim": "Mean saturation 0.09, contrast 0.19, brightness 0.78",
+      "value": {
+        "saturation": 0.089,
+        "contrast": 0.188,
+        "brightness": 0.783
+      },
+      "category": "observed",
+      "confidence": 0.9,
+      "source": "pixel_measurement",
+      "module": "colors",
+      "detail": ""
+    },
+    {
+      "claim": "Apparent colour temperature is neutral (roughly 6200 K, inferred from neutral pixels); white balance reads as near-neutral",
+      "value": 6200,
+      "category": "inferred",
+      "confidence": 0.58,
+      "source": "neutral-pixel estimate",
+      "module": "colors",
+      "detail": ""
+    },
+    {
+      "claim": "Colour grade reads as muted, low-saturation grade; tonal distribution is high-key / bright overall",
+      "value": "muted, low-saturation grade",
+      "category": "inferred",
+      "confidence": 0.63,
+      "source": "heuristic from saturation, black level, tint and contrast",
+      "module": "colors",
+      "detail": ""
+    },
+    {
+      "claim": "Key light direction: from behind the subject (backlit; background brighter than subject) (brightest subject quadrant: bottom_left)",
+      "value": "bottom_left",
+      "category": "inferred",
+      "confidence": 0.55,
+      "source": "subject luminance quadrants + background separation",
+      "module": "lighting",
+      "detail": ""
+    },
+    {
+      "claim": "Lit-to-shadow contrast is approximately 149.8:1 (7.2 stops)",
+      "value": 149.756,
+      "category": "observed",
+      "confidence": 0.7,
+      "source": "linear luminance percentiles within the subject region",
+      "module": "lighting",
+      "detail": ""
+    },
+    {
+      "claim": "Light quality reads as moderately hard directional light",
+      "value": "moderately hard directional light",
+      "category": "inferred",
+      "confidence": 0.58,
+      "source": "contrast ratio + tonal transition spread",
+      "module": "lighting",
+      "detail": ""
+    },
+    {
+      "claim": "Fill light: minimal fill; deep shadows with strong separation; ambient level: low ambient fill; deep shadows",
+      "value": "minimal fill; deep shadows with strong separation",
+      "category": "inferred",
+      "confidence": 0.6,
+      "source": "shadow-side luminance",
+      "module": "lighting",
+      "detail": ""
+    },
+    {
+      "claim": "no distinct rim light (edge/body luminance ratio 1.27)",
+      "value": 1.274,
+      "category": "inferred",
+      "confidence": 0.5,
+      "source": "subject border vs interior luminance",
+      "module": "lighting",
+      "detail": ""
+    },
+    {
+      "claim": "Exposure: bright, high-key exposure; clipped highlights 0.00%, clipped shadows 0.19%",
+      "value": {
+        "highlights_pct": 0.0,
+        "shadows_pct": 0.19
+      },
+      "category": "observed",
+      "confidence": 0.9,
+      "source": "L* percentile clipping",
+      "module": "lighting",
+      "detail": ""
+    },
+    {
+      "claim": "Light source type: artificial lighting with several visible point sources",
+      "value": "artificial lighting with several visible point sources",
+      "category": "uncertain",
+      "confidence": 0.5,
+      "source": "point lights + colour temperature + contrast",
+      "module": "lighting",
+      "detail": ""
+    },
+    {
+      "claim": "Background median luminance is 0.664 vs subject 0.394, supporting a backlit reading",
+      "value": 0.27,
+      "category": "inferred",
+      "confidence": 0.66,
+      "source": "foreground/background luminance",
+      "module": "lighting",
+      "detail": ""
+    },
+    {
+      "claim": "Depth of field reads as moderate depth of field (subject/background sharpness ratio 1.91, in-focus area 7%)",
+      "value": 1.911,
+      "category": "inferred",
+      "confidence": 0.66,
+      "source": "tile focus map + foreground/background edge energy",
+      "module": "camera",
+      "detail": ""
+    },
+    {
+      "claim": "Focus plane: sharpest detail sits above the subject centre",
+      "value": "sharpest detail sits above the subject centre",
+      "category": "inferred",
+      "confidence": 0.55,
+      "source": "focus-energy centroid vs subject centre",
+      "module": "camera",
+      "detail": ""
+    },
+    {
+      "claim": "Camera angle: low angle, looking slightly upward; camera below the subject",
+      "value": "low angle, looking slightly upward",
+      "category": "inferred",
+      "confidence": 0.5,
+      "source": "horizon position + vanishing geometry",
+      "module": "camera",
+      "detail": ""
+    },
+    {
+      "claim": "Perspective: strong converging perspective (strength 1.00); visible perspective convergence; verticals lean toward a vanishing point",
+      "value": 1.0,
+      "category": "inferred",
+      "confidence": 0.55,
+      "source": "vertical line convergence",
+      "module": "camera",
+      "detail": ""
+    },
+    {
+      "claim": "Lens appearance: apparent wide-angle perspective (inferred)",
+      "value": "wide-angle",
+      "category": "inferred",
+      "confidence": 0.4,
+      "source": "perspective + depth-of-field heuristics",
+      "module": "camera",
+      "detail": ""
+    },
+    {
+      "claim": "Apparent subject distance: medium-close to the camera",
+      "value": "medium-close to the camera",
+      "category": "inferred",
+      "confidence": 0.5,
+      "source": "subject scale in frame",
+      "module": "camera",
+      "detail": ""
+    },
+    {
+      "claim": "Exact focal length and camera model cannot be established from the pixels; no EXIF camera data is present",
+      "value": null,
+      "category": "uncertain",
+      "confidence": 0.9,
+      "source": "exif",
+      "module": "camera",
+      "detail": ""
+    },
+    {
+      "claim": "Background palette: light grey #dbd6cc, light grey #d4cdc3, light grey #e1ddd5",
+      "value": [
+        {
+          "hex": "#dbd6cc",
+          "name": "light grey",
+          "share": 0.3279
+        },
+        {
+          "hex": "#d4cdc3",
+          "name": "light grey",
+          "share": 0.281
+        },
+        {
+          "hex": "#e1ddd5",
+          "name": "light grey",
+          "share": 0.2547
+        }
+      ],
+      "category": "observed",
+      "confidence": 0.8,
+      "source": "k-means over background pixels",
+      "module": "background",
+      "detail": ""
+    },
+    {
+      "claim": "Background texture: smooth, low-detail background; moderate background detail",
+      "value": "smooth, low-detail background",
+      "category": "inferred",
+      "confidence": 0.62,
+      "source": "background edge energy",
+      "module": "background",
+      "detail": ""
+    },
+    {
+      "claim": "Background depth: background slightly softer than the subject (background/subject sharpness ratio 0.52)",
+      "value": 0.523,
+      "category": "inferred",
+      "confidence": 0.65,
+      "source": "foreground/background edge energy",
+      "module": "background",
+      "detail": ""
+    },
+    {
+      "claim": "Subject/background separation: strong tonal or colour separation from the subject",
+      "value": 0.69,
+      "category": "inferred",
+      "confidence": 0.6,
+      "source": "Lab colour distance + luminance difference",
+      "module": "background",
+      "detail": ""
+    },
+    {
+      "claim": "Background gradient: even, flat background tone",
+      "value": "even, flat background tone",
+      "category": "inferred",
+      "confidence": 0.55,
+      "source": "quadrant luminance",
+      "module": "background",
+      "detail": ""
+    },
+    {
+      "claim": "Sharpness: sharp (Laplacian variance 66, quality score 0.57)",
+      "value": 66.2,
+      "category": "observed",
+      "confidence": 0.78,
+      "source": "Laplacian variance / Tenengrad",
+      "module": "quality",
+      "detail": ""
+    },
+    {
+      "claim": "Noise: very low noise (robust sigma 0.00); clean, smooth tonal areas",
+      "value": 0.0,
+      "category": "inferred",
+      "confidence": 0.58,
+      "source": "flat-region residual estimate",
+      "module": "quality",
+      "detail": ""
+    },
+    {
+      "claim": "Compression: no significant compression artifacts (blockiness ratio 0.98)",
+      "value": 0.984,
+      "category": "observed",
+      "confidence": 0.65,
+      "source": "8-pixel block-boundary analysis",
+      "module": "quality",
+      "detail": ""
+    },
+    {
+      "claim": "Dynamic range: 0.87 (L* 2nd-98th percentile); 0.19% of pixels clipped",
+      "value": 0.871,
+      "category": "observed",
+      "confidence": 0.85,
+      "source": "L* percentiles",
+      "module": "quality",
+      "detail": ""
+    },
+    {
+      "claim": "Motion blur: no significant directional motion blur detected (structure-tensor coherence 0.32)",
+      "value": 0.321,
+      "category": "inferred",
+      "confidence": 0.4,
+      "source": "structure tensor",
+      "module": "quality",
+      "detail": ""
+    },
+    {
+      "claim": "Overall quality: high visual quality",
+      "value": 0.807,
+      "category": "inferred",
+      "confidence": 0.62,
+      "source": "combined sharpness / noise / compression / range score",
+      "module": "quality",
+      "detail": ""
+    },
+    {
+      "claim": "Depth-related blur: moderate depth of field; focus plane sharpest detail sits above the subject centre",
+      "value": "moderate depth of field",
+      "category": "inferred",
+      "confidence": 0.6,
+      "source": "focus map",
+      "module": "quality",
+      "detail": ""
+    },
+    {
+      "claim": "Photographic style reads as commercial / product photography (confidence 78%)",
+      "value": "commercial / product photography",
+      "category": "observed",
+      "confidence": 0.8,
+      "source": "semantic reader + composition/lighting/colour cues",
+      "module": "style",
+      "detail": ""
+    },
+    {
+      "claim": "Style cues: semantic reader: commercial / product photography",
+      "value": [
+        "semantic reader: commercial / product photography"
+      ],
+      "category": "inferred",
+      "confidence": 0.55,
+      "source": "measured cues",
+      "module": "style",
+      "detail": ""
+    },
+    {
+      "claim": "Mood reads as calm, minimalist, refined",
+      "value": "calm, minimalist, refined",
+      "category": "inferred",
+      "confidence": 0.45,
+      "source": "tone, saturation and lighting",
+      "module": "style",
+      "detail": ""
+    },
+    {
+      "claim": "Alternative styles remain plausible: architectural photography",
+      "value": [
+        "architectural photography"
+      ],
+      "category": "uncertain",
+      "confidence": 0.35,
+      "source": "scores close to the primary",
+      "module": "style",
+      "detail": ""
+    },
+    {
+      "claim": "Semantic reader described main subject",
+      "value": "a matte-black gooseneck pour-over coffee kettle resting on a pale limestone block",
+      "category": "inferred",
+      "confidence": 0.78,
+      "source": "agent",
+      "module": "semantic",
+      "detail": "Description supplied by a vision model or the reviewing agent; it is not a pixel measurement."
+    },
+    {
+      "claim": "Semantic reader described subject appearance",
+      "value": "conical matte-black body, round flat lid with small knob, slender curved gooseneck spout on the left, angled handle on the right",
+      "category": "inferred",
+      "confidence": 0.78,
+      "source": "agent",
+      "module": "semantic",
+      "detail": "Description supplied by a vision model or the reviewing agent; it is not a pixel measurement."
+    },
+    {
+      "claim": "Semantic reader described subject pose",
+      "value": "upright on the stone plinth, viewed straight-on in side profile",
+      "category": "inferred",
+      "confidence": 0.78,
+      "source": "agent",
+      "module": "semantic",
+      "detail": "Description supplied by a vision model or the reviewing agent; it is not a pixel measurement."
+    },
+    {
+      "claim": "Semantic reader described scene description",
+      "value": "a minimalist studio tabletop with a smooth warm off-white plaster backdrop and a pale travertine/limestone block",
+      "category": "inferred",
+      "confidence": 0.78,
+      "source": "agent",
+      "module": "semantic",
+      "detail": "Description supplied by a vision model or the reviewing agent; it is not a pixel measurement."
+    },
+    {
+      "claim": "Semantic reader described materials and textures",
+      "value": "powder-coated matte black metal, honed porous limestone, lightly textured warm plaster",
+      "category": "inferred",
+      "confidence": 0.78,
+      "source": "agent",
+      "module": "semantic",
+      "detail": "Description supplied by a vision model or the reviewing agent; it is not a pixel measurement."
+    },
+    {
+      "claim": "Semantic reader described photography style",
+      "value": "commercial / product photography",
+      "category": "inferred",
+      "confidence": 0.78,
+      "source": "agent",
+      "module": "semantic",
+      "detail": "Description supplied by a vision model or the reviewing agent; it is not a pixel measurement."
+    },
+    {
+      "claim": "Semantic reader described lighting direction",
+      "value": "soft directional light from camera left",
+      "category": "inferred",
+      "confidence": 0.78,
+      "source": "agent",
+      "module": "semantic",
+      "detail": "Description supplied by a vision model or the reviewing agent; it is not a pixel measurement."
+    },
+    {
+      "claim": "Semantic reader described lighting quality",
+      "value": "soft, warm-neutral diffused light with gentle falloff and a soft shadow extending to the right",
+      "category": "inferred",
+      "confidence": 0.78,
+      "source": "agent",
+      "module": "semantic",
+      "detail": "Description supplied by a vision model or the reviewing agent; it is not a pixel measurement."
+    },
+    {
+      "claim": "Semantic reader described camera angle",
+      "value": "table-height straight-on eye level with the kettle",
+      "category": "inferred",
+      "confidence": 0.78,
+      "source": "agent",
+      "module": "semantic",
+      "detail": "Description supplied by a vision model or the reviewing agent; it is not a pixel measurement."
+    },
+    {
+      "claim": "Semantic reader described lens appearance",
+      "value": "normal-to-short-telephoto commercial perspective with clean straight edges",
+      "category": "inferred",
+      "confidence": 0.78,
+      "source": "agent",
+      "module": "semantic",
+      "detail": "Description supplied by a vision model or the reviewing agent; it is not a pixel measurement."
+    },
+    {
+      "claim": "Semantic reader described depth of field",
+      "value": "kettle and front stone edge crisp, plaster background subtly softer",
+      "category": "inferred",
+      "confidence": 0.78,
+      "source": "agent",
+      "module": "semantic",
+      "detail": "Description supplied by a vision model or the reviewing agent; it is not a pixel measurement."
+    },
+    {
+      "claim": "Semantic reader described colour notes",
+      "value": "restrained warm neutral palette of cream plaster, pale beige stone, and deep matte black",
+      "category": "inferred",
+      "confidence": 0.78,
+      "source": "agent",
+      "module": "semantic",
+      "detail": "Description supplied by a vision model or the reviewing agent; it is not a pixel measurement."
+    },
+    {
+      "claim": "Semantic reader described mood",
+      "value": "calm, minimalist, refined",
+      "category": "inferred",
+      "confidence": 0.78,
+      "source": "agent",
+      "module": "semantic",
+      "detail": "Description supplied by a vision model or the reviewing agent; it is not a pixel measurement."
+    },
+    {
+      "claim": "Semantic reader supplied a normalized subject box",
+      "value": [
+        0.35,
+        0.52,
+        0.55,
+        0.31
+      ],
+      "category": "inferred",
+      "confidence": 0.78,
+      "source": "agent",
+      "module": "semantic",
+      "detail": ""
+    }
+  ],
+  "contradictions": [
+    {
+      "topic": "key-light direction",
+      "detail": "Pixel shading suggests light from the right, while the semantic reader described 'soft directional light from camera left'.",
+      "resolution": "The measured direction drives the prompt geometry; the semantic description is kept as a competing reading.",
+      "severity": "medium"
+    }
+  ],
+  "uncertainties": [
+    "Exact camera body, lens model and capture settings are unknowable from pixels alone unless EXIF supplies them.",
+    "The subject's identity and anything outside the frame cannot be established from the image.",
+    "Lighting directions are inferred from shading and can be ambiguous on flat, frontal or heavily retouched images.",
+    "Heuristic scores (style, lens class, depth of field) are estimates with stated confidence, not measurements of the original scene.",
+    "No EXIF camera settings were present; all camera and lens values are visual estimates."
+  ],
+  "knowledge": [
+    {
+      "category": "color_grading",
+      "title": "Colour grading description",
+      "path": "color_grading/grade-vocabulary.md",
+      "score": 0.2386,
+      "snippet": "# Colour grading description Describe the grade with four independent axes: hue balance, saturation, contrast, and black/white point. \"Teal and orange\" requires cool shadows and warm highlights, not merely a blue object and a warm object. Use near-neutral pixels so coloured props"
+    },
+    {
+      "category": "prompt_examples",
+      "title": "Worked prompt patterns",
+      "path": "prompt_examples/prompt-patterns.md",
+      "score": 0.146,
+      "snippet": "# Worked prompt patterns These are structures, not templates to copy verbatim. Portrait: \"Editorial portrait photograph of [visible subject description] in [pose], positioned [placement] and occupying [scale]. [Wardrobe]. [Background]. [Key light direction and quality], [fill and"
+    },
+    {
+      "category": "lighting",
+      "title": "Lighting diagnosis vocabulary",
+      "path": "lighting/lighting-vocabulary.md",
+      "score": 0.1415,
+      "snippet": "Fill comes from reflectors, walls, sky or a second light. A shadow floor close to the lit side means strong fill. A near-black shadow with clean edges means little fill. Backlight places the source behind the subject. The subject is darker than the background and often carries a"
+    },
+    {
+      "category": "photography",
+      "title": "Product and still-life reconstruction",
+      "path": "photography/product-still-life.md",
+      "score": 0.1226,
+      "snippet": "# Product and still-life reconstruction A product photograph is an exercise in controlled geometry. Record the object's silhouette, the face presented to camera, label placement, reflective vs matte finish, and whether the object sits on a surface or floats. Background: seamless"
+    },
+    {
+      "category": "prompt_examples",
+      "title": "Prompt reconstruction principles",
+      "path": "prompt_examples/reconstruction-principles.md",
+      "score": 0.1224,
+      "snippet": "# Prompt reconstruction principles A reconstruction prompt is a specification, not a mood board. Order information by what most affects similarity: subject identity and pose, framing and position, lighting, environment, lens/DOF, palette and grade, then surface detail and quality"
+    }
+  ],
+  "prompt": {
+    "mode": "text",
+    "universal": "A commercial product photograph of a matte-black gooseneck pour-over coffee kettle resting on a pale limestone block with photographic, natural perspective, controlled lighting.\n\nConical matte-black body, round flat lid with small knob, slender curved gooseneck spout on the left, angled handle on the right. Upright on the stone plinth, viewed straight-on in side profile. The kettle sits near the right-lower quadrant on a sharp-edged stone block, leaving generous empty wall space above and to the left. Preserve the subject's exact visible proportions, features, pose and material character from the reference; do not substitute a different person or object.\n\nPlace the subject in the right third, about 38% from the right edge and in the lower third, about 68% from the top edge. The subject occupies approximately 24% of the frame area, matching the reference scale. Use medium-close framing. Keep the subject fully inside the frame.\n\nCompose for a portrait frame at 3:4. Subject on a rule-of-thirds intersection. Symmetry reads as strong bilateral symmetry with a score of 0.93. Keep roughly 47% of the frame as quiet negative space. Visual balance: visually heavier on the right, offset by quieter space on the left. Horizon placement: low in the frame (about 84% from the top), suggesting an upward camera tilt. Subject and background partly separated.\n\nCamera angle: table-height straight-on eye level with the kettle. Camera below the subject. Horizon roll is about 0.0 degrees.\n\nApparent lens character: apparent wide-angle perspective (inferred); apparent wide-angle field of view; strong converging perspective; visible perspective convergence; verticals lean toward a vanishing point. Visible lens behaviour: normal-to-short-telephoto commercial perspective with clean straight edges. Depth of field: moderate depth of field. Sharpest detail sits above the subject centre. Do not force a specific focal length; preserve the apparent perspective and depth-of-field behaviour.\n\nKey light comes soft directional light from camera left. Lighting pattern reads as backlit / rim-lit composition. Lit-to-shadow ratio is about 149.76:1, approximately 7.2 stops. Soft, warm-neutral diffused light with gentle falloff and a soft shadow extending to the right. Minimal fill; deep shadows with strong separation. Ambient level: low ambient fill; deep shadows. Visible or implied sources: large soft diffused window light from camera left. Apparent light colour: neutral, around 6200 K as an estimate.\n\nShadows fall toward the upper right. Shadow character: subject-side shadows; edge detail is hard to separate from the bright background; not measurable against a bright background. Highlight clipping is 0.0% and shadow clipping is 0.2%. Highlights retain detail without significant clipping. Reflections: a few small specular highlights.\n\nA minimalist studio tabletop with a smooth warm off-white plaster backdrop and a pale travertine/limestone block. Background palette: light grey #dbd6cc, light grey #d4cdc3, light grey #e1ddd5. Background texture: smooth, low-detail background. Background complexity: moderate background detail. Background depth: background slightly softer than the subject. Background gradient: even, flat background tone. Subject-to-background separation: strong tonal or colour separation from the subject. Visible secondary elements in the background: smooth warm off-white plaster wall, pale stone block.\n\nDominant palette light grey #ddd8cf at about 60%, light grey #cfc8bd at about 22%, muted tan #b8a790 at about 11%; secondary near-black #10100c, dark grey #4a4a46, grey #827c73. Colour temperature reads as neutral; white balance appears near-neutral. Tonal tint: neutral shadows and neutral highlights.\n\nApply a muted, low-saturation grade. Use muted colour with moderate contrast. High-key / bright overall. Black point 3 and white point 90 on a 0 to 100 lightness scale. Keep the grade consistent across the whole frame; do not introduce a different LUT or a split tone that is not measured.\n\nPowder-coated matte black metal, honed porous limestone, lightly textured warm plaster. Preserve the visible surface response of every material: skin, fabric weave, metal, glass, stone, wood, food or packaging as applicable. Materials must react plausibly to the measured light direction, with highlights and micro-texture matching the reference rather than a generic glossy finish.\n\nDepth of field reads as moderate depth of field. Focus plane: sharpest detail sits above the subject centre. Background slightly softer than the subject. Approximately 7% of the frame is in the sharp focus band. Preserve the amount and distribution of background blur; do not add artificial bokeh or sharpen the background beyond the reference.\n\nImage quality: sharp. Noise and grain: very low noise; clean, smooth tonal areas. Compression character: no significant compression artifacts. Dynamic range: 0.87 across the measured lightness range. Overall quality target: high visual quality. Match the reference's level of detail; do not add artificial sharpening, denoising, HDR glow or a painterly finish.\n\nUse a 3:4 portrait aspect ratio. Reference dimensions are 896 by 1200 pixels. Keep the original framing and do not add letterboxing or extra borders.\n\nUse the reference image as the authoritative source for subject identity, pose, placement, scale, crop, lighting direction, background layout, colour palette and grade. Preserve the visual hierarchy and the relative positions and sizes of all objects. Do not add, remove, duplicate or substitute objects, people, text, logos or scenery. Do not change the framing, camera angle or aspect ratio. If a property is not specified above, follow the reference rather than inventing detail. Render a single photographic image, not a collage, illustration, UI mock-up, contact sheet or text overlay.\n",
+    "negative": "different subject, substituted person, extra people, extra objects, duplicated subject, changed pose, changed clothing, changed background, altered crop, changed aspect ratio, wrong lighting direction, flat lighting, overexposed highlights, crushed shadows, plastic skin, over-smoothed surfaces, oversaturated colours, HDR halos, artificial bokeh, blurry subject, invented text, garbled lettering, watermark, signature, logo, collage, contact sheet, illustration, painting, 3D render look, plastic surfaces, warped geometry, changed product proportions, invented logo, garbled label text, extra product, floating object, wrong shadow direction, messy background, dark moody shadows, underexposed subject, asymmetric composition, vivid saturation, landscape crop\n",
+    "extra_features": null,
+    "sections": {
+      "main_subject": "A commercial product photograph of a matte-black gooseneck pour-over coffee kettle resting on a pale limestone block with photographic, natural perspective, controlled lighting.",
+      "subject_identity": "Conical matte-black body, round flat lid with small knob, slender curved gooseneck spout on the left, angled handle on the right. Upright on the stone plinth, viewed straight-on in side profile. The kettle sits near the right-lower quadrant on a sharp-edged stone block, leaving generous empty wall space above and to the left. Preserve the subject's exact visible proportions, features, pose and material character from the reference; do not substitute a different person or object.",
+      "placement_scale": "Place the subject in the right third, about 38% from the right edge and in the lower third, about 68% from the top edge. The subject occupies approximately 24% of the frame area, matching the reference scale. Use medium-close framing. Keep the subject fully inside the frame.",
+      "composition": "Compose for a portrait frame at 3:4. Subject on a rule-of-thirds intersection. Symmetry reads as strong bilateral symmetry with a score of 0.93. Keep roughly 47% of the frame as quiet negative space. Visual balance: visually heavier on the right, offset by quieter space on the left. Horizon placement: low in the frame (about 84% from the top), suggesting an upward camera tilt. Subject and background partly separated.",
+      "camera_angle": "Camera angle: table-height straight-on eye level with the kettle. Camera below the subject. Horizon roll is about 0.0 degrees.",
+      "lens_perspective": "Apparent lens character: apparent wide-angle perspective (inferred); apparent wide-angle field of view; strong converging perspective; visible perspective convergence; verticals lean toward a vanishing point. Visible lens behaviour: normal-to-short-telephoto commercial perspective with clean straight edges. Depth of field: moderate depth of field. Sharpest detail sits above the subject centre. Do not force a specific focal length; preserve the apparent perspective and depth-of-field behaviour.",
+      "lighting": "Key light comes soft directional light from camera left. Lighting pattern reads as backlit / rim-lit composition. Lit-to-shadow ratio is about 149.76:1, approximately 7.2 stops. Soft, warm-neutral diffused light with gentle falloff and a soft shadow extending to the right. Minimal fill; deep shadows with strong separation. Ambient level: low ambient fill; deep shadows. Visible or implied sources: large soft diffused window light from camera left. Apparent light colour: neutral, around 6200 K as an estimate.",
+      "shadows": "Shadows fall toward the upper right. Shadow character: subject-side shadows; edge detail is hard to separate from the bright background; not measurable against a bright background. Highlight clipping is 0.0% and shadow clipping is 0.2%. Highlights retain detail without significant clipping. Reflections: a few small specular highlights.",
+      "background": "A minimalist studio tabletop with a smooth warm off-white plaster backdrop and a pale travertine/limestone block. Background palette: light grey #dbd6cc, light grey #d4cdc3, light grey #e1ddd5. Background texture: smooth, low-detail background. Background complexity: moderate background detail. Background depth: background slightly softer than the subject. Background gradient: even, flat background tone. Subject-to-background separation: strong tonal or colour separation from the subject. Visible secondary elements in the background: smooth warm off-white plaster wall, pale stone block.",
+      "color_palette": "Dominant palette light grey #ddd8cf at about 60%, light grey #cfc8bd at about 22%, muted tan #b8a790 at about 11%; secondary near-black #10100c, dark grey #4a4a46, grey #827c73. Colour temperature reads as neutral; white balance appears near-neutral. Tonal tint: neutral shadows and neutral highlights.",
+      "color_grade": "Apply a muted, low-saturation grade. Use muted colour with moderate contrast. High-key / bright overall. Black point 3 and white point 90 on a 0 to 100 lightness scale. Keep the grade consistent across the whole frame; do not introduce a different LUT or a split tone that is not measured.",
+      "materials_texture": "Powder-coated matte black metal, honed porous limestone, lightly textured warm plaster. Preserve the visible surface response of every material: skin, fabric weave, metal, glass, stone, wood, food or packaging as applicable. Materials must react plausibly to the measured light direction, with highlights and micro-texture matching the reference rather than a generic glossy finish.",
+      "depth_of_field": "Depth of field reads as moderate depth of field. Focus plane: sharpest detail sits above the subject centre. Background slightly softer than the subject. Approximately 7% of the frame is in the sharp focus band. Preserve the amount and distribution of background blur; do not add artificial bokeh or sharpen the background beyond the reference.",
+      "image_quality": "Image quality: sharp. Noise and grain: very low noise; clean, smooth tonal areas. Compression character: no significant compression artifacts. Dynamic range: 0.87 across the measured lightness range. Overall quality target: high visual quality. Match the reference's level of detail; do not add artificial sharpening, denoising, HDR glow or a painterly finish.",
+      "aspect_ratio": "Use a 3:4 portrait aspect ratio. Reference dimensions are 896 by 1200 pixels. Keep the original framing and do not add letterboxing or extra borders.",
+      "reference_fidelity": "Use the reference image as the authoritative source for subject identity, pose, placement, scale, crop, lighting direction, background layout, colour palette and grade. Preserve the visual hierarchy and the relative positions and sizes of all objects. Do not add, remove, duplicate or substitute objects, people, text, logos or scenery. Do not change the framing, camera angle or aspect ratio. If a property is not specified above, follow the reference rather than inventing detail. Render a single photographic image, not a collage, illustration, UI mock-up, contact sheet or text overlay."
+    },
+    "quality": {
+      "score": 100,
+      "passed": true,
+      "issues": [],
+      "warnings": [],
+      "coverage": {
+        "main_subject": true,
+        "subject_identity": true,
+        "placement_scale": true,
+        "composition": true,
+        "camera_angle": true,
+        "lens_perspective": true,
+        "lighting": true,
+        "shadows": true,
+        "background": true,
+        "color_palette": true,
+        "color_grade": true,
+        "materials_texture": true,
+        "depth_of_field": true,
+        "image_quality": true,
+        "aspect_ratio": true,
+        "reference_fidelity": true
+      }
+    },
+    "adaptations": {
+      "midjourney": "A commercial product photograph of a matte-black gooseneck pour-over coffee kettle resting on a pale limestone block with photographic, natural perspective, controlled lighting.\n\nConical matte-black body, round flat lid with small knob, slender curved gooseneck spout on the left, angled handle on the right. Upright on the stone plinth, viewed straight-on in side profile. The kettle sits near the right-lower quadrant on a sharp-edged stone block, leaving generous empty wall space above and to the left. Preserve the subject's exact visible proportions, features, pose and material character from the reference; do not substitute a different person or object.\n\nPlace the subject in the right third, about 38% from the right edge and in the lower third, about 68% from the top edge. The subject occupies approximately 24% of the frame area, matching the reference scale. Use medium-close framing. Keep the subject fully inside the frame.\n\nCompose for a portrait frame at 3:4. Subject on a rule-of-thirds intersection. Symmetry reads as strong bilateral symmetry with a score of 0.93. Keep roughly 47% of the frame as quiet negative space. Visual balance: visually heavier on the right, offset by quieter space on the left. Horizon placement: low in the frame (about 84% from the top), suggesting an upward camera tilt. Subject and background partly separated.\n\nCamera angle: table-height straight-on eye level with the kettle. Camera below the subject. Horizon roll is about 0.0 degrees.\n\nApparent lens character: apparent wide-angle perspective (inferred); apparent wide-angle field of view; strong converging perspective; visible perspective convergence; verticals lean toward a vanishing point. Visible lens behaviour: normal-to-short-telephoto commercial perspective with clean straight edges. Depth of field: moderate depth of field. Sharpest detail sits above the subject centre. Do not force a specific focal length; preserve the apparent perspective and depth-of-field behaviour.\n\nKey light comes soft directional light from camera left. Lighting pattern reads as backlit / rim-lit composition. Lit-to-shadow ratio is about 149.76:1, approximately 7.2 stops. Soft, warm-neutral diffused light with gentle falloff and a soft shadow extending to the right. Minimal fill; deep shadows with strong separation. Ambient level: low ambient fill; deep shadows. Visible or implied sources: large soft diffused window light from camera left. Apparent light colour: neutral, around 6200 K as an estimate.\n\nShadows fall toward the upper right. Shadow character: subject-side shadows; edge detail is hard to separate from the bright background; not measurable against a bright background. Highlight clipping is 0.0% and shadow clipping is 0.2%. Highlights retain detail without significant clipping. Reflections: a few small specular highlights.\n\nA minimalist studio tabletop with a smooth warm off-white plaster backdrop and a pale travertine/limestone block. Background palette: light grey #dbd6cc, light grey #d4cdc3, light grey #e1ddd5. Background texture: smooth, low-detail background. Background complexity: moderate background detail. Background depth: background slightly softer than the subject. Background gradient: even, flat background tone. Subject-to-background separation: strong tonal or colour separation from the subject. Visible secondary elements in the background: smooth warm off-white plaster wall, pale stone block.\n\nDominant palette light grey #ddd8cf at about 60%, light grey #cfc8bd at about 22%, muted tan #b8a790 at about 11%; secondary near-black #10100c, dark grey #4a4a46, grey #827c73. Colour temperature reads as neutral; white balance appears near-neutral. Tonal tint: neutral shadows and neutral highlights.\n\nApply a muted, low-saturation grade. Use muted colour with moderate contrast. High-key / bright overall. Black point 3 and white point 90 on a 0 to 100 lightness scale. Keep the grade consistent across the whole frame; do not introduce a different LUT or a split tone that is not measured.\n\nPowder-coated matte black metal, honed porous limestone, lightly textured warm plaster. Preserve the visible surface response of every material: skin, fabric weave, metal, glass, stone, wood, food or packaging as applicable. Materials must react plausibly to the measured light direction, with highlights and micro-texture matching the reference rather than a generic glossy finish.\n\nDepth of field reads as moderate depth of field. Focus plane: sharpest detail sits above the subject centre. Background slightly softer than the subject. Approximately 7% of the frame is in the sharp focus band. Preserve the amount and distribution of background blur; do not add artificial bokeh or sharpen the background beyond the reference.\n\nImage quality: sharp. Noise and grain: very low noise; clean, smooth tonal areas. Compression character: no significant compression artifacts. Dynamic range: 0.87 across the measured lightness range. Overall quality target: high visual quality. Match the reference's level of detail; do not add artificial sharpening, denoising, HDR glow or a painterly finish.\n\nUse a 3:4 portrait aspect ratio. Reference dimensions are 896 by 1200 pixels. Keep the original framing and do not add letterboxing or extra borders.\n\nUse the reference image as the authoritative source for subject identity, pose, placement, scale, crop, lighting direction, background layout, colour palette and grade. Preserve the visual hierarchy and the relative positions and sizes of all objects. Do not add, remove, duplicate or substitute objects, people, text, logos or scenery. Do not change the framing, camera angle or aspect ratio. If a property is not specified above, follow the reference rather than inventing detail. Render a single photographic image, not a collage, illustration, UI mock-up, contact sheet or text overlay. --ar 3:4",
+      "stable_diffusion": "Positive prompt:\nA commercial product photograph of a matte-black gooseneck pour-over coffee kettle resting on a pale limestone block with photographic, natural perspective, controlled lighting.\n\nConical matte-black body, round flat lid with small knob, slender curved gooseneck spout on the left, angled handle on the right. Upright on the stone plinth, viewed straight-on in side profile. The kettle sits near the right-lower quadrant on a sharp-edged stone block, leaving generous empty wall space above and to the left. Preserve the subject's exact visible proportions, features, pose and material character from the reference; do not substitute a different person or object.\n\nPlace the subject in the right third, about 38% from the right edge and in the lower third, about 68% from the top edge. The subject occupies approximately 24% of the frame area, matching the reference scale. Use medium-close framing. Keep the subject fully inside the frame.\n\nCompose for a portrait frame at 3:4. Subject on a rule-of-thirds intersection. Symmetry reads as strong bilateral symmetry with a score of 0.93. Keep roughly 47% of the frame as quiet negative space. Visual balance: visually heavier on the right, offset by quieter space on the left. Horizon placement: low in the frame (about 84% from the top), suggesting an upward camera tilt. Subject and background partly separated.\n\nCamera angle: table-height straight-on eye level with the kettle. Camera below the subject. Horizon roll is about 0.0 degrees.\n\nApparent lens character: apparent wide-angle perspective (inferred); apparent wide-angle field of view; strong converging perspective; visible perspective convergence; verticals lean toward a vanishing point. Visible lens behaviour: normal-to-short-telephoto commercial perspective with clean straight edges. Depth of field: moderate depth of field. Sharpest detail sits above the subject centre. Do not force a specific focal length; preserve the apparent perspective and depth-of-field behaviour.\n\nKey light comes soft directional light from camera left. Lighting pattern reads as backlit / rim-lit composition. Lit-to-shadow ratio is about 149.76:1, approximately 7.2 stops. Soft, warm-neutral diffused light with gentle falloff and a soft shadow extending to the right. Minimal fill; deep shadows with strong separation. Ambient level: low ambient fill; deep shadows. Visible or implied sources: large soft diffused window light from camera left. Apparent light colour: neutral, around 6200 K as an estimate.\n\nShadows fall toward the upper right. Shadow character: subject-side shadows; edge detail is hard to separate from the bright background; not measurable against a bright background. Highlight clipping is 0.0% and shadow clipping is 0.2%. Highlights retain detail without significant clipping. Reflections: a few small specular highlights.\n\nA minimalist studio tabletop with a smooth warm off-white plaster backdrop and a pale travertine/limestone block. Background palette: light grey #dbd6cc, light grey #d4cdc3, light grey #e1ddd5. Background texture: smooth, low-detail background. Background complexity: moderate background detail. Background depth: background slightly softer than the subject. Background gradient: even, flat background tone. Subject-to-background separation: strong tonal or colour separation from the subject. Visible secondary elements in the background: smooth warm off-white plaster wall, pale stone block.\n\nDominant palette light grey #ddd8cf at about 60%, light grey #cfc8bd at about 22%, muted tan #b8a790 at about 11%; secondary near-black #10100c, dark grey #4a4a46, grey #827c73. Colour temperature reads as neutral; white balance appears near-neutral. Tonal tint: neutral shadows and neutral highlights.\n\nApply a muted, low-saturation grade. Use muted colour with moderate contrast. High-key / bright overall. Black point 3 and white point 90 on a 0 to 100 lightness scale. Keep the grade consistent across the whole frame; do not introduce a different LUT or a split tone that is not measured.\n\nPowder-coated matte black metal, honed porous limestone, lightly textured warm plaster. Preserve the visible surface response of every material: skin, fabric weave, metal, glass, stone, wood, food or packaging as applicable. Materials must react plausibly to the measured light direction, with highlights and micro-texture matching the reference rather than a generic glossy finish.\n\nDepth of field reads as moderate depth of field. Focus plane: sharpest detail sits above the subject centre. Background slightly softer than the subject. Approximately 7% of the frame is in the sharp focus band. Preserve the amount and distribution of background blur; do not add artificial bokeh or sharpen the background beyond the reference.\n\nImage quality: sharp. Noise and grain: very low noise; clean, smooth tonal areas. Compression character: no significant compression artifacts. Dynamic range: 0.87 across the measured lightness range. Overall quality target: high visual quality. Match the reference's level of detail; do not add artificial sharpening, denoising, HDR glow or a painterly finish.\n\nUse a 3:4 portrait aspect ratio. Reference dimensions are 896 by 1200 pixels. Keep the original framing and do not add letterboxing or extra borders.\n\nUse the reference image as the authoritative source for subject identity, pose, placement, scale, crop, lighting direction, background layout, colour palette and grade. Preserve the visual hierarchy and the relative positions and sizes of all objects. Do not add, remove, duplicate or substitute objects, people, text, logos or scenery. Do not change the framing, camera angle or aspect ratio. If a property is not specified above, follow the reference rather than inventing detail. Render a single photographic image, not a collage, illustration, UI mock-up, contact sheet or text overlay.\n\nNegative prompt:\ndifferent subject, substituted person, extra people, extra objects, duplicated subject, changed pose, changed clothing, changed background, altered crop, changed aspect ratio, wrong lighting direction, flat lighting, overexposed highlights, crushed shadows, plastic skin, over-smoothed surfaces, oversaturated colours, HDR halos, artificial bokeh, blurry subject, invented text, garbled lettering, watermark, signature, logo, collage, contact sheet, illustration, painting, 3D render look, plastic surfaces, warped geometry, changed product proportions, invented logo, garbled label text, extra product, floating object, wrong shadow direction, messy background, dark moody shadows, underexposed subject, asymmetric composition, vivid saturation, landscape crop",
+      "flux_dalle_gemini": "A commercial product photograph of a matte-black gooseneck pour-over coffee kettle resting on a pale limestone block with photographic, natural perspective, controlled lighting.\n\nConical matte-black body, round flat lid with small knob, slender curved gooseneck spout on the left, angled handle on the right. Upright on the stone plinth, viewed straight-on in side profile. The kettle sits near the right-lower quadrant on a sharp-edged stone block, leaving generous empty wall space above and to the left. Preserve the subject's exact visible proportions, features, pose and material character from the reference; do not substitute a different person or object.\n\nPlace the subject in the right third, about 38% from the right edge and in the lower third, about 68% from the top edge. The subject occupies approximately 24% of the frame area, matching the reference scale. Use medium-close framing. Keep the subject fully inside the frame.\n\nCompose for a portrait frame at 3:4. Subject on a rule-of-thirds intersection. Symmetry reads as strong bilateral symmetry with a score of 0.93. Keep roughly 47% of the frame as quiet negative space. Visual balance: visually heavier on the right, offset by quieter space on the left. Horizon placement: low in the frame (about 84% from the top), suggesting an upward camera tilt. Subject and background partly separated.\n\nCamera angle: table-height straight-on eye level with the kettle. Camera below the subject. Horizon roll is about 0.0 degrees.\n\nApparent lens character: apparent wide-angle perspective (inferred); apparent wide-angle field of view; strong converging perspective; visible perspective convergence; verticals lean toward a vanishing point. Visible lens behaviour: normal-to-short-telephoto commercial perspective with clean straight edges. Depth of field: moderate depth of field. Sharpest detail sits above the subject centre. Do not force a specific focal length; preserve the apparent perspective and depth-of-field behaviour.\n\nKey light comes soft directional light from camera left. Lighting pattern reads as backlit / rim-lit composition. Lit-to-shadow ratio is about 149.76:1, approximately 7.2 stops. Soft, warm-neutral diffused light with gentle falloff and a soft shadow extending to the right. Minimal fill; deep shadows with strong separation. Ambient level: low ambient fill; deep shadows. Visible or implied sources: large soft diffused window light from camera left. Apparent light colour: neutral, around 6200 K as an estimate.\n\nShadows fall toward the upper right. Shadow character: subject-side shadows; edge detail is hard to separate from the bright background; not measurable against a bright background. Highlight clipping is 0.0% and shadow clipping is 0.2%. Highlights retain detail without significant clipping. Reflections: a few small specular highlights.\n\nA minimalist studio tabletop with a smooth warm off-white plaster backdrop and a pale travertine/limestone block. Background palette: light grey #dbd6cc, light grey #d4cdc3, light grey #e1ddd5. Background texture: smooth, low-detail background. Background complexity: moderate background detail. Background depth: background slightly softer than the subject. Background gradient: even, flat background tone. Subject-to-background separation: strong tonal or colour separation from the subject. Visible secondary elements in the background: smooth warm off-white plaster wall, pale stone block.\n\nDominant palette light grey #ddd8cf at about 60%, light grey #cfc8bd at about 22%, muted tan #b8a790 at about 11%; secondary near-black #10100c, dark grey #4a4a46, grey #827c73. Colour temperature reads as neutral; white balance appears near-neutral. Tonal tint: neutral shadows and neutral highlights.\n\nApply a muted, low-saturation grade. Use muted colour with moderate contrast. High-key / bright overall. Black point 3 and white point 90 on a 0 to 100 lightness scale. Keep the grade consistent across the whole frame; do not introduce a different LUT or a split tone that is not measured.\n\nPowder-coated matte black metal, honed porous limestone, lightly textured warm plaster. Preserve the visible surface response of every material: skin, fabric weave, metal, glass, stone, wood, food or packaging as applicable. Materials must react plausibly to the measured light direction, with highlights and micro-texture matching the reference rather than a generic glossy finish.\n\nDepth of field reads as moderate depth of field. Focus plane: sharpest detail sits above the subject centre. Background slightly softer than the subject. Approximately 7% of the frame is in the sharp focus band. Preserve the amount and distribution of background blur; do not add artificial bokeh or sharpen the background beyond the reference.\n\nImage quality: sharp. Noise and grain: very low noise; clean, smooth tonal areas. Compression character: no significant compression artifacts. Dynamic range: 0.87 across the measured lightness range. Overall quality target: high visual quality. Match the reference's level of detail; do not add artificial sharpening, denoising, HDR glow or a painterly finish.\n\nUse a 3:4 portrait aspect ratio. Reference dimensions are 896 by 1200 pixels. Keep the original framing and do not add letterboxing or extra borders.\n\nUse the reference image as the authoritative source for subject identity, pose, placement, scale, crop, lighting direction, background layout, colour palette and grade. Preserve the visual hierarchy and the relative positions and sizes of all objects. Do not add, remove, duplicate or substitute objects, people, text, logos or scenery. Do not change the framing, camera angle or aspect ratio. If a property is not specified above, follow the reference rather than inventing detail. Render a single photographic image, not a collage, illustration, UI mock-up, contact sheet or text overlay.",
+      "concise": "commercial product photograph of a matte-black gooseneck pour-over coffee kettle resting on a pale limestone block. Subject in the right third, about 38% from the right edge, in the lower third, about 68% from the top edge, occupying about 24% of the frame. medium-close framing. Key light soft directional light from camera left, 149.76:1 ratio, soft, warm-neutral diffused light with gentle falloff and a soft shadow extending to the right. smooth, low-detail background; palette light grey #ddd8cf, light grey #cfc8bd, muted tan #b8a790. moderate depth of field; muted, low-saturation grade; 3:4."
+    }
+  },
+  "provider": {
+    "requested": false,
+    "status": "ok",
+    "provider": "agent",
+    "model": null,
+    "error": null,
+    "cached": false,
+    "duration_seconds": null
+  },
+  "limitations": [
+    "Measurements come from a bounded-size RGB copy of the image; very fine detail below that resolution is not measured.",
+    "The engine is deterministic and does not train on, memorise or reproduce the reference image.",
+    "No identity recognition is performed; detected faces are reported as regions only.",
+    "Quality limits prompt confidence: high visual quality."
+  ],
+  "export": {
+    "generated_at": "2026-12-05T04:53:30.560972+00:00",
+    "generator": "rea-image",
+    "schema_version": "1.0"
+  }
+}

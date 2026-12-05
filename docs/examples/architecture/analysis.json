@@ -1,0 +1,1454 @@
+{
+  "schema_version": "1.0",
+  "created_at": "2026-12-05T04:53:28.198034+00:00",
+  "source": {
+    "filename": "input.jpg",
+    "path": null,
+    "sha256": "922160bdd63f3e22c828ec9c118d1d23fa5162bda73eb3c4af2eed5af9ea724c",
+    "format": "JPEG",
+    "width": 1376,
+    "height": 768,
+    "analysis_width": 1376,
+    "analysis_height": 768,
+    "file_size_bytes": 888083
+  },
+  "metadata": {
+    "file_name": "input.jpg",
+    "extension": ".jpg",
+    "file_size_bytes": 888083,
+    "format": "JPEG",
+    "mode": "RGB",
+    "width": 1376,
+    "height": 768,
+    "megapixels": 1.06,
+    "aspect_ratio": "43:24",
+    "aspect_decimal": 1.7917,
+    "orientation": "landscape",
+    "orientation_tag": null,
+    "dpi_x": 300.0,
+    "dpi_y": 300.0,
+    "has_alpha": false,
+    "is_animated": false,
+    "frame_count": 1,
+    "bit_depth": 8,
+    "icc_profile_present": false,
+    "exif_present": false,
+    "gps_present": false,
+    "gps_redacted": true,
+    "exif": {
+      "make": null,
+      "model": null,
+      "lens": null,
+      "focal_length_mm": null,
+      "focal_length_35mm": null,
+      "f_number": null,
+      "exposure_time": null,
+      "iso": null,
+      "datetime_original": null,
+      "software": null,
+      "flash": null,
+      "white_balance": null,
+      "color_space": null,
+      "orientation_tag": null
+    },
+    "exif_orientation": "normal",
+    "orientation_transposed": false,
+    "analysis_width": 1376,
+    "analysis_height": 768,
+    "warnings": []
+  },
+  "subject": {
+    "primary_box": [
+      0.0,
+      0.0,
+      1.0,
+      1.0
+    ],
+    "box_pixels": [
+      0,
+      0,
+      1376,
+      768
+    ],
+    "area_share": 1.0,
+    "center": [
+      0.5,
+      0.5
+    ],
+    "placement": "center",
+    "isolation": 0.18,
+    "mask_available": false,
+    "subject_sharpness_ratio": 1.0,
+    "color_contrast": 0.0,
+    "secondary_regions": [
+      {
+        "box": [
+          0.1693,
+          0.0872,
+          0.0712,
+          0.1198
+        ],
+        "area_share": 0.003829601199127907,
+        "component": 4
+      },
+      {
+        "box": [
+          0.1977,
+          0.388,
+          0.0392,
+          0.1211
+        ],
+        "area_share": 0.0033195554748062014,
+        "component": 9
+      },
+      {
+        "box": [
+          0.6744,
+          0.0,
+          0.0465,
+          0.0742
+        ],
+        "area_share": 0.0021783399951550387,
+        "component": 2
+      },
+      {
+        "box": [
+          0.2057,
+          0.6536,
+          0.0305,
+          0.1055
+        ],
+        "area_share": 0.002164145772771318,
+        "component": 13
+      }
+    ],
+    "face_count": 0,
+    "face_boxes": [],
+    "semantic_kind": null,
+    "notes": "",
+    "box_source": "semantic reader"
+  },
+  "composition": {
+    "subject_box": [
+      0.0,
+      0.0,
+      1.0,
+      1.0
+    ],
+    "subject_center": [
+      0.5,
+      0.5
+    ],
+    "subject_placement": "center",
+    "subject_scale": "dominant, filling much of the frame (100.0% of frame area)",
+    "rule_of_thirds": "centred composition rather than rule of thirds",
+    "thirds_distance": 0.2357,
+    "symmetry": "strong bilateral symmetry",
+    "symmetry_score": 0.886,
+    "negative_space": 0.0,
+    "balance": "visually heavier in the upper half",
+    "balance_left_right": 0.5655,
+    "balance_top_bottom": 0.6079,
+    "visual_mass": [
+      0.4726,
+      0.4489
+    ],
+    "framing": "tight, close framing",
+    "crop": "subject is cropped by at least one frame edge",
+    "horizon": "near the middle of the frame (about 50% from the top)",
+    "leading_lines": true,
+    "line_angle": 0.0,
+    "vanishing_point_hint": "strong converging lines present",
+    "depth_layers": "compressed depth; subject and background share a similar plane",
+    "background_complexity": "clean, low-complexity background",
+    "edge_density": 0.148,
+    "visual_balance_score": 0.918,
+    "notes": "",
+    "symmetry_luma": 0.808,
+    "symmetry_vertical": 0.86,
+    "line_count": 305,
+    "subject_margin": 0.0,
+    "face_count": 0
+  },
+  "camera": {
+    "angle": "approximately eye level",
+    "camera_height": "camera at roughly subject height",
+    "roll_degrees": 0.0,
+    "perspective": "compressed / near-orthographic perspective",
+    "perspective_strength": 0.12,
+    "apparent_focal_length": "apparent focal length cannot be established without EXIF; perspective gives only a broad class",
+    "focal_length_class": "unknown",
+    "focal_length_35mm_exif": null,
+    "lens_character": "apparent focal length cannot be established without EXIF; perspective gives only a broad class; moderate depth of field",
+    "distortion": "minimal visible geometric distortion",
+    "depth_of_field": "moderate depth of field",
+    "dof_strength": 0.45,
+    "focus_plane": "sharpest detail sits above the subject centre",
+    "in_focus_area": 0.04,
+    "subject_distance": "close to the camera",
+    "vanishing_point_count": 0,
+    "vanishing_points": [],
+    "vignetting": "noticeable corner darkening (vignetting)",
+    "exif_summary": null,
+    "notes": "",
+    "vertical_line_count": 98,
+    "perspective_slant": 0.039,
+    "focus_map": [
+      [
+        0.0297,
+        0.0599,
+        0.2561,
+        0.1184,
+        0.1414,
+        0.169,
+        0.1773,
+        0.073,
+        0.1499,
+        0.2446
+      ],
+      [
+        0.1899,
+        0.1977,
+        0.1952,
+        0.4466,
+        0.2403,
+        0.1871,
+        0.1383,
+        0.2283,
+        0.1353,
+        0.1689
+      ],
+      [
+        0.4235,
+        0.4276,
+        0.1316,
+        0.3722,
+        0.3087,
+        0.34,
+        0.2029,
+        0.2789,
+        0.2616,
+        0.3816
+      ],
+      [
+        0.3075,
+        0.3607,
+        0.2485,
+        0.2831,
+        0.5342,
+        0.2311,
+        0.3123,
+        0.3795,
+        0.3423,
+        0.5285
+      ],
+      [
+        0.2702,
+        0.3266,
+        0.3222,
+        0.2455,
+        1.0,
+        0.6334,
+        0.3631,
+        0.3603,
+        0.1832,
+        0.2626
+      ],
+      [
+        0.2878,
+        0.3073,
+        0.3255,
+        0.2377,
+        0.7726,
+        0.9746,
+        0.3443,
+        0.4263,
+        0.2707,
+        0.4733
+      ],
+      [
+        0.3054,
+        0.3263,
+        0.3697,
+        0.2215,
+        0.3479,
+        0.4906,
+        0.2779,
+        0.343,
+        0.2504,
+        0.3579
+      ],
+      [
+        0.3322,
+        0.3668,
+        0.2859,
+        0.1292,
+        0.1417,
+        0.1713,
+        0.2154,
+        0.1841,
+        0.2198,
+        0.3355
+      ],
+      [
+        0.4207,
+        0.4076,
+        0.1495,
+        0.1352,
+        0.1259,
+        0.1529,
+        0.2131,
+        0.1572,
+        0.1233,
+        0.0757
+      ],
+      [
+        0.0501,
+        0.0548,
+        0.0146,
+        0.0224,
+        0.0227,
+        0.0157,
+        0.026,
+        0.0211,
+        0.0168,
+        0.0129
+      ]
+    ],
+    "vignette_ratio": 0.808
+  },
+  "lighting": {
+    "key_light_direction": "from the lower left",
+    "key_light_angle_degrees": 135.0,
+    "light_quality": "soft directional light with a broad transition",
+    "contrast_ratio": "11.63:1",
+    "contrast_stops": 3.54,
+    "fill": "minimal fill; deep shadows with strong separation",
+    "rim_light": "not detected",
+    "ambient_light": "low ambient fill; deep shadows",
+    "shadow_direction": "shadows fall toward the upper right",
+    "shadow_softness": "soft-edged shadows",
+    "shadow_length": "short to moderate shadows",
+    "highlights": "highlights retain detail without significant clipping",
+    "clipped_highlights_pct": 0.0,
+    "clipped_shadows_pct": 0.01,
+    "exposure": "balanced midtone exposure",
+    "color_temperature": "neutral",
+    "temperature_kelvin_estimate": 6400,
+    "natural_or_artificial": "artificial lighting with several visible point sources",
+    "reflections": "a few small specular highlights",
+    "light_sources": [
+      "6 small bright point sources"
+    ],
+    "lighting_pattern": "directional side light from the left",
+    "notes": "",
+    "rim_score": 0.0,
+    "specular_count": 49,
+    "shadow_share": 0.124,
+    "softness_spread": 0.509,
+    "backlit": false,
+    "brightest_quadrant": "bottom_left"
+  },
+  "background": {
+    "environment": null,
+    "dominant_colors": [
+      {
+        "hex": "#987e5e",
+        "rgb": [
+          152,
+          126,
+          94
+        ],
+        "name": "grey",
+        "share": 0.4093,
+        "role": "background",
+        "lightness": 0.595,
+        "saturation": 0.0
+      },
+      {
+        "hex": "#3c3c34",
+        "rgb": [
+          60,
+          60,
+          52
+        ],
+        "name": "dark muted chocolate",
+        "share": 0.3109,
+        "role": "background",
+        "lightness": 0.235,
+        "saturation": 0.0
+      }
+    ],
+    "palette": [
+      {
+        "hex": "#987e5e",
+        "rgb": [
+          152,
+          126,
+          94
+        ],
+        "name": "grey",
+        "share": 0.4093,
+        "role": "background",
+        "lightness": 0.595,
+        "saturation": 0.0
+      },
+      {
+        "hex": "#3c3c34",
+        "rgb": [
+          60,
+          60,
+          52
+        ],
+        "name": "dark muted chocolate",
+        "share": 0.3109,
+        "role": "background",
+        "lightness": 0.235,
+        "saturation": 0.0
+      },
+      {
+        "hex": "#cbac87",
+        "rgb": [
+          203,
+          172,
+          135
+        ],
+        "name": "beige",
+        "share": 0.2386,
+        "role": "background",
+        "lightness": 0.797,
+        "saturation": 0.0
+      }
+    ],
+    "texture": "smooth, low-detail background",
+    "complexity": "simple background with little competing detail",
+    "depth": "background clearly behind the subject plane and out of focus",
+    "gradient": "subtle uneven background tone",
+    "separation": "low separation; subject and background share similar tones",
+    "background_objects": [],
+    "negative_space": 0.0,
+    "blur": 1.0,
+    "edge_density": 0.0,
+    "notes": "",
+    "background_sharpness_ratio": 0.0,
+    "color_separation": 0.0,
+    "brightness_std": 0.1929
+  },
+  "colors": {
+    "dominant_colors": [
+      {
+        "hex": "#a38562",
+        "rgb": [
+          163,
+          133,
+          98
+        ],
+        "name": "tan",
+        "share": 0.2611,
+        "role": "dominant",
+        "lightness": 0.639,
+        "saturation": 0.404
+      },
+      {
+        "hex": "#be9e7a",
+        "rgb": [
+          190,
+          158,
+          122
+        ],
+        "name": "tan",
+        "share": 0.2017,
+        "role": "dominant",
+        "lightness": 0.745,
+        "saturation": 0.357
+      },
+      {
+        "hex": "#2c2d26",
+        "rgb": [
+          44,
+          45,
+          38
+        ],
+        "name": "charcoal",
+        "share": 0.1559,
+        "role": "dominant",
+        "lightness": 0.173,
+        "saturation": 0.161
+      }
+    ],
+    "secondary_colors": [
+      {
+        "hex": "#7f6d55",
+        "rgb": [
+          127,
+          109,
+          85
+        ],
+        "name": "olive",
+        "share": 0.1543,
+        "role": "secondary",
+        "lightness": 0.498,
+        "saturation": 0.329
+      },
+      {
+        "hex": "#4e4e48",
+        "rgb": [
+          78,
+          78,
+          72
+        ],
+        "name": "dark grey",
+        "share": 0.143,
+        "role": "secondary",
+        "lightness": 0.302,
+        "saturation": 0.078
+      },
+      {
+        "hex": "#f0d7af",
+        "rgb": [
+          240,
+          215,
+          175
+        ],
+        "name": "light cream",
+        "share": 0.0451,
+        "role": "secondary",
+        "lightness": 0.941,
+        "saturation": 0.271
+      }
+    ],
+    "accent_colors": [
+      {
+        "hex": "#6aabda",
+        "rgb": [
+          106,
+          171,
+          218
+        ],
+        "name": "sky blue",
+        "share": 0.039,
+        "role": "accent",
+        "lightness": 0.855,
+        "saturation": 0.514
+      }
+    ],
+    "color_count": 7,
+    "saturation": 0.3324,
+    "contrast": 0.1992,
+    "brightness": 0.4996,
+    "dynamic_range": 0.7922,
+    "black_point": 10.59,
+    "white_point": 89.8,
+    "shadow_tint": "neutral",
+    "highlight_tint": "neutral",
+    "color_temperature": "neutral",
+    "temperature_kelvin_estimate": 6400,
+    "white_balance": "near-neutral",
+    "grading_style": "natural grade close to source colours",
+    "tonal_style": "balanced tonal range",
+    "mean_rgb": [
+      133.6,
+      118.0,
+      95.8
+    ],
+    "mean_lab": [
+      50.0,
+      3.1,
+      14.4
+    ],
+    "histogram": {
+      "lightness": [
+        0.00095,
+        0.00449,
+        0.00746,
+        0.01509,
+        0.02463,
+        0.03303,
+        0.03505,
+        0.03728,
+        0.0321,
+        0.02936,
+        0.03482,
+        0.03103,
+        0.02928,
+        0.02904,
+        0.03349,
+        0.03999,
+        0.05039,
+        0.06755,
+        0.07948,
+        0.08351,
+        0.0873,
+        0.0813,
+        0.04919,
+        0.02625,
+        0.00971,
+        0.00463,
+        0.0058,
+        0.0083,
+        0.01344,
+        0.01416,
+        0.00192,
+        0.0
+      ]
+    },
+    "hue_distribution": {
+      "red": 0.6458,
+      "cyan": 0.3541
+    },
+    "notes": ""
+  },
+  "quality": {
+    "sharpness_score": 0.887,
+    "sharpness": "very sharp with fine detail",
+    "edge_clarity": 0.506,
+    "texture_detail": 1.0,
+    "noise_level": 0.185,
+    "noise": "low noise",
+    "grain": "clean, smooth tonal areas",
+    "compression_artifacts": "no significant compression artifacts",
+    "blockiness": 0.984,
+    "dynamic_range": 0.792,
+    "motion_blur": "no significant directional motion blur detected",
+    "depth_blur": "moderate depth of field",
+    "resolution_class": "moderate resolution",
+    "material_realism": "not assessed without semantic vision",
+    "overall": "high visual quality",
+    "notes": "",
+    "lap_var": 686.3,
+    "tenengrad": 7585.25,
+    "clipped_pct": 0.01,
+    "motion_coherence": 0.041,
+    "quality_score": 0.91
+  },
+  "style": {
+    "primary": "architectural photography",
+    "confidence": 0.78,
+    "alternatives": [],
+    "cues": [
+      "strong symmetry and structured lines",
+      "semantic reader: architectural photography"
+    ],
+    "mood": "monumental, calm, geometric",
+    "genre_notes": "Style is inferred from measurable cues, not from a classifier trained on the photographer's intent. Secondary possibilities: none above threshold.",
+    "score_table": {
+      "architectural photography": 1.07,
+      "commercial / product photography": 0.42,
+      "still-life photography": 0.2,
+      "documentary photography": 0.16,
+      "lifestyle photography": 0.08
+    }
+  },
+  "semantic": {
+    "main_subject": "a symmetrical board-formed brutalist concrete colonnade receding in one-point perspective",
+    "subject_appearance": "tall rectangular concrete pillars and overhead crossbeams with horizontal formwork lines and small tie holes",
+    "subject_pose": "aligned straight along a central walkway toward a distant dark doorway",
+    "clothing_accessories": null,
+    "secondary_subjects": [],
+    "objects_relationships": "paired concrete columns flank both sides of a tiled travertine walkway beneath repeating overhead lintels",
+    "scene_description": "an outdoor architectural courtyard under a clear deep blue sky with warm sunlight and crisp geometric shadows",
+    "background_objects": [
+      "clear blue sky",
+      "distant dark archway",
+      "trees faintly visible behind the left columns"
+    ],
+    "materials_textures": "rough board-formed concrete, honed pale travertine stone tiles",
+    "photography_style": "architectural photography",
+    "light_sources": [
+      "low warm morning sun from camera right"
+    ],
+    "light_direction": "hard directional sunlight from camera right",
+    "light_quality": "warm, crisp sunlight casting sharp diagonal shadows across the walkway",
+    "camera_angle": "eye-level straight-on one-point perspective centred in the corridor",
+    "lens_appearance": "normal-to-wide architectural perspective with deep focus and straight verticals",
+    "depth_of_field": "deep focus throughout from foreground pillars to the far end",
+    "color_notes": "warm beige stone and sunlit concrete contrasted against cool shadow faces and deep blue sky",
+    "text_or_logos": null,
+    "mood": "monumental, calm, geometric",
+    "subject_box": [
+      0.0,
+      0.0,
+      1.0,
+      1.0
+    ],
+    "uncertainties": [],
+    "notes": null,
+    "source": "agent",
+    "confidence": 0.78
+  },
+  "evidence": [
+    {
+      "claim": "Original dimensions: 1376 x 768 px (1.06 MP)",
+      "value": {
+        "width": 1376,
+        "height": 768
+      },
+      "category": "observed",
+      "confidence": 1.0,
+      "source": "pixel_measurement",
+      "module": "metadata",
+      "detail": ""
+    },
+    {
+      "claim": "Aspect ratio: 43:24 (1.7917)",
+      "value": 1.7917,
+      "category": "observed",
+      "confidence": 1.0,
+      "source": "pixel_measurement",
+      "module": "metadata",
+      "detail": ""
+    },
+    {
+      "claim": "File format: JPEG; colour mode: RGB",
+      "value": "JPEG",
+      "category": "observed",
+      "confidence": 1.0,
+      "source": "file_header",
+      "module": "metadata",
+      "detail": ""
+    },
+    {
+      "claim": "Frame orientation: landscape",
+      "value": "landscape",
+      "category": "observed",
+      "confidence": 1.0,
+      "source": "pixel_measurement",
+      "module": "metadata",
+      "detail": ""
+    },
+    {
+      "claim": "No EXIF metadata is present; camera, lens and exposure cannot be confirmed from the file",
+      "value": null,
+      "category": "uncertain",
+      "confidence": 0.95,
+      "source": "exif",
+      "module": "metadata",
+      "detail": ""
+    },
+    {
+      "claim": "Primary subject region: x=0.50, y=0.50, width=1.00, height=1.00 (normalized)",
+      "value": {
+        "center": [
+          0.5,
+          0.5
+        ],
+        "box": [
+          0.0,
+          0.0,
+          1.0,
+          1.0
+        ]
+      },
+      "category": "observed",
+      "confidence": 0.9,
+      "source": "semantic reader + pixels",
+      "module": "subject",
+      "detail": ""
+    },
+    {
+      "claim": "Subject occupies approximately 100.0% of the frame",
+      "value": 1.0,
+      "category": "observed",
+      "confidence": 0.78,
+      "source": "segmentation",
+      "module": "subject",
+      "detail": ""
+    },
+    {
+      "claim": "Subject isolation score 0.18 (colour separation 0.00, relative sharpness 1.00)",
+      "value": {
+        "isolation": 0.18,
+        "color_contrast": 0.0,
+        "sharpness_ratio": 1.0
+      },
+      "category": "inferred",
+      "confidence": 0.68,
+      "source": "pixel_measurement",
+      "module": "subject",
+      "detail": ""
+    },
+    {
+      "claim": "Subject box was supplied by the semantic reader and refined against pixels",
+      "value": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "category": "inferred",
+      "confidence": 0.85,
+      "source": "semantic_reader",
+      "module": "subject",
+      "detail": ""
+    },
+    {
+      "claim": "Subject placement: center; centred composition rather than rule of thirds",
+      "value": {
+        "center": [
+          0.5,
+          0.5
+        ],
+        "placement": "center"
+      },
+      "category": "observed",
+      "confidence": 0.8,
+      "source": "saliency centroid + subject mask",
+      "module": "composition",
+      "detail": ""
+    },
+    {
+      "claim": "Subject scale: dominant, filling much of the frame; tight, close framing; subject is cropped by at least one frame edge",
+      "value": 1.0,
+      "category": "observed",
+      "confidence": 0.82,
+      "source": "subject mask area",
+      "module": "composition",
+      "detail": ""
+    },
+    {
+      "claim": "Bilateral symmetry score 0.89 (strong bilateral symmetry)",
+      "value": 0.886,
+      "category": "inferred",
+      "confidence": 0.6,
+      "source": "mirror comparison of luminance and edges",
+      "module": "composition",
+      "detail": ""
+    },
+    {
+      "claim": "Negative space around the subject: 0%; clean, low-complexity background",
+      "value": 0.0,
+      "category": "inferred",
+      "confidence": 0.62,
+      "source": "background edge density",
+      "module": "composition",
+      "detail": ""
+    },
+    {
+      "claim": "visually heavier in the upper half; visual balance score 0.92",
+      "value": {
+        "left_share": 0.5655,
+        "top_share": 0.6079,
+        "balance": 0.9179950759705106
+      },
+      "category": "inferred",
+      "confidence": 0.55,
+      "source": "saliency mass distribution",
+      "module": "composition",
+      "detail": ""
+    },
+    {
+      "claim": "Horizon / dominant horizontal line: near the middle of the frame (about 50% from the top)",
+      "value": "near the middle of the frame (about 50% from the top)",
+      "category": "inferred",
+      "confidence": 0.45,
+      "source": "Hough line geometry",
+      "module": "composition",
+      "detail": ""
+    },
+    {
+      "claim": "Leading lines detected: 45 strong diagonal segments",
+      "value": 45,
+      "category": "observed",
+      "confidence": 0.55,
+      "source": "Hough line geometry",
+      "module": "composition",
+      "detail": ""
+    },
+    {
+      "claim": "Dominant palette: tan #a38562 (26%), tan #be9e7a (20%), charcoal #2c2d26 (16%)",
+      "value": [
+        {
+          "hex": "#a38562",
+          "name": "tan",
+          "share": 0.2611
+        },
+        {
+          "hex": "#be9e7a",
+          "name": "tan",
+          "share": 0.2017
+        },
+        {
+          "hex": "#2c2d26",
+          "name": "charcoal",
+          "share": 0.1559
+        }
+      ],
+      "category": "observed",
+      "confidence": 0.86,
+      "source": "k-means colour clustering",
+      "module": "colors",
+      "detail": ""
+    },
+    {
+      "claim": "Mean saturation 0.33, contrast 0.20, brightness 0.50",
+      "value": {
+        "saturation": 0.332,
+        "contrast": 0.199,
+        "brightness": 0.5
+      },
+      "category": "observed",
+      "confidence": 0.9,
+      "source": "pixel_measurement",
+      "module": "colors",
+      "detail": ""
+    },
+    {
+      "claim": "Apparent colour temperature is neutral (roughly 6400 K, inferred from neutral pixels); white balance reads as near-neutral",
+      "value": 6400,
+      "category": "inferred",
+      "confidence": 0.58,
+      "source": "neutral-pixel estimate",
+      "module": "colors",
+      "detail": ""
+    },
+    {
+      "claim": "Colour grade reads as natural grade close to source colours; tonal distribution is balanced tonal range",
+      "value": "natural grade close to source colours",
+      "category": "inferred",
+      "confidence": 0.63,
+      "source": "heuristic from saturation, black level, tint and contrast",
+      "module": "colors",
+      "detail": ""
+    },
+    {
+      "claim": "Key light direction: from the lower left (brightest subject quadrant: bottom_left)",
+      "value": "bottom_left",
+      "category": "inferred",
+      "confidence": 0.62,
+      "source": "subject luminance quadrants + background separation",
+      "module": "lighting",
+      "detail": ""
+    },
+    {
+      "claim": "Lit-to-shadow contrast is approximately 11.6:1 (3.5 stops)",
+      "value": 11.629,
+      "category": "observed",
+      "confidence": 0.7,
+      "source": "linear luminance percentiles within the subject region",
+      "module": "lighting",
+      "detail": ""
+    },
+    {
+      "claim": "Light quality reads as soft directional light with a broad transition",
+      "value": "soft directional light with a broad transition",
+      "category": "inferred",
+      "confidence": 0.58,
+      "source": "contrast ratio + tonal transition spread",
+      "module": "lighting",
+      "detail": ""
+    },
+    {
+      "claim": "Fill light: minimal fill; deep shadows with strong separation; ambient level: low ambient fill; deep shadows",
+      "value": "minimal fill; deep shadows with strong separation",
+      "category": "inferred",
+      "confidence": 0.6,
+      "source": "shadow-side luminance",
+      "module": "lighting",
+      "detail": ""
+    },
+    {
+      "claim": "not detected (edge/body luminance ratio 0.00)",
+      "value": 0.0,
+      "category": "inferred",
+      "confidence": 0.5,
+      "source": "subject border vs interior luminance",
+      "module": "lighting",
+      "detail": ""
+    },
+    {
+      "claim": "Exposure: balanced midtone exposure; clipped highlights 0.00%, clipped shadows 0.01%",
+      "value": {
+        "highlights_pct": 0.0,
+        "shadows_pct": 0.01
+      },
+      "category": "observed",
+      "confidence": 0.9,
+      "source": "L* percentile clipping",
+      "module": "lighting",
+      "detail": ""
+    },
+    {
+      "claim": "Light source type: artificial lighting with several visible point sources",
+      "value": "artificial lighting with several visible point sources",
+      "category": "uncertain",
+      "confidence": 0.5,
+      "source": "point lights + colour temperature + contrast",
+      "module": "lighting",
+      "detail": ""
+    },
+    {
+      "claim": "Depth of field reads as moderate depth of field (subject/background sharpness ratio 2.02, in-focus area 4%)",
+      "value": 2.016,
+      "category": "inferred",
+      "confidence": 0.66,
+      "source": "tile focus map + foreground/background edge energy",
+      "module": "camera",
+      "detail": ""
+    },
+    {
+      "claim": "Focus plane: sharpest detail sits above the subject centre",
+      "value": "sharpest detail sits above the subject centre",
+      "category": "inferred",
+      "confidence": 0.55,
+      "source": "focus-energy centroid vs subject centre",
+      "module": "camera",
+      "detail": ""
+    },
+    {
+      "claim": "Camera angle: approximately eye level; camera at roughly subject height",
+      "value": "approximately eye level",
+      "category": "inferred",
+      "confidence": 0.5,
+      "source": "horizon position + vanishing geometry",
+      "module": "camera",
+      "detail": ""
+    },
+    {
+      "claim": "Perspective: compressed / near-orthographic perspective (strength 0.12); minimal visible geometric distortion",
+      "value": 0.12,
+      "category": "inferred",
+      "confidence": 0.55,
+      "source": "vertical line convergence",
+      "module": "camera",
+      "detail": ""
+    },
+    {
+      "claim": "Lens appearance: apparent focal length cannot be established without EXIF; perspective gives only a broad class",
+      "value": "unknown",
+      "category": "inferred",
+      "confidence": 0.25,
+      "source": "perspective + depth-of-field heuristics",
+      "module": "camera",
+      "detail": ""
+    },
+    {
+      "claim": "Apparent subject distance: close to the camera",
+      "value": "close to the camera",
+      "category": "inferred",
+      "confidence": 0.5,
+      "source": "subject scale in frame",
+      "module": "camera",
+      "detail": ""
+    },
+    {
+      "claim": "Exact focal length and camera model cannot be established from the pixels; no EXIF camera data is present",
+      "value": null,
+      "category": "uncertain",
+      "confidence": 0.9,
+      "source": "exif",
+      "module": "camera",
+      "detail": ""
+    },
+    {
+      "claim": "Background palette: grey #987e5e, dark muted chocolate #3c3c34, beige #cbac87",
+      "value": [
+        {
+          "hex": "#987e5e",
+          "name": "grey",
+          "share": 0.4093
+        },
+        {
+          "hex": "#3c3c34",
+          "name": "dark muted chocolate",
+          "share": 0.3109
+        },
+        {
+          "hex": "#cbac87",
+          "name": "beige",
+          "share": 0.2386
+        }
+      ],
+      "category": "observed",
+      "confidence": 0.8,
+      "source": "k-means over background pixels",
+      "module": "background",
+      "detail": ""
+    },
+    {
+      "claim": "Background texture: smooth, low-detail background; simple background with little competing detail",
+      "value": "smooth, low-detail background",
+      "category": "inferred",
+      "confidence": 0.62,
+      "source": "background edge energy",
+      "module": "background",
+      "detail": ""
+    },
+    {
+      "claim": "Background depth: background clearly behind the subject plane and out of focus (background/subject sharpness ratio 0.00)",
+      "value": 0.0,
+      "category": "inferred",
+      "confidence": 0.65,
+      "source": "foreground/background edge energy",
+      "module": "background",
+      "detail": ""
+    },
+    {
+      "claim": "Subject/background separation: low separation; subject and background share similar tones",
+      "value": 0.0,
+      "category": "inferred",
+      "confidence": 0.6,
+      "source": "Lab colour distance + luminance difference",
+      "module": "background",
+      "detail": ""
+    },
+    {
+      "claim": "Background gradient: subtle uneven background tone",
+      "value": "subtle uneven background tone",
+      "category": "inferred",
+      "confidence": 0.55,
+      "source": "quadrant luminance",
+      "module": "background",
+      "detail": ""
+    },
+    {
+      "claim": "Sharpness: very sharp with fine detail (Laplacian variance 686, quality score 0.89)",
+      "value": 686.3,
+      "category": "observed",
+      "confidence": 0.78,
+      "source": "Laplacian variance / Tenengrad",
+      "module": "quality",
+      "detail": ""
+    },
+    {
+      "claim": "Noise: low noise (robust sigma 1.48); clean, smooth tonal areas",
+      "value": 0.185,
+      "category": "inferred",
+      "confidence": 0.58,
+      "source": "flat-region residual estimate",
+      "module": "quality",
+      "detail": ""
+    },
+    {
+      "claim": "Compression: no significant compression artifacts (blockiness ratio 0.98)",
+      "value": 0.984,
+      "category": "observed",
+      "confidence": 0.65,
+      "source": "8-pixel block-boundary analysis",
+      "module": "quality",
+      "detail": ""
+    },
+    {
+      "claim": "Dynamic range: 0.79 (L* 2nd-98th percentile); 0.01% of pixels clipped",
+      "value": 0.792,
+      "category": "observed",
+      "confidence": 0.85,
+      "source": "L* percentiles",
+      "module": "quality",
+      "detail": ""
+    },
+    {
+      "claim": "Motion blur: no significant directional motion blur detected (structure-tensor coherence 0.04)",
+      "value": 0.041,
+      "category": "inferred",
+      "confidence": 0.4,
+      "source": "structure tensor",
+      "module": "quality",
+      "detail": ""
+    },
+    {
+      "claim": "Overall quality: high visual quality",
+      "value": 0.91,
+      "category": "inferred",
+      "confidence": 0.62,
+      "source": "combined sharpness / noise / compression / range score",
+      "module": "quality",
+      "detail": ""
+    },
+    {
+      "claim": "Depth-related blur: moderate depth of field; focus plane sharpest detail sits above the subject centre",
+      "value": "moderate depth of field",
+      "category": "inferred",
+      "confidence": 0.6,
+      "source": "focus map",
+      "module": "quality",
+      "detail": ""
+    },
+    {
+      "claim": "Photographic style reads as architectural photography (confidence 78%)",
+      "value": "architectural photography",
+      "category": "observed",
+      "confidence": 0.8,
+      "source": "semantic reader + composition/lighting/colour cues",
+      "module": "style",
+      "detail": ""
+    },
+    {
+      "claim": "Style cues: strong symmetry and structured lines, semantic reader: architectural photography",
+      "value": [
+        "strong symmetry and structured lines",
+        "semantic reader: architectural photography"
+      ],
+      "category": "inferred",
+      "confidence": 0.55,
+      "source": "measured cues",
+      "module": "style",
+      "detail": ""
+    },
+    {
+      "claim": "Mood reads as monumental, calm, geometric",
+      "value": "monumental, calm, geometric",
+      "category": "inferred",
+      "confidence": 0.45,
+      "source": "tone, saturation and lighting",
+      "module": "style",
+      "detail": ""
+    },
+    {
+      "claim": "Semantic reader described main subject",
+      "value": "a symmetrical board-formed brutalist concrete colonnade receding in one-point perspective",
+      "category": "inferred",
+      "confidence": 0.78,
+      "source": "agent",
+      "module": "semantic",
+      "detail": "Description supplied by a vision model or the reviewing agent; it is not a pixel measurement."
+    },
+    {
+      "claim": "Semantic reader described subject appearance",
+      "value": "tall rectangular concrete pillars and overhead crossbeams with horizontal formwork lines and small tie holes",
+      "category": "inferred",
+      "confidence": 0.78,
+      "source": "agent",
+      "module": "semantic",
+      "detail": "Description supplied by a vision model or the reviewing agent; it is not a pixel measurement."
+    },
+    {
+      "claim": "Semantic reader described subject pose",
+      "value": "aligned straight along a central walkway toward a distant dark doorway",
+      "category": "inferred",
+      "confidence": 0.78,
+      "source": "agent",
+      "module": "semantic",
+      "detail": "Description supplied by a vision model or the reviewing agent; it is not a pixel measurement."
+    },
+    {
+      "claim": "Semantic reader described scene description",
+      "value": "an outdoor architectural courtyard under a clear deep blue sky with warm sunlight and crisp geometric shadows",
+      "category": "inferred",
+      "confidence": 0.78,
+      "source": "agent",
+      "module": "semantic",
+      "detail": "Description supplied by a vision model or the reviewing agent; it is not a pixel measurement."
+    },
+    {
+      "claim": "Semantic reader described materials and textures",
+      "value": "rough board-formed concrete, honed pale travertine stone tiles",
+      "category": "inferred",
+      "confidence": 0.78,
+      "source": "agent",
+      "module": "semantic",
+      "detail": "Description supplied by a vision model or the reviewing agent; it is not a pixel measurement."
+    },
+    {
+      "claim": "Semantic reader described photography style",
+      "value": "architectural photography",
+      "category": "inferred",
+      "confidence": 0.78,
+      "source": "agent",
+      "module": "semantic",
+      "detail": "Description supplied by a vision model or the reviewing agent; it is not a pixel measurement."
+    },
+    {
+      "claim": "Semantic reader described lighting direction",
+      "value": "hard directional sunlight from camera right",
+      "category": "inferred",
+      "confidence": 0.78,
+      "source": "agent",
+      "module": "semantic",
+      "detail": "Description supplied by a vision model or the reviewing agent; it is not a pixel measurement."
+    },
+    {
+      "claim": "Semantic reader described lighting quality",
+      "value": "warm, crisp sunlight casting sharp diagonal shadows across the walkway",
+      "category": "inferred",
+      "confidence": 0.78,
+      "source": "agent",
+      "module": "semantic",
+      "detail": "Description supplied by a vision model or the reviewing agent; it is not a pixel measurement."
+    },
+    {
+      "claim": "Semantic reader described camera angle",
+      "value": "eye-level straight-on one-point perspective centred in the corridor",
+      "category": "inferred",
+      "confidence": 0.78,
+      "source": "agent",
+      "module": "semantic",
+      "detail": "Description supplied by a vision model or the reviewing agent; it is not a pixel measurement."
+    },
+    {
+      "claim": "Semantic reader described lens appearance",
+      "value": "normal-to-wide architectural perspective with deep focus and straight verticals",
+      "category": "inferred",
+      "confidence": 0.78,
+      "source": "agent",
+      "module": "semantic",
+      "detail": "Description supplied by a vision model or the reviewing agent; it is not a pixel measurement."
+    },
+    {
+      "claim": "Semantic reader described depth of field",
+      "value": "deep focus throughout from foreground pillars to the far end",
+      "category": "inferred",
+      "confidence": 0.78,
+      "source": "agent",
+      "module": "semantic",
+      "detail": "Description supplied by a vision model or the reviewing agent; it is not a pixel measurement."
+    },
+    {
+      "claim": "Semantic reader described colour notes",
+      "value": "warm beige stone and sunlit concrete contrasted against cool shadow faces and deep blue sky",
+      "category": "inferred",
+      "confidence": 0.78,
+      "source": "agent",
+      "module": "semantic",
+      "detail": "Description supplied by a vision model or the reviewing agent; it is not a pixel measurement."
+    },
+    {
+      "claim": "Semantic reader described mood",
+      "value": "monumental, calm, geometric",
+      "category": "inferred",
+      "confidence": 0.78,
+      "source": "agent",
+      "module": "semantic",
+      "detail": "Description supplied by a vision model or the reviewing agent; it is not a pixel measurement."
+    },
+    {
+      "claim": "Semantic reader supplied a normalized subject box",
+      "value": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "category": "inferred",
+      "confidence": 0.78,
+      "source": "agent",
+      "module": "semantic",
+      "detail": ""
+    }
+  ],
+  "contradictions": [
+    {
+      "topic": "key-light direction",
+      "detail": "Pixel shading suggests light from the left, while the semantic reader described 'hard directional sunlight from camera right'.",
+      "resolution": "The measured direction drives the prompt geometry; the semantic description is kept as a competing reading.",
+      "severity": "medium"
+    }
+  ],
+  "uncertainties": [
+    "Exact camera body, lens model and capture settings are unknowable from pixels alone unless EXIF supplies them.",
+    "The subject's identity and anything outside the frame cannot be established from the image.",
+    "Lighting directions are inferred from shading and can be ambiguous on flat, frontal or heavily retouched images.",
+    "Heuristic scores (style, lens class, depth of field) are estimates with stated confidence, not measurements of the original scene.",
+    "No EXIF camera settings were present; all camera and lens values are visual estimates."
+  ],
+  "knowledge": [
+    {
+      "category": "prompt_examples",
+      "title": "Prompt reconstruction principles",
+      "path": "prompt_examples/reconstruction-principles.md",
+      "score": 0.1702,
+      "snippet": "# Prompt reconstruction principles A reconstruction prompt is a specification, not a mood board. Order information by what most affects similarity: subject identity and pose, framing and position, lighting, environment, lens/DOF, palette and grade, then surface detail and quality"
+    },
+    {
+      "category": "color_grading",
+      "title": "Colour grading description",
+      "path": "color_grading/grade-vocabulary.md",
+      "score": 0.1496,
+      "snippet": "# Colour grading description Describe the grade with four independent axes: hue balance, saturation, contrast, and black/white point. \"Teal and orange\" requires cool shadows and warm highlights, not merely a blue object and a warm object. Use near-neutral pixels so coloured props"
+    },
+    {
+      "category": "lighting",
+      "title": "Lighting diagnosis vocabulary",
+      "path": "lighting/lighting-vocabulary.md",
+      "score": 0.1426,
+      "snippet": "# Lighting diagnosis vocabulary Direction is read from the brightest side of the subject and the direction shadows fall. A bright upper-left subject quadrant with shadows toward the lower right is upper-left key light. Confirm against the background and any visible source; a brig"
+    },
+    {
+      "category": "prompt_examples",
+      "title": "Worked prompt patterns",
+      "path": "prompt_examples/prompt-patterns.md",
+      "score": 0.1182,
+      "snippet": "Architecture: \"Architectural photograph of [structure], [camera height and angle], [symmetry/vanishing geometry]. [Time of day and light direction]. [Material palette]. [Deep focus]. [Aspect ratio].\" Minimalist: \"Minimalist photograph of [single subject] surrounded by [negative s"
+    },
+    {
+      "category": "photography",
+      "title": "Product and still-life reconstruction",
+      "path": "photography/product-still-life.md",
+      "score": 0.1166,
+      "snippet": "# Product and still-life reconstruction A product photograph is an exercise in controlled geometry. Record the object's silhouette, the face presented to camera, label placement, reflective vs matte finish, and whether the object sits on a surface or floats. Background: seamless"
+    }
+  ],
+  "prompt": {
+    "mode": "text",
+    "universal": "A architectural photograph of a symmetrical board-formed brutalist concrete colonnade receding in one-point perspective with photographic, natural perspective, controlled lighting.\n\nTall rectangular concrete pillars and overhead crossbeams with horizontal formwork lines and small tie holes. Aligned straight along a central walkway toward a distant dark doorway. Paired concrete columns flank both sides of a tiled travertine walkway beneath repeating overhead lintels. Preserve the subject's exact visible proportions, features, pose and material character from the reference; do not substitute a different person or object.\n\nPlace the subject centred horizontally and centred vertically. The subject occupies approximately 100% of the frame area, matching the reference scale. Use tight, close framing. The subject is cropped by a frame edge as in the reference.\n\nCompose for a landscape frame at 43:24. Centred composition rather than rule of thirds. Symmetry reads as strong bilateral symmetry with a score of 0.89. Keep roughly 0% of the frame as quiet negative space. Visual balance: visually heavier in the upper half. Horizon placement: near the middle of the frame (about 50% from the top). Preserve the leading diagonal lines and their direction. Compressed depth; subject and background share a similar plane.\n\nCamera angle: eye-level straight-on one-point perspective centred in the corridor. Camera at roughly subject height. Horizon roll is about 0.0 degrees.\n\nApparent lens character: apparent focal length cannot be established without EXIF; perspective gives only a broad class; compressed / near-orthographic perspective. Visible lens behaviour: normal-to-wide architectural perspective with deep focus and straight verticals. Depth of field: moderate depth of field. Sharpest detail sits above the subject centre. Do not force a specific focal length; preserve the apparent perspective and depth-of-field behaviour.\n\nKey light comes hard directional sunlight from camera right. Lighting pattern reads as directional side light from the left. Lit-to-shadow ratio is about 11.63:1, approximately 3.5 stops. Warm, crisp sunlight casting sharp diagonal shadows across the walkway. Minimal fill; deep shadows with strong separation. Ambient level: low ambient fill; deep shadows. Visible or implied sources: low warm morning sun from camera right. Apparent light colour: neutral, around 6400 K as an estimate.\n\nShadows fall toward the upper right. Shadow character: soft-edged shadows; short to moderate shadows. Highlight clipping is 0.0% and shadow clipping is 0.0%. Highlights retain detail without significant clipping. Reflections: a few small specular highlights.\n\nAn outdoor architectural courtyard under a clear deep blue sky with warm sunlight and crisp geometric shadows. Background palette: grey #987e5e, dark muted chocolate #3c3c34, beige #cbac87. Background texture: smooth, low-detail background. Background complexity: simple background with little competing detail. Background depth: background clearly behind the subject plane and out of focus. Background gradient: subtle uneven background tone. Subject-to-background separation: low separation; subject and background share similar tones. Visible secondary elements in the background: clear blue sky, distant dark archway, trees faintly visible behind the left columns.\n\nDominant palette tan #a38562 at about 26%, tan #be9e7a at about 20%, charcoal #2c2d26 at about 16%; secondary olive #7f6d55, dark grey #4e4e48, light cream #f0d7af; accent sky blue #6aabda. Colour temperature reads as neutral; white balance appears near-neutral. Tonal tint: neutral shadows and neutral highlights.\n\nApply a natural grade close to source colours. Use naturally saturated colour with moderate contrast. Balanced tonal range. Black point 11 and white point 90 on a 0 to 100 lightness scale. Keep the grade consistent across the whole frame; do not introduce a different LUT or a split tone that is not measured.\n\nRough board-formed concrete, honed pale travertine stone tiles. Preserve the visible surface response of every material: skin, fabric weave, metal, glass, stone, wood, food or packaging as applicable. Materials must react plausibly to the measured light direction, with highlights and micro-texture matching the reference rather than a generic glossy finish.\n\nDepth of field reads as moderate depth of field. Focus plane: sharpest detail sits above the subject centre. Background clearly behind the subject plane and out of focus. Approximately 4% of the frame is in the sharp focus band. Preserve the amount and distribution of background blur; do not add artificial bokeh or sharpen the background beyond the reference.\n\nImage quality: very sharp with fine detail. Noise and grain: low noise; clean, smooth tonal areas. Compression character: no significant compression artifacts. Dynamic range: 0.79 across the measured lightness range. Overall quality target: high visual quality. Match the reference's level of detail; do not add artificial sharpening, denoising, HDR glow or a painterly finish.\n\nUse a 43:24 landscape aspect ratio. Reference dimensions are 1376 by 768 pixels. Keep the original framing and do not add letterboxing or extra borders.\n\nUse the reference image as the authoritative source for subject identity, pose, placement, scale, crop, lighting direction, background layout, colour palette and grade. Preserve the visual hierarchy and the relative positions and sizes of all objects. Do not add, remove, duplicate or substitute objects, people, text, logos or scenery. Do not change the framing, camera angle or aspect ratio. If a property is not specified above, follow the reference rather than inventing detail. Render a single photographic image, not a collage, illustration, UI mock-up, contact sheet or text overlay.\n",
+    "negative": "different subject, substituted person, extra people, extra objects, duplicated subject, changed pose, changed clothing, changed background, altered crop, changed aspect ratio, wrong lighting direction, flat lighting, overexposed highlights, crushed shadows, plastic skin, over-smoothed surfaces, oversaturated colours, HDR halos, artificial bokeh, blurry subject, invented text, garbled lettering, watermark, signature, logo, collage, contact sheet, illustration, painting, 3D render look, plastic surfaces, warped geometry, bent verticals, warped building, impossible perspective, invented windows, extra structures, tilt-shift miniature effect, asymmetric composition, portrait crop\n",
+    "extra_features": null,
+    "sections": {
+      "main_subject": "A architectural photograph of a symmetrical board-formed brutalist concrete colonnade receding in one-point perspective with photographic, natural perspective, controlled lighting.",
+      "subject_identity": "Tall rectangular concrete pillars and overhead crossbeams with horizontal formwork lines and small tie holes. Aligned straight along a central walkway toward a distant dark doorway. Paired concrete columns flank both sides of a tiled travertine walkway beneath repeating overhead lintels. Preserve the subject's exact visible proportions, features, pose and material character from the reference; do not substitute a different person or object.",
+      "placement_scale": "Place the subject centred horizontally and centred vertically. The subject occupies approximately 100% of the frame area, matching the reference scale. Use tight, close framing. The subject is cropped by a frame edge as in the reference.",
+      "composition": "Compose for a landscape frame at 43:24. Centred composition rather than rule of thirds. Symmetry reads as strong bilateral symmetry with a score of 0.89. Keep roughly 0% of the frame as quiet negative space. Visual balance: visually heavier in the upper half. Horizon placement: near the middle of the frame (about 50% from the top). Preserve the leading diagonal lines and their direction. Compressed depth; subject and background share a similar plane.",
+      "camera_angle": "Camera angle: eye-level straight-on one-point perspective centred in the corridor. Camera at roughly subject height. Horizon roll is about 0.0 degrees.",
+      "lens_perspective": "Apparent lens character: apparent focal length cannot be established without EXIF; perspective gives only a broad class; compressed / near-orthographic perspective. Visible lens behaviour: normal-to-wide architectural perspective with deep focus and straight verticals. Depth of field: moderate depth of field. Sharpest detail sits above the subject centre. Do not force a specific focal length; preserve the apparent perspective and depth-of-field behaviour.",
+      "lighting": "Key light comes hard directional sunlight from camera right. Lighting pattern reads as directional side light from the left. Lit-to-shadow ratio is about 11.63:1, approximately 3.5 stops. Warm, crisp sunlight casting sharp diagonal shadows across the walkway. Minimal fill; deep shadows with strong separation. Ambient level: low ambient fill; deep shadows. Visible or implied sources: low warm morning sun from camera right. Apparent light colour: neutral, around 6400 K as an estimate.",
+      "shadows": "Shadows fall toward the upper right. Shadow character: soft-edged shadows; short to moderate shadows. Highlight clipping is 0.0% and shadow clipping is 0.0%. Highlights retain detail without significant clipping. Reflections: a few small specular highlights.",
+      "background": "An outdoor architectural courtyard under a clear deep blue sky with warm sunlight and crisp geometric shadows. Background palette: grey #987e5e, dark muted chocolate #3c3c34, beige #cbac87. Background texture: smooth, low-detail background. Background complexity: simple background with little competing detail. Background depth: background clearly behind the subject plane and out of focus. Background gradient: subtle uneven background tone. Subject-to-background separation: low separation; subject and background share similar tones. Visible secondary elements in the background: clear blue sky, distant dark archway, trees faintly visible behind the left columns.",
+      "color_palette": "Dominant palette tan #a38562 at about 26%, tan #be9e7a at about 20%, charcoal #2c2d26 at about 16%; secondary olive #7f6d55, dark grey #4e4e48, light cream #f0d7af; accent sky blue #6aabda. Colour temperature reads as neutral; white balance appears near-neutral. Tonal tint: neutral shadows and neutral highlights.",
+      "color_grade": "Apply a natural grade close to source colours. Use naturally saturated colour with moderate contrast. Balanced tonal range. Black point 11 and white point 90 on a 0 to 100 lightness scale. Keep the grade consistent across the whole frame; do not introduce a different LUT or a split tone that is not measured.",
+      "materials_texture": "Rough board-formed concrete, honed pale travertine stone tiles. Preserve the visible surface response of every material: skin, fabric weave, metal, glass, stone, wood, food or packaging as applicable. Materials must react plausibly to the measured light direction, with highlights and micro-texture matching the reference rather than a generic glossy finish.",
+      "depth_of_field": "Depth of field reads as moderate depth of field. Focus plane: sharpest detail sits above the subject centre. Background clearly behind the subject plane and out of focus. Approximately 4% of the frame is in the sharp focus band. Preserve the amount and distribution of background blur; do not add artificial bokeh or sharpen the background beyond the reference.",
+      "image_quality": "Image quality: very sharp with fine detail. Noise and grain: low noise; clean, smooth tonal areas. Compression character: no significant compression artifacts. Dynamic range: 0.79 across the measured lightness range. Overall quality target: high visual quality. Match the reference's level of detail; do not add artificial sharpening, denoising, HDR glow or a painterly finish.",
+      "aspect_ratio": "Use a 43:24 landscape aspect ratio. Reference dimensions are 1376 by 768 pixels. Keep the original framing and do not add letterboxing or extra borders.",
+      "reference_fidelity": "Use the reference image as the authoritative source for subject identity, pose, placement, scale, crop, lighting direction, background layout, colour palette and grade. Preserve the visual hierarchy and the relative positions and sizes of all objects. Do not add, remove, duplicate or substitute objects, people, text, logos or scenery. Do not change the framing, camera angle or aspect ratio. If a property is not specified above, follow the reference rather than inventing detail. Render a single photographic image, not a collage, illustration, UI mock-up, contact sheet or text overlay."
+    },
+    "quality": {
+      "score": 100,
+      "passed": true,
+      "issues": [],
+      "warnings": [],
+      "coverage": {
+        "main_subject": true,
+        "subject_identity": true,
+        "placement_scale": true,
+        "composition": true,
+        "camera_angle": true,
+        "lens_perspective": true,
+        "lighting": true,
+        "shadows": true,
+        "background": true,
+        "color_palette": true,
+        "color_grade": true,
+        "materials_texture": true,
+        "depth_of_field": true,
+        "image_quality": true,
+        "aspect_ratio": true,
+        "reference_fidelity": true
+      }
+    },
+    "adaptations": {
+      "midjourney": "A architectural photograph of a symmetrical board-formed brutalist concrete colonnade receding in one-point perspective with photographic, natural perspective, controlled lighting.\n\nTall rectangular concrete pillars and overhead crossbeams with horizontal formwork lines and small tie holes. Aligned straight along a central walkway toward a distant dark doorway. Paired concrete columns flank both sides of a tiled travertine walkway beneath repeating overhead lintels. Preserve the subject's exact visible proportions, features, pose and material character from the reference; do not substitute a different person or object.\n\nPlace the subject centred horizontally and centred vertically. The subject occupies approximately 100% of the frame area, matching the reference scale. Use tight, close framing. The subject is cropped by a frame edge as in the reference.\n\nCompose for a landscape frame at 43:24. Centred composition rather than rule of thirds. Symmetry reads as strong bilateral symmetry with a score of 0.89. Keep roughly 0% of the frame as quiet negative space. Visual balance: visually heavier in the upper half. Horizon placement: near the middle of the frame (about 50% from the top). Preserve the leading diagonal lines and their direction. Compressed depth; subject and background share a similar plane.\n\nCamera angle: eye-level straight-on one-point perspective centred in the corridor. Camera at roughly subject height. Horizon roll is about 0.0 degrees.\n\nApparent lens character: apparent focal length cannot be established without EXIF; perspective gives only a broad class; compressed / near-orthographic perspective. Visible lens behaviour: normal-to-wide architectural perspective with deep focus and straight verticals. Depth of field: moderate depth of field. Sharpest detail sits above the subject centre. Do not force a specific focal length; preserve the apparent perspective and depth-of-field behaviour.\n\nKey light comes hard directional sunlight from camera right. Lighting pattern reads as directional side light from the left. Lit-to-shadow ratio is about 11.63:1, approximately 3.5 stops. Warm, crisp sunlight casting sharp diagonal shadows across the walkway. Minimal fill; deep shadows with strong separation. Ambient level: low ambient fill; deep shadows. Visible or implied sources: low warm morning sun from camera right. Apparent light colour: neutral, around 6400 K as an estimate.\n\nShadows fall toward the upper right. Shadow character: soft-edged shadows; short to moderate shadows. Highlight clipping is 0.0% and shadow clipping is 0.0%. Highlights retain detail without significant clipping. Reflections: a few small specular highlights.\n\nAn outdoor architectural courtyard under a clear deep blue sky with warm sunlight and crisp geometric shadows. Background palette: grey #987e5e, dark muted chocolate #3c3c34, beige #cbac87. Background texture: smooth, low-detail background. Background complexity: simple background with little competing detail. Background depth: background clearly behind the subject plane and out of focus. Background gradient: subtle uneven background tone. Subject-to-background separation: low separation; subject and background share similar tones. Visible secondary elements in the background: clear blue sky, distant dark archway, trees faintly visible behind the left columns.\n\nDominant palette tan #a38562 at about 26%, tan #be9e7a at about 20%, charcoal #2c2d26 at about 16%; secondary olive #7f6d55, dark grey #4e4e48, light cream #f0d7af; accent sky blue #6aabda. Colour temperature reads as neutral; white balance appears near-neutral. Tonal tint: neutral shadows and neutral highlights.\n\nApply a natural grade close to source colours. Use naturally saturated colour with moderate contrast. Balanced tonal range. Black point 11 and white point 90 on a 0 to 100 lightness scale. Keep the grade consistent across the whole frame; do not introduce a different LUT or a split tone that is not measured.\n\nRough board-formed concrete, honed pale travertine stone tiles. Preserve the visible surface response of every material: skin, fabric weave, metal, glass, stone, wood, food or packaging as applicable. Materials must react plausibly to the measured light direction, with highlights and micro-texture matching the reference rather than a generic glossy finish.\n\nDepth of field reads as moderate depth of field. Focus plane: sharpest detail sits above the subject centre. Background clearly behind the subject plane and out of focus. Approximately 4% of the frame is in the sharp focus band. Preserve the amount and distribution of background blur; do not add artificial bokeh or sharpen the background beyond the reference.\n\nImage quality: very sharp with fine detail. Noise and grain: low noise; clean, smooth tonal areas. Compression character: no significant compression artifacts. Dynamic range: 0.79 across the measured lightness range. Overall quality target: high visual quality. Match the reference's level of detail; do not add artificial sharpening, denoising, HDR glow or a painterly finish.\n\nUse a 43:24 landscape aspect ratio. Reference dimensions are 1376 by 768 pixels. Keep the original framing and do not add letterboxing or extra borders.\n\nUse the reference image as the authoritative source for subject identity, pose, placement, scale, crop, lighting direction, background layout, colour palette and grade. Preserve the visual hierarchy and the relative positions and sizes of all objects. Do not add, remove, duplicate or substitute objects, people, text, logos or scenery. Do not change the framing, camera angle or aspect ratio. If a property is not specified above, follow the reference rather than inventing detail. Render a single photographic image, not a collage, illustration, UI mock-up, contact sheet or text overlay. --ar 43:24",
+      "stable_diffusion": "Positive prompt:\nA architectural photograph of a symmetrical board-formed brutalist concrete colonnade receding in one-point perspective with photographic, natural perspective, controlled lighting.\n\nTall rectangular concrete pillars and overhead crossbeams with horizontal formwork lines and small tie holes. Aligned straight along a central walkway toward a distant dark doorway. Paired concrete columns flank both sides of a tiled travertine walkway beneath repeating overhead lintels. Preserve the subject's exact visible proportions, features, pose and material character from the reference; do not substitute a different person or object.\n\nPlace the subject centred horizontally and centred vertically. The subject occupies approximately 100% of the frame area, matching the reference scale. Use tight, close framing. The subject is cropped by a frame edge as in the reference.\n\nCompose for a landscape frame at 43:24. Centred composition rather than rule of thirds. Symmetry reads as strong bilateral symmetry with a score of 0.89. Keep roughly 0% of the frame as quiet negative space. Visual balance: visually heavier in the upper half. Horizon placement: near the middle of the frame (about 50% from the top). Preserve the leading diagonal lines and their direction. Compressed depth; subject and background share a similar plane.\n\nCamera angle: eye-level straight-on one-point perspective centred in the corridor. Camera at roughly subject height. Horizon roll is about 0.0 degrees.\n\nApparent lens character: apparent focal length cannot be established without EXIF; perspective gives only a broad class; compressed / near-orthographic perspective. Visible lens behaviour: normal-to-wide architectural perspective with deep focus and straight verticals. Depth of field: moderate depth of field. Sharpest detail sits above the subject centre. Do not force a specific focal length; preserve the apparent perspective and depth-of-field behaviour.\n\nKey light comes hard directional sunlight from camera right. Lighting pattern reads as directional side light from the left. Lit-to-shadow ratio is about 11.63:1, approximately 3.5 stops. Warm, crisp sunlight casting sharp diagonal shadows across the walkway. Minimal fill; deep shadows with strong separation. Ambient level: low ambient fill; deep shadows. Visible or implied sources: low warm morning sun from camera right. Apparent light colour: neutral, around 6400 K as an estimate.\n\nShadows fall toward the upper right. Shadow character: soft-edged shadows; short to moderate shadows. Highlight clipping is 0.0% and shadow clipping is 0.0%. Highlights retain detail without significant clipping. Reflections: a few small specular highlights.\n\nAn outdoor architectural courtyard under a clear deep blue sky with warm sunlight and crisp geometric shadows. Background palette: grey #987e5e, dark muted chocolate #3c3c34, beige #cbac87. Background texture: smooth, low-detail background. Background complexity: simple background with little competing detail. Background depth: background clearly behind the subject plane and out of focus. Background gradient: subtle uneven background tone. Subject-to-background separation: low separation; subject and background share similar tones. Visible secondary elements in the background: clear blue sky, distant dark archway, trees faintly visible behind the left columns.\n\nDominant palette tan #a38562 at about 26%, tan #be9e7a at about 20%, charcoal #2c2d26 at about 16%; secondary olive #7f6d55, dark grey #4e4e48, light cream #f0d7af; accent sky blue #6aabda. Colour temperature reads as neutral; white balance appears near-neutral. Tonal tint: neutral shadows and neutral highlights.\n\nApply a natural grade close to source colours. Use naturally saturated colour with moderate contrast. Balanced tonal range. Black point 11 and white point 90 on a 0 to 100 lightness scale. Keep the grade consistent across the whole frame; do not introduce a different LUT or a split tone that is not measured.\n\nRough board-formed concrete, honed pale travertine stone tiles. Preserve the visible surface response of every material: skin, fabric weave, metal, glass, stone, wood, food or packaging as applicable. Materials must react plausibly to the measured light direction, with highlights and micro-texture matching the reference rather than a generic glossy finish.\n\nDepth of field reads as moderate depth of field. Focus plane: sharpest detail sits above the subject centre. Background clearly behind the subject plane and out of focus. Approximately 4% of the frame is in the sharp focus band. Preserve the amount and distribution of background blur; do not add artificial bokeh or sharpen the background beyond the reference.\n\nImage quality: very sharp with fine detail. Noise and grain: low noise; clean, smooth tonal areas. Compression character: no significant compression artifacts. Dynamic range: 0.79 across the measured lightness range. Overall quality target: high visual quality. Match the reference's level of detail; do not add artificial sharpening, denoising, HDR glow or a painterly finish.\n\nUse a 43:24 landscape aspect ratio. Reference dimensions are 1376 by 768 pixels. Keep the original framing and do not add letterboxing or extra borders.\n\nUse the reference image as the authoritative source for subject identity, pose, placement, scale, crop, lighting direction, background layout, colour palette and grade. Preserve the visual hierarchy and the relative positions and sizes of all objects. Do not add, remove, duplicate or substitute objects, people, text, logos or scenery. Do not change the framing, camera angle or aspect ratio. If a property is not specified above, follow the reference rather than inventing detail. Render a single photographic image, not a collage, illustration, UI mock-up, contact sheet or text overlay.\n\nNegative prompt:\ndifferent subject, substituted person, extra people, extra objects, duplicated subject, changed pose, changed clothing, changed background, altered crop, changed aspect ratio, wrong lighting direction, flat lighting, overexposed highlights, crushed shadows, plastic skin, over-smoothed surfaces, oversaturated colours, HDR halos, artificial bokeh, blurry subject, invented text, garbled lettering, watermark, signature, logo, collage, contact sheet, illustration, painting, 3D render look, plastic surfaces, warped geometry, bent verticals, warped building, impossible perspective, invented windows, extra structures, tilt-shift miniature effect, asymmetric composition, portrait crop",
+      "flux_dalle_gemini": "A architectural photograph of a symmetrical board-formed brutalist concrete colonnade receding in one-point perspective with photographic, natural perspective, controlled lighting.\n\nTall rectangular concrete pillars and overhead crossbeams with horizontal formwork lines and small tie holes. Aligned straight along a central walkway toward a distant dark doorway. Paired concrete columns flank both sides of a tiled travertine walkway beneath repeating overhead lintels. Preserve the subject's exact visible proportions, features, pose and material character from the reference; do not substitute a different person or object.\n\nPlace the subject centred horizontally and centred vertically. The subject occupies approximately 100% of the frame area, matching the reference scale. Use tight, close framing. The subject is cropped by a frame edge as in the reference.\n\nCompose for a landscape frame at 43:24. Centred composition rather than rule of thirds. Symmetry reads as strong bilateral symmetry with a score of 0.89. Keep roughly 0% of the frame as quiet negative space. Visual balance: visually heavier in the upper half. Horizon placement: near the middle of the frame (about 50% from the top). Preserve the leading diagonal lines and their direction. Compressed depth; subject and background share a similar plane.\n\nCamera angle: eye-level straight-on one-point perspective centred in the corridor. Camera at roughly subject height. Horizon roll is about 0.0 degrees.\n\nApparent lens character: apparent focal length cannot be established without EXIF; perspective gives only a broad class; compressed / near-orthographic perspective. Visible lens behaviour: normal-to-wide architectural perspective with deep focus and straight verticals. Depth of field: moderate depth of field. Sharpest detail sits above the subject centre. Do not force a specific focal length; preserve the apparent perspective and depth-of-field behaviour.\n\nKey light comes hard directional sunlight from camera right. Lighting pattern reads as directional side light from the left. Lit-to-shadow ratio is about 11.63:1, approximately 3.5 stops. Warm, crisp sunlight casting sharp diagonal shadows across the walkway. Minimal fill; deep shadows with strong separation. Ambient level: low ambient fill; deep shadows. Visible or implied sources: low warm morning sun from camera right. Apparent light colour: neutral, around 6400 K as an estimate.\n\nShadows fall toward the upper right. Shadow character: soft-edged shadows; short to moderate shadows. Highlight clipping is 0.0% and shadow clipping is 0.0%. Highlights retain detail without significant clipping. Reflections: a few small specular highlights.\n\nAn outdoor architectural courtyard under a clear deep blue sky with warm sunlight and crisp geometric shadows. Background palette: grey #987e5e, dark muted chocolate #3c3c34, beige #cbac87. Background texture: smooth, low-detail background. Background complexity: simple background with little competing detail. Background depth: background clearly behind the subject plane and out of focus. Background gradient: subtle uneven background tone. Subject-to-background separation: low separation; subject and background share similar tones. Visible secondary elements in the background: clear blue sky, distant dark archway, trees faintly visible behind the left columns.\n\nDominant palette tan #a38562 at about 26%, tan #be9e7a at about 20%, charcoal #2c2d26 at about 16%; secondary olive #7f6d55, dark grey #4e4e48, light cream #f0d7af; accent sky blue #6aabda. Colour temperature reads as neutral; white balance appears near-neutral. Tonal tint: neutral shadows and neutral highlights.\n\nApply a natural grade close to source colours. Use naturally saturated colour with moderate contrast. Balanced tonal range. Black point 11 and white point 90 on a 0 to 100 lightness scale. Keep the grade consistent across the whole frame; do not introduce a different LUT or a split tone that is not measured.\n\nRough board-formed concrete, honed pale travertine stone tiles. Preserve the visible surface response of every material: skin, fabric weave, metal, glass, stone, wood, food or packaging as applicable. Materials must react plausibly to the measured light direction, with highlights and micro-texture matching the reference rather than a generic glossy finish.\n\nDepth of field reads as moderate depth of field. Focus plane: sharpest detail sits above the subject centre. Background clearly behind the subject plane and out of focus. Approximately 4% of the frame is in the sharp focus band. Preserve the amount and distribution of background blur; do not add artificial bokeh or sharpen the background beyond the reference.\n\nImage quality: very sharp with fine detail. Noise and grain: low noise; clean, smooth tonal areas. Compression character: no significant compression artifacts. Dynamic range: 0.79 across the measured lightness range. Overall quality target: high visual quality. Match the reference's level of detail; do not add artificial sharpening, denoising, HDR glow or a painterly finish.\n\nUse a 43:24 landscape aspect ratio. Reference dimensions are 1376 by 768 pixels. Keep the original framing and do not add letterboxing or extra borders.\n\nUse the reference image as the authoritative source for subject identity, pose, placement, scale, crop, lighting direction, background layout, colour palette and grade. Preserve the visual hierarchy and the relative positions and sizes of all objects. Do not add, remove, duplicate or substitute objects, people, text, logos or scenery. Do not change the framing, camera angle or aspect ratio. If a property is not specified above, follow the reference rather than inventing detail. Render a single photographic image, not a collage, illustration, UI mock-up, contact sheet or text overlay.",
+      "concise": "architectural photograph of a symmetrical board-formed brutalist concrete colonnade receding in one-point perspective. Subject centred horizontally, centred vertically, occupying about 100% of the frame. tight, close framing. Key light hard directional sunlight from camera right, 11.63:1 ratio, warm, crisp sunlight casting sharp diagonal shadows across the walkway. smooth, low-detail background; palette tan #a38562, tan #be9e7a, charcoal #2c2d26. moderate depth of field; natural grade close to source colours; 43:24."
+    }
+  },
+  "provider": {
+    "requested": false,
+    "status": "ok",
+    "provider": "agent",
+    "model": null,
+    "error": null,
+    "cached": false,
+    "duration_seconds": null
+  },
+  "limitations": [
+    "Measurements come from a bounded-size RGB copy of the image; very fine detail below that resolution is not measured.",
+    "The engine is deterministic and does not train on, memorise or reproduce the reference image.",
+    "No identity recognition is performed; detected faces are reported as regions only.",
+    "Quality limits prompt confidence: high visual quality."
+  ],
+  "export": {
+    "generated_at": "2026-12-05T04:53:28.213013+00:00",
+    "generator": "rea-image",
+    "schema_version": "1.0"
+  }
+}

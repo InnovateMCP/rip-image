@@ -1,0 +1,74 @@
+{
+  "module": "subject",
+  "source": {
+    "filename": "input.jpg",
+    "sha256": "ac775493e908ee5953d2abfb8f5ce31afc1af358b9557cdfe87f8ccbdcf24913",
+    "width": 896,
+    "height": 1200
+  },
+  "generated_at": "2026-12-05T04:53:30.560972+00:00",
+  "count": 4,
+  "categories": {
+    "observed": 2,
+    "inferred": 2,
+    "uncertain": 0
+  },
+  "evidence": [
+    {
+      "claim": "Primary subject region: x=0.62, y=0.68, width=0.55, height=0.31 (normalized)",
+      "value": {
+        "center": [
+          0.625,
+          0.675
+        ],
+        "box": [
+          0.35,
+          0.52,
+          0.55,
+          0.31
+        ]
+      },
+      "category": "observed",
+      "confidence": 0.9,
+      "source": "semantic reader + pixels",
+      "module": "subject",
+      "detail": ""
+    },
+    {
+      "claim": "Subject occupies approximately 23.9% of the frame",
+      "value": 0.239,
+      "category": "observed",
+      "confidence": 0.78,
+      "source": "segmentation",
+      "module": "subject",
+      "detail": ""
+    },
+    {
+      "claim": "Subject isolation score 0.72 (colour separation 0.69, relative sharpness 1.91)",
+      "value": {
+        "isolation": 0.724,
+        "color_contrast": 0.69,
+        "sharpness_ratio": 1.911
+      },
+      "category": "inferred",
+      "confidence": 0.68,
+      "source": "pixel_measurement",
+      "module": "subject",
+      "detail": ""
+    },
+    {
+      "claim": "Subject box was supplied by the semantic reader and refined against pixels",
+      "value": [
+        0.35,
+        0.52,
+        0.55,
+        0.31
+      ],
+      "category": "inferred",
+      "confidence": 0.85,
+      "source": "semantic_reader",
+      "module": "subject",
+      "detail": ""
+    }
+  ]
+}

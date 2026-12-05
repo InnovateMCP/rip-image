@@ -1,0 +1,79 @@
+{
+  "module": "background",
+  "source": {
+    "filename": "input.jpg",
+    "sha256": "922160bdd63f3e22c828ec9c118d1d23fa5162bda73eb3c4af2eed5af9ea724c",
+    "width": 1376,
+    "height": 768
+  },
+  "generated_at": "2026-12-05T04:53:28.215259+00:00",
+  "count": 5,
+  "categories": {
+    "observed": 1,
+    "inferred": 4,
+    "uncertain": 0
+  },
+  "evidence": [
+    {
+      "claim": "Background palette: grey #987e5e, dark muted chocolate #3c3c34, beige #cbac87",
+      "value": [
+        {
+          "hex": "#987e5e",
+          "name": "grey",
+          "share": 0.4093
+        },
+        {
+          "hex": "#3c3c34",
+          "name": "dark muted chocolate",
+          "share": 0.3109
+        },
+        {
+          "hex": "#cbac87",
+          "name": "beige",
+          "share": 0.2386
+        }
+      ],
+      "category": "observed",
+      "confidence": 0.8,
+      "source": "k-means over background pixels",
+      "module": "background",
+      "detail": ""
+    },
+    {
+      "claim": "Background texture: smooth, low-detail background; simple background with little competing detail",
+      "value": "smooth, low-detail background",
+      "category": "inferred",
+      "confidence": 0.62,
+      "source": "background edge energy",
+      "module": "background",
+      "detail": ""
+    },
+    {
+      "claim": "Background depth: background clearly behind the subject plane and out of focus (background/subject sharpness ratio 0.00)",
+      "value": 0.0,
+      "category": "inferred",
+      "confidence": 0.65,
+      "source": "foreground/background edge energy",
+      "module": "background",
+      "detail": ""
+    },
+    {
+      "claim": "Subject/background separation: low separation; subject and background share similar tones",
+      "value": 0.0,
+      "category": "inferred",
+      "confidence": 0.6,
+      "source": "Lab colour distance + luminance difference",
+      "module": "background",
+      "detail": ""
+    },
+    {
+      "claim": "Background gradient: subtle uneven background tone",
+      "value": "subtle uneven background tone",
+      "category": "inferred",
+      "confidence": 0.55,
+      "source": "quadrant luminance",
+      "module": "background",
+      "detail": ""
+    }
+  ]
+}

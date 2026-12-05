@@ -1,0 +1,66 @@
+{
+  "module": "metadata",
+  "source": {
+    "filename": "input.jpg",
+    "sha256": "922160bdd63f3e22c828ec9c118d1d23fa5162bda73eb3c4af2eed5af9ea724c",
+    "width": 1376,
+    "height": 768
+  },
+  "generated_at": "2026-12-05T04:53:28.215259+00:00",
+  "count": 5,
+  "categories": {
+    "observed": 4,
+    "inferred": 0,
+    "uncertain": 1
+  },
+  "evidence": [
+    {
+      "claim": "Original dimensions: 1376 x 768 px (1.06 MP)",
+      "value": {
+        "width": 1376,
+        "height": 768
+      },
+      "category": "observed",
+      "confidence": 1.0,
+      "source": "pixel_measurement",
+      "module": "metadata",
+      "detail": ""
+    },
+    {
+      "claim": "Aspect ratio: 43:24 (1.7917)",
+      "value": 1.7917,
+      "category": "observed",
+      "confidence": 1.0,
+      "source": "pixel_measurement",
+      "module": "metadata",
+      "detail": ""
+    },
+    {
+      "claim": "File format: JPEG; colour mode: RGB",
+      "value": "JPEG",
+      "category": "observed",
+      "confidence": 1.0,
+      "source": "file_header",
+      "module": "metadata",
+      "detail": ""
+    },
+    {
+      "claim": "Frame orientation: landscape",
+      "value": "landscape",
+      "category": "observed",
+      "confidence": 1.0,
+      "source": "pixel_measurement",
+      "module": "metadata",
+      "detail": ""
+    },
+    {
+      "claim": "No EXIF metadata is present; camera, lens and exposure cannot be confirmed from the file",
+      "value": null,
+      "category": "uncertain",
+      "confidence": 0.95,
+      "source": "exif",
+      "module": "metadata",
+      "detail": ""
+    }
+  ]
+}

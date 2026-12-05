@@ -1,0 +1,58 @@
+{
+  "source": "input.jpg",
+  "sha256": "ac775493e908ee5953d2abfb8f5ce31afc1af358b9557cdfe87f8ccbdcf24913",
+  "generated_at": "2026-12-05T04:53:30.560972+00:00",
+  "modules": {
+    "metadata": {
+      "file": "evidence/metadata.json",
+      "count": 5,
+      "required": true
+    },
+    "subject": {
+      "file": "evidence/subject.json",
+      "count": 4,
+      "required": false
+    },
+    "composition": {
+      "file": "evidence/composition.json",
+      "count": 6,
+      "required": true
+    },
+    "colors": {
+      "file": "evidence/colors.json",
+      "count": 4,
+      "required": true
+    },
+    "lighting": {
+      "file": "evidence/lighting.json",
+      "count": 8,
+      "required": true
+    },
+    "camera": {
+      "file": "evidence/camera.json",
+      "count": 7,
+      "required": false
+    },
+    "background": {
+      "file": "evidence/background.json",
+      "count": 5,
+      "required": false
+    },
+    "quality": {
+      "file": "evidence/quality.json",
+      "count": 7,
+      "required": true
+    },
+    "style": {
+      "file": "evidence/style.json",
+      "count": 4,
+      "required": false
+    },
+    "semantic": {
+      "file": "evidence/semantic.json",
+      "count": 14,
+      "required": false
+    }
+  },
+  "total": 64
+}

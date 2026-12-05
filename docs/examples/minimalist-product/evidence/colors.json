@@ -1,0 +1,74 @@
+{
+  "module": "colors",
+  "source": {
+    "filename": "input.jpg",
+    "sha256": "ac775493e908ee5953d2abfb8f5ce31afc1af358b9557cdfe87f8ccbdcf24913",
+    "width": 896,
+    "height": 1200
+  },
+  "generated_at": "2026-12-05T04:53:30.571626+00:00",
+  "count": 4,
+  "categories": {
+    "observed": 2,
+    "inferred": 2,
+    "uncertain": 0
+  },
+  "evidence": [
+    {
+      "claim": "Dominant palette: light grey #ddd8cf (60%), light grey #cfc8bd (22%), muted tan #b8a790 (11%)",
+      "value": [
+        {
+          "hex": "#ddd8cf",
+          "name": "light grey",
+          "share": 0.5973
+        },
+        {
+          "hex": "#cfc8bd",
+          "name": "light grey",
+          "share": 0.2177
+        },
+        {
+          "hex": "#b8a790",
+          "name": "muted tan",
+          "share": 0.1072
+        }
+      ],
+      "category": "observed",
+      "confidence": 0.86,
+      "source": "k-means colour clustering",
+      "module": "colors",
+      "detail": ""
+    },
+    {
+      "claim": "Mean saturation 0.09, contrast 0.19, brightness 0.78",
+      "value": {
+        "saturation": 0.089,
+        "contrast": 0.188,
+        "brightness": 0.783
+      },
+      "category": "observed",
+      "confidence": 0.9,
+      "source": "pixel_measurement",
+      "module": "colors",
+      "detail": ""
+    },
+    {
+      "claim": "Apparent colour temperature is neutral (roughly 6200 K, inferred from neutral pixels); white balance reads as near-neutral",
+      "value": 6200,
+      "category": "inferred",
+      "confidence": 0.58,
+      "source": "neutral-pixel estimate",
+      "module": "colors",
+      "detail": ""
+    },
+    {
+      "claim": "Colour grade reads as muted, low-saturation grade; tonal distribution is high-key / bright overall",
+      "value": "muted, low-saturation grade",
+      "category": "inferred",
+      "confidence": 0.63,
+      "source": "heuristic from saturation, black level, tint and contrast",
+      "module": "colors",
+      "detail": ""
+    }
+  ]
+}

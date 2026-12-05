@@ -1,0 +1,58 @@
+{
+  "module": "style",
+  "source": {
+    "filename": "input.jpg",
+    "sha256": "ac775493e908ee5953d2abfb8f5ce31afc1af358b9557cdfe87f8ccbdcf24913",
+    "width": 896,
+    "height": 1200
+  },
+  "generated_at": "2026-12-05T04:53:30.575478+00:00",
+  "count": 4,
+  "categories": {
+    "observed": 1,
+    "inferred": 2,
+    "uncertain": 1
+  },
+  "evidence": [
+    {
+      "claim": "Photographic style reads as commercial / product photography (confidence 78%)",
+      "value": "commercial / product photography",
+      "category": "observed",
+      "confidence": 0.8,
+      "source": "semantic reader + composition/lighting/colour cues",
+      "module": "style",
+      "detail": ""
+    },
+    {
+      "claim": "Style cues: semantic reader: commercial / product photography",
+      "value": [
+        "semantic reader: commercial / product photography"
+      ],
+      "category": "inferred",
+      "confidence": 0.55,
+      "source": "measured cues",
+      "module": "style",
+      "detail": ""
+    },
+    {
+      "claim": "Mood reads as calm, minimalist, refined",
+      "value": "calm, minimalist, refined",
+      "category": "inferred",
+      "confidence": 0.45,
+      "source": "tone, saturation and lighting",
+      "module": "style",
+      "detail": ""
+    },
+    {
+      "claim": "Alternative styles remain plausible: architectural photography",
+      "value": [
+        "architectural photography"
+      ],
+      "category": "uncertain",
+      "confidence": 0.35,
+      "source": "scores close to the primary",
+      "module": "style",
+      "detail": ""
+    }
+  ]
+}

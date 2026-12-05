@@ -1,0 +1,81 @@
+{
+  "module": "camera",
+  "source": {
+    "filename": "input.jpg",
+    "sha256": "ac775493e908ee5953d2abfb8f5ce31afc1af358b9557cdfe87f8ccbdcf24913",
+    "width": 896,
+    "height": 1200
+  },
+  "generated_at": "2026-12-05T04:53:30.571626+00:00",
+  "count": 7,
+  "categories": {
+    "observed": 0,
+    "inferred": 6,
+    "uncertain": 1
+  },
+  "evidence": [
+    {
+      "claim": "Depth of field reads as moderate depth of field (subject/background sharpness ratio 1.91, in-focus area 7%)",
+      "value": 1.911,
+      "category": "inferred",
+      "confidence": 0.66,
+      "source": "tile focus map + foreground/background edge energy",
+      "module": "camera",
+      "detail": ""
+    },
+    {
+      "claim": "Focus plane: sharpest detail sits above the subject centre",
+      "value": "sharpest detail sits above the subject centre",
+      "category": "inferred",
+      "confidence": 0.55,
+      "source": "focus-energy centroid vs subject centre",
+      "module": "camera",
+      "detail": ""
+    },
+    {
+      "claim": "Camera angle: low angle, looking slightly upward; camera below the subject",
+      "value": "low angle, looking slightly upward",
+      "category": "inferred",
+      "confidence": 0.5,
+      "source": "horizon position + vanishing geometry",
+      "module": "camera",
+      "detail": ""
+    },
+    {
+      "claim": "Perspective: strong converging perspective (strength 1.00); visible perspective convergence; verticals lean toward a vanishing point",
+      "value": 1.0,
+      "category": "inferred",
+      "confidence": 0.55,
+      "source": "vertical line convergence",
+      "module": "camera",
+      "detail": ""
+    },
+    {
+      "claim": "Lens appearance: apparent wide-angle perspective (inferred)",
+      "value": "wide-angle",
+      "category": "inferred",
+      "confidence": 0.4,
+      "source": "perspective + depth-of-field heuristics",
+      "module": "camera",
+      "detail": ""
+    },
+    {
+      "claim": "Apparent subject distance: medium-close to the camera",
+      "value": "medium-close to the camera",
+      "category": "inferred",
+      "confidence": 0.5,
+      "source": "subject scale in frame",
+      "module": "camera",
+      "detail": ""
+    },
+    {
+      "claim": "Exact focal length and camera model cannot be established from the pixels; no EXIF camera data is present",
+      "value": null,
+      "category": "uncertain",
+      "confidence": 0.9,
+      "source": "exif",
+      "module": "camera",
+      "detail": ""
+    }
+  ]
+}

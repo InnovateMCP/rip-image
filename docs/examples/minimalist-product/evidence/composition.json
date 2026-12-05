@@ -1,0 +1,82 @@
+{
+  "module": "composition",
+  "source": {
+    "filename": "input.jpg",
+    "sha256": "ac775493e908ee5953d2abfb8f5ce31afc1af358b9557cdfe87f8ccbdcf24913",
+    "width": 896,
+    "height": 1200
+  },
+  "generated_at": "2026-12-05T04:53:30.560972+00:00",
+  "count": 6,
+  "categories": {
+    "observed": 2,
+    "inferred": 4,
+    "uncertain": 0
+  },
+  "evidence": [
+    {
+      "claim": "Subject placement: lower right; subject on a rule-of-thirds intersection",
+      "value": {
+        "center": [
+          0.625,
+          0.675
+        ],
+        "placement": "lower right"
+      },
+      "category": "observed",
+      "confidence": 0.8,
+      "source": "saliency centroid + subject mask",
+      "module": "composition",
+      "detail": ""
+    },
+    {
+      "claim": "Subject scale: large within the frame; medium-close framing; subject is fully contained within the frame",
+      "value": 0.239,
+      "category": "observed",
+      "confidence": 0.82,
+      "source": "subject mask area",
+      "module": "composition",
+      "detail": ""
+    },
+    {
+      "claim": "Bilateral symmetry score 0.93 (strong bilateral symmetry)",
+      "value": 0.928,
+      "category": "inferred",
+      "confidence": 0.6,
+      "source": "mirror comparison of luminance and edges",
+      "module": "composition",
+      "detail": ""
+    },
+    {
+      "claim": "Negative space around the subject: 47%; busy, highly detailed background",
+      "value": 0.469,
+      "category": "inferred",
+      "confidence": 0.62,
+      "source": "background edge density",
+      "module": "composition",
+      "detail": ""
+    },
+    {
+      "claim": "visually heavier on the right, offset by quieter space on the left; visual balance score 0.74",
+      "value": {
+        "left_share": 0.3696,
+        "top_share": 0.0314,
+        "balance": 0.7400624301884238
+      },
+      "category": "inferred",
+      "confidence": 0.55,
+      "source": "saliency mass distribution",
+      "module": "composition",
+      "detail": ""
+    },
+    {
+      "claim": "Horizon / dominant horizontal line: low in the frame (about 84% from the top), suggesting an upward camera tilt",
+      "value": "low in the frame (about 84% from the top), suggesting an upward camera tilt",
+      "category": "inferred",
+      "confidence": 0.45,
+      "source": "Hough line geometry",
+      "module": "composition",
+      "detail": ""
+    }
+  ]
+}

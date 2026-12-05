@@ -1,0 +1,91 @@
+{
+  "module": "composition",
+  "source": {
+    "filename": "input.jpg",
+    "sha256": "922160bdd63f3e22c828ec9c118d1d23fa5162bda73eb3c4af2eed5af9ea724c",
+    "width": 1376,
+    "height": 768
+  },
+  "generated_at": "2026-12-05T04:53:28.215259+00:00",
+  "count": 7,
+  "categories": {
+    "observed": 3,
+    "inferred": 4,
+    "uncertain": 0
+  },
+  "evidence": [
+    {
+      "claim": "Subject placement: center; centred composition rather than rule of thirds",
+      "value": {
+        "center": [
+          0.5,
+          0.5
+        ],
+        "placement": "center"
+      },
+      "category": "observed",
+      "confidence": 0.8,
+      "source": "saliency centroid + subject mask",
+      "module": "composition",
+      "detail": ""
+    },
+    {
+      "claim": "Subject scale: dominant, filling much of the frame; tight, close framing; subject is cropped by at least one frame edge",
+      "value": 1.0,
+      "category": "observed",
+      "confidence": 0.82,
+      "source": "subject mask area",
+      "module": "composition",
+      "detail": ""
+    },
+    {
+      "claim": "Bilateral symmetry score 0.89 (strong bilateral symmetry)",
+      "value": 0.886,
+      "category": "inferred",
+      "confidence": 0.6,
+      "source": "mirror comparison of luminance and edges",
+      "module": "composition",
+      "detail": ""
+    },
+    {
+      "claim": "Negative space around the subject: 0%; clean, low-complexity background",
+      "value": 0.0,
+      "category": "inferred",
+      "confidence": 0.62,
+      "source": "background edge density",
+      "module": "composition",
+      "detail": ""
+    },
+    {
+      "claim": "visually heavier in the upper half; visual balance score 0.92",
+      "value": {
+        "left_share": 0.5655,
+        "top_share": 0.6079,
+        "balance": 0.9179950759705106
+      },
+      "category": "inferred",
+      "confidence": 0.55,
+      "source": "saliency mass distribution",
+      "module": "composition",
+      "detail": ""
+    },
+    {
+      "claim": "Horizon / dominant horizontal line: near the middle of the frame (about 50% from the top)",
+      "value": "near the middle of the frame (about 50% from the top)",
+      "category": "inferred",
+      "confidence": 0.45,
+      "source": "Hough line geometry",
+      "module": "composition",
+      "detail": ""
+    },
+    {
+      "claim": "Leading lines detected: 45 strong diagonal segments",
+      "value": 45,
+      "category": "observed",
+      "confidence": 0.55,
+      "source": "Hough line geometry",
+      "module": "composition",
+      "detail": ""
+    }
+  ]
+}

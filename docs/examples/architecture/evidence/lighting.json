@@ -1,0 +1,84 @@
+{
+  "module": "lighting",
+  "source": {
+    "filename": "input.jpg",
+    "sha256": "922160bdd63f3e22c828ec9c118d1d23fa5162bda73eb3c4af2eed5af9ea724c",
+    "width": 1376,
+    "height": 768
+  },
+  "generated_at": "2026-12-05T04:53:28.215259+00:00",
+  "count": 7,
+  "categories": {
+    "observed": 2,
+    "inferred": 4,
+    "uncertain": 1
+  },
+  "evidence": [
+    {
+      "claim": "Key light direction: from the lower left (brightest subject quadrant: bottom_left)",
+      "value": "bottom_left",
+      "category": "inferred",
+      "confidence": 0.62,
+      "source": "subject luminance quadrants + background separation",
+      "module": "lighting",
+      "detail": ""
+    },
+    {
+      "claim": "Lit-to-shadow contrast is approximately 11.6:1 (3.5 stops)",
+      "value": 11.629,
+      "category": "observed",
+      "confidence": 0.7,
+      "source": "linear luminance percentiles within the subject region",
+      "module": "lighting",
+      "detail": ""
+    },
+    {
+      "claim": "Light quality reads as soft directional light with a broad transition",
+      "value": "soft directional light with a broad transition",
+      "category": "inferred",
+      "confidence": 0.58,
+      "source": "contrast ratio + tonal transition spread",
+      "module": "lighting",
+      "detail": ""
+    },
+    {
+      "claim": "Fill light: minimal fill; deep shadows with strong separation; ambient level: low ambient fill; deep shadows",
+      "value": "minimal fill; deep shadows with strong separation",
+      "category": "inferred",
+      "confidence": 0.6,
+      "source": "shadow-side luminance",
+      "module": "lighting",
+      "detail": ""
+    },
+    {
+      "claim": "not detected (edge/body luminance ratio 0.00)",
+      "value": 0.0,
+      "category": "inferred",
+      "confidence": 0.5,
+      "source": "subject border vs interior luminance",
+      "module": "lighting",
+      "detail": ""
+    },
+    {
+      "claim": "Exposure: balanced midtone exposure; clipped highlights 0.00%, clipped shadows 0.01%",
+      "value": {
+        "highlights_pct": 0.0,
+        "shadows_pct": 0.01
+      },
+      "category": "observed",
+      "confidence": 0.9,
+      "source": "L* percentile clipping",
+      "module": "lighting",
+      "detail": ""
+    },
+    {
+      "claim": "Light source type: artificial lighting with several visible point sources",
+      "value": "artificial lighting with several visible point sources",
+      "category": "uncertain",
+      "confidence": 0.5,
+      "source": "point lights + colour temperature + contrast",
+      "module": "lighting",
+      "detail": ""
+    }
+  ]
+}
