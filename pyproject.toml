@@ -3,13 +3,13 @@ requires = ["setuptools>=68"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "rea-image"
+name = "rip-image"
 version = "0.1.0"
-description = "Evidence-based image reverse engineering and model-independent prompt reconstruction."
+description = "RIP Image (Recreate Image with Prompt) — MCP server and CLI that measures image colors, lighting, camera, and quality locally and writes clear prompts to recreate them."
 readme = "README.md"
 requires-python = ">=3.10"
 license = "MIT"
-authors = [{ name = "REA Image contributors" }]
+authors = [{ name = "RIP Image contributors" }]
 keywords = ["image-analysis", "prompt-engineering", "computer-vision", "mcp", "model-context-protocol", "reverse-engineering", "exif"]
 classifiers = [
   "Development Status :: 4 - Beta",
@@ -30,23 +30,23 @@ dependencies = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/InnovateMCP/rea-image"
-Repository = "https://github.com/InnovateMCP/rea-image"
-Issues = "https://github.com/InnovateMCP/rea-image/issues"
+Homepage = "https://github.com/InnovateMCP/rip-image"
+Repository = "https://github.com/InnovateMCP/rip-image"
+Issues = "https://github.com/InnovateMCP/rip-image/issues"
 
 [project.optional-dependencies]
 knowledge = ["PyMuPDF>=1.24"]
 dev = ["pytest>=8", "PyMuPDF>=1.24"]
 
 [project.scripts]
-rea-image = "rea_image.cli:main"
-rea-image-mcp = "rea_image.mcp_server:main"
+rip-image = "rip_image.cli:main"
+rip-image-mcp = "rip_image.mcp_server:main"
 
 [tool.setuptools.packages.find]
-include = ["rea_image*"]
+include = ["rip_image*"]
 
 [tool.setuptools.package-data]
-rea_image = [
+rip_image = [
   "knowledge/data/**/*.md",
   "knowledge/data/**/*.json",
 ]

@@ -12,16 +12,16 @@ ROOT = Path(__file__).resolve().parents[1]
 def run_cli(*args: str, cwd: Path | None = None) -> subprocess.CompletedProcess:
     env = dict(os.environ)
     for key in (
-        "REA_IMAGE_VLM_PROVIDER",
-        "REA_IMAGE_VLM_BASE_URL",
-        "REA_IMAGE_VLM_API_KEY",
-        "REA_IMAGE_VLM_MODEL",
+        "RIP_IMAGE_VLM_PROVIDER",
+        "RIP_IMAGE_VLM_BASE_URL",
+        "RIP_IMAGE_VLM_API_KEY",
+        "RIP_IMAGE_VLM_MODEL",
         "GEMINI_API_KEY",
         "GOOGLE_API_KEY",
     ):
         env.pop(key, None)
     return subprocess.run(
-        [sys.executable, "-m", "rea_image.cli", *args],
+        [sys.executable, "-m", "rip_image.cli", *args],
         cwd=str(cwd or ROOT),
         capture_output=True,
         text=True,
@@ -35,7 +35,7 @@ def run_cli(*args: str, cwd: Path | None = None) -> subprocess.CompletedProcess:
 def test_version_and_help():
     version = run_cli("--version")
     assert version.returncode == 0
-    assert "rea-image 0.1.0" in version.stdout
+    assert "rip-image 0.1.0" in version.stdout
     help_result = run_cli("--help")
     assert help_result.returncode == 0
     for command in ("analyse", "prompt", "export", "review", "apply-review", "knowledge", "mcp"):
@@ -144,7 +144,7 @@ def test_prompt_extra_flag_and_ask_extra(sample_image):
     assert "soft lens flare" in direct.stdout
 
     proc = subprocess.run(
-        [sys.executable, "-m", "rea_image.cli", "prompt", sample_image, "--no-vlm", "--quiet", "--ask-extra"],
+        [sys.executable, "-m", "rip_image.cli", "prompt", sample_image, "--no-vlm", "--quiet", "--ask-extra"],
         cwd=str(ROOT),
         input="y\ndramatic twilight sky\n",
         capture_output=True,

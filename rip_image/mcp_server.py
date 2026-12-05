@@ -1,4 +1,4 @@
-"""Model Context Protocol server for REA Image.
+"""Model Context Protocol server for RIP Image.
 
 Every tool returns a JSON-serialisable envelope with ``ok`` so an agent can read
 failures instead of receiving an opaque protocol error. Analysis tools never
@@ -15,14 +15,14 @@ from mcp.server.fastmcp import FastMCP
 
 from . import __version__
 from .analysis.pipeline import AnalysisRun, analyse_image as run_image_analysis
-from .errors import InputError, ReaImageError
+from .errors import InputError, RipImageError
 from .export.writers import analysis_dict, export_bundle, export_prompts
 from .models import EvidenceCategory
 from .providers.base import normalize_semantic
 from .util import LOG, load_env_file, setup_logging
 
 mcp = FastMCP(
-    "rea-image",
+    "rip-image",
     instructions=(
         "Image analysis and prompt-to-image MCP server. Tools measure an image (colors, lighting, camera, framing, quality, EXIF), "
         "separate observed from inferred and uncertain claims, and write a standalone text-to-image prompt to remake or recreate the scene "
@@ -113,7 +113,7 @@ def _module_payload(run: AnalysisRun, module: str) -> dict[str, Any]:
 
 
 def _failure(exc: Exception) -> dict[str, Any]:
-    if isinstance(exc, ReaImageError):
+    if isinstance(exc, RipImageError):
         return exc.as_dict()
     return {"ok": False, "code": "internal_error", "error": str(exc)}
 
@@ -151,7 +151,7 @@ def analyse_image(
         image_path: Local path to a JPEG, PNG, WebP, TIFF, BMP, GIF, PPM or JPEG 2000 image.
         max_side: Long side of the bounded RGB analysis copy in pixels (128-8192).
         semantic: Optional sighted description. See SEMANTIC_SCHEMA_HINT. Never fabricated by this server.
-        use_provider: Ask a configured vision provider for the semantic pass. Leave unset to follow REA_IMAGE_VLM (off unless opted in).
+        use_provider: Ask a configured vision provider for the semantic pass. Leave unset to follow RIP_IMAGE_VLM (off unless opted in).
         knowledge: Retrieve relevant built-in photography knowledge.
         extra_features: Optional user-requested extra features to include in the prompt.
         prompt_mode: 'text' (default) writes a standalone prompt to remake/recreate the image; 'reference' keeps reference-image instructions.
@@ -369,7 +369,7 @@ def export_analysis(
 def main() -> int:
     load_env_file(Path.cwd() / ".env")
     setup_logging()
-    LOG.info("starting rea-image MCP server %s (stdio)", __version__)
+    LOG.info("starting rip-image MCP server %s (stdio)", __version__)
     mcp.run(transport="stdio")
     return 0
 

@@ -2,7 +2,7 @@ from __future__ import annotations
 
 import re
 
-from rea_image.analysis.pipeline import analyse_image
+from rip_image.analysis.pipeline import analyse_image
 
 
 def test_universal_prompt_covers_every_required_section(analysed):
@@ -84,7 +84,7 @@ def test_prompt_has_no_placeholder_text(analysed):
 
 
 def test_negative_prompt_skips_missing_rim_light_when_absent(analysed):
-    from rea_image.prompt.engine import build_negative
+    from rip_image.prompt.engine import build_negative
 
     a = analysed.analysis.model_copy(deep=True)
     for text in ("no distinct rim light", "subject edges fall into shadow; no rim light", "not detected"):

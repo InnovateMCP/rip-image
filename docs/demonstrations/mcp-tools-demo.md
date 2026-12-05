@@ -1,6 +1,6 @@
 # MCP Server Demonstration (Real Stdio Session)
 
-All outputs below were captured from a live `stdio` MCP handshake against `python -m rea_image.mcp_server` using `tests/fixtures/still_life.png`.
+All outputs below were captured from a live `stdio` MCP handshake against `python -m rip_image.mcp_server` using `tests/fixtures/still_life.png`.
 
 ## Registered tools (`tools/list`)
 

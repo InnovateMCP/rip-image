@@ -126,7 +126,7 @@ class OpenAICompatibleProvider(VisionProvider):
             headers={
                 "Content-Type": "application/json",
                 "Authorization": f"Bearer {self.config.api_key}",
-                "User-Agent": "rea-image/0.1",
+                "User-Agent": "rip-image/0.1",
                 "Accept": "application/json",
             },
             method="POST",

@@ -1,9 +1,9 @@
 ---
-name: rea-image
+name: rip-image
 description: Reverse-engineer a still image into an evidence-based reconstruction dossier and a model-independent prompt. Use when the user asks how a photo or still was made, wants a prompt that recreates a reference image, needs composition/lighting/camera/colour/quality analysis, or wants an auditable image breakdown with observed, inferred and uncertain claims. Works without an API key through an agent review workflow.
 ---
 
-# REA Image
+# RIP Image
 
 Use this skill to turn a reference still image into:
 
@@ -45,11 +45,11 @@ python -m pip install -e ".[dev]"
 Check:
 
 ```powershell
-rea-image --version
-rea-image --help
+rip-image --version
+rip-image --help
 ```
 
-If the script is not on `PATH`, use `.\.venv\Scripts\rea-image.exe`.
+If the script is not on `PATH`, use `.\.venv\Scripts\rip-image.exe`.
 
 ## Workflow
 
@@ -60,7 +60,7 @@ Confirm the image path and what the user wants: a prompt, a technical breakdown,
 ### 2. Run the deterministic analysis
 
 ```powershell
-rea-image analyse "IMAGE" --no-vlm -o "OUT" --format json
+rip-image analyse "IMAGE" --no-vlm -o "OUT" --format json
 ```
 
 Read the JSON summary and, importantly:
@@ -103,22 +103,22 @@ Pixels can measure geometry, light and colour. They cannot name the subject, rea
 Then:
 
 ```powershell
-rea-image analyse "IMAGE" --semantic semantic.json -o "OUT" --overwrite
+rip-image analyse "IMAGE" --semantic semantic.json -o "OUT" --overwrite
 ```
 
 **B. Use the review pack.** Best when a person will fill the answers:
 
 ```powershell
-rea-image review "IMAGE" -o "OUT"
+rip-image review "IMAGE" -o "OUT"
 # Open OUT/review/overview.jpg, overview_grid.jpg and subject_crop.jpg
 # Fill OUT/review/review_answers.json
-rea-image apply-review "IMAGE" -o "OUT"
+rip-image apply-review "IMAGE" -o "OUT"
 ```
 
 **C. Use a configured provider.** Only when the user has opted in:
 
 ```powershell
-rea-image analyse "IMAGE" --vlm -o "OUT"
+rip-image analyse "IMAGE" --vlm -o "OUT"
 ```
 
 Never fabricate a semantic description. If you cannot see the image, say so and use the deterministic result or ask the user to fill the review file.
@@ -138,9 +138,9 @@ Check all of these before reporting:
 Useful commands:
 
 ```powershell
-rea-image export "IMAGE" --format txt -o "OUT" --overwrite
-rea-image prompt "IMAGE" --semantic semantic.json --negative
-rea-image prompt "IMAGE" --semantic semantic.json --adapt midjourney
+rip-image export "IMAGE" --format txt -o "OUT" --overwrite
+rip-image prompt "IMAGE" --semantic semantic.json --negative
+rip-image prompt "IMAGE" --semantic semantic.json --adapt midjourney
 ```
 
 ### 5. Ask about extra features and report to the user
@@ -160,7 +160,7 @@ Quote the prompt only if the user wants to read it. Otherwise point to `image_pr
 
 ## MCP alternative
 
-If the host exposes REA Image as an MCP server, use:
+If the host exposes RIP Image as an MCP server, use:
 
 1. `analyse_image(image_path=...)`
 2. `generate_image_prompt(image_path=..., semantic={...})` when you have looked at the image

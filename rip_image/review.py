@@ -1,7 +1,7 @@
 """Agent semantic-review workflow.
 
 A deterministic engine cannot name a subject, read a material or describe a
-scene. Instead of inventing those fields, REA Image can emit a small review pack:
+scene. Instead of inventing those fields, RIP Image can emit a small review pack:
 a numbered task list, an answer template, an overview with a composition grid and
 a subject crop. The agent (or a person) fills the answers, then `apply-review`
 reruns the analysis with that description and regenerates every export.
@@ -186,7 +186,7 @@ REVIEW_INSTRUCTIONS = (
     "Leave a field null when the image cannot establish it; do not guess. "
     "The required fields are main_subject and scene_description. "
     "Keep the subject description identity-free. When finished, run: "
-    "rea-image apply-review <image> -o <output-dir>"
+    "rip-image apply-review <image> -o <output-dir>"
 )
 
 
@@ -351,7 +351,7 @@ def create_review_pack(
         "1. Open `overview.jpg` and `overview_grid.jpg` (normalized 3×3 grid) plus `subject_crop.jpg`.\n"
         "2. Fill `review_answers.json`. Leave unknown fields `null`; do not guess.\n"
         "3. At minimum, answer `main_subject` and `scene_description`.\n"
-        f"4. Run `rea-image apply-review \"{analysis.source.filename}\" -o \"{out}\"`.\n\n"
+        f"4. Run `rip-image apply-review \"{analysis.source.filename}\" -o \"{out}\"`.\n\n"
         "`review_tasks.json` contains the question list, hints and required fields. "
         "Applying answers reruns the analysis with the semantic description and regenerates every export.\n",
         encoding="utf-8",
@@ -422,6 +422,6 @@ def apply_review(
         extra_features=extra_features,
         prompt_mode=prompt_mode,
     )
-    command = f'rea-image apply-review "{Path(image_path).name}" -o "{out}"'
+    command = f'rip-image apply-review "{Path(image_path).name}" -o "{out}"'
     result = export_bundle(run, out, overwrite=overwrite, command=command)
     return run, result

@@ -13,19 +13,19 @@ Key findings:
 - **Agent surface.** `rea_video/videomd.py` writes an agent-readable `VIDEO.md`; `skills/rea-video/SKILL.md` packages the workflow as an operational skill. The CLI is bilingual (`cli.py`, `cli_en.py`).
 - **Domain weight.** The repository also contains audio, speech, speakers, OCR, overlays, motion, faces, transitions, remake integrations and a report/plan/production layer. These are essential for video and irrelevant to a still image.
 
-### What REA Image borrows
+### What RIP Image borrows
 
 1. One module per production question, with a typed result and its own evidence.
 2. Strict separation of measured, semantic and uncertain claims.
 3. A configurable reader rather than a hard dependency on one model.
-4. An agent-readable dossier (`IMAGE.md`) and a real skill (`skills/rea-image/SKILL.md`).
+4. An agent-readable dossier (`IMAGE.md`) and a real skill (`skills/rip-image/SKILL.md`).
 5. A review path for questions pixels cannot answer.
 
-### What REA Image deliberately drops
+### What RIP Image deliberately drops
 
 Shot detection, video/audio decoding, speech, music, OCR timelines, motion, overlays, transitions, face identity, remake rendering, production planning, and the bilingual report layer. A still image has no timeline, so the useful unit is one image and one evidence ledger.
 
-### What REA Image changes
+### What RIP Image changes
 
 - The reference's `prefer` policy is replaced by explicit **observed / inferred / uncertain** categories plus a contradiction list with a written resolution. This is simpler to audit in a single-image dossier.
 - The VLM is optional and off by default. The agent review workflow is a first-class path, so the tool is useful with no credentials.
@@ -85,35 +85,35 @@ image path
 
 | Path | Responsibility |
 | --- | --- |
-| `rea_image/models.py` | Pydantic contracts for every result, evidence claim, contradiction, prompt and provider status |
-| `rea_image/errors.py` | Typed errors with stable CLI exit codes |
-| `rea_image/config.py` | Analysis settings and provider configuration from environment |
-| `rea_image/util.py` | Logging, JSON helpers, `.env` loading, formatting, slugging |
-| `rea_image/image_io.py` | Decode, verify, EXIF flattening, orientation, bounded analysis copy, reference/preview writing, crops |
-| `rea_image/analysis/pixels.py` | Shared colour-space, edge, mask, grid and geometry maths |
-| `rea_image/analysis/metadata.py` | Dimensions, aspect ratio, orientation, EXIF evidence |
-| `rea_image/analysis/subject.py` | Saliency, subject box, foreground mask, face regions |
-| `rea_image/analysis/composition.py` | Placement, thirds, symmetry, balance, negative space, line geometry |
-| `rea_image/analysis/camera.py` | Angle, perspective, vanishing hints, lens class, focus distribution, DoF, vignetting |
-| `rea_image/analysis/lighting.py` | Key direction, contrast ratio/stops, softness, fill, rim, shadows, clipping, temperature |
-| `rea_image/analysis/background.py` | Background palette, texture, complexity, depth, gradient, separation |
-| `rea_image/analysis/colors.py` | k-means palette, saturation, contrast, black/white point, tint, white balance, grade |
-| `rea_image/analysis/quality.py` | Sharpness, edge clarity, noise, grain, blockiness, motion blur, resolution class |
-| `rea_image/analysis/style.py` | Weighted style scoring with cues and alternatives |
-| `rea_image/analysis/pipeline.py` | Orchestration, provider policy, contradiction handling, knowledge, prompt, quality |
-| `rea_image/providers/base.py` | Reader interface, JSON extraction, semantic normalisation and aliases |
-| `rea_image/providers/openai_compat.py` | OpenAI-compatible chat-completions reader with cache and fallbacks |
-| `rea_image/providers/gemini.py` | Gemini native reader |
-| `rea_image/providers/semantic.py` | Semantic prompt, factory and result mapping |
-| `rea_image/prompt/engine.py` | Universal sections, negative prompt, model adaptations |
-| `rea_image/prompt/quality.py` | Coverage and model-syntax checks |
-| `rea_image/knowledge/retrieval.py` | Built-in/user document loading, chunking, TF-IDF search, playbooks, ingestion, index |
-| `rea_image/export/markdown.py` | `IMAGE.md` dossier |
-| `rea_image/export/html.py` | Self-contained `report.html` |
-| `rea_image/export/writers.py` | Required artefact tree, overwrite protection, redacted JSON |
-| `rea_image/review.py` | Review pack, grid/crop rendering, answer validation, re-analysis |
-| `rea_image/cli.py` | `analyse`, `prompt`, `export`, `review`, `apply-review`, `knowledge`, `mcp` |
-| `rea_image/mcp_server.py` | Ten-tool FastMCP server over stdio |
+| `rip_image/models.py` | Pydantic contracts for every result, evidence claim, contradiction, prompt and provider status |
+| `rip_image/errors.py` | Typed errors with stable CLI exit codes |
+| `rip_image/config.py` | Analysis settings and provider configuration from environment |
+| `rip_image/util.py` | Logging, JSON helpers, `.env` loading, formatting, slugging |
+| `rip_image/image_io.py` | Decode, verify, EXIF flattening, orientation, bounded analysis copy, reference/preview writing, crops |
+| `rip_image/analysis/pixels.py` | Shared colour-space, edge, mask, grid and geometry maths |
+| `rip_image/analysis/metadata.py` | Dimensions, aspect ratio, orientation, EXIF evidence |
+| `rip_image/analysis/subject.py` | Saliency, subject box, foreground mask, face regions |
+| `rip_image/analysis/composition.py` | Placement, thirds, symmetry, balance, negative space, line geometry |
+| `rip_image/analysis/camera.py` | Angle, perspective, vanishing hints, lens class, focus distribution, DoF, vignetting |
+| `rip_image/analysis/lighting.py` | Key direction, contrast ratio/stops, softness, fill, rim, shadows, clipping, temperature |
+| `rip_image/analysis/background.py` | Background palette, texture, complexity, depth, gradient, separation |
+| `rip_image/analysis/colors.py` | k-means palette, saturation, contrast, black/white point, tint, white balance, grade |
+| `rip_image/analysis/quality.py` | Sharpness, edge clarity, noise, grain, blockiness, motion blur, resolution class |
+| `rip_image/analysis/style.py` | Weighted style scoring with cues and alternatives |
+| `rip_image/analysis/pipeline.py` | Orchestration, provider policy, contradiction handling, knowledge, prompt, quality |
+| `rip_image/providers/base.py` | Reader interface, JSON extraction, semantic normalisation and aliases |
+| `rip_image/providers/openai_compat.py` | OpenAI-compatible chat-completions reader with cache and fallbacks |
+| `rip_image/providers/gemini.py` | Gemini native reader |
+| `rip_image/providers/semantic.py` | Semantic prompt, factory and result mapping |
+| `rip_image/prompt/engine.py` | Universal sections, negative prompt, model adaptations |
+| `rip_image/prompt/quality.py` | Coverage and model-syntax checks |
+| `rip_image/knowledge/retrieval.py` | Built-in/user document loading, chunking, TF-IDF search, playbooks, ingestion, index |
+| `rip_image/export/markdown.py` | `IMAGE.md` dossier |
+| `rip_image/export/html.py` | Self-contained `report.html` |
+| `rip_image/export/writers.py` | Required artefact tree, overwrite protection, redacted JSON |
+| `rip_image/review.py` | Review pack, grid/crop rendering, answer validation, re-analysis |
+| `rip_image/cli.py` | `analyse`, `prompt`, `export`, `review`, `apply-review`, `knowledge`, `mcp` |
+| `rip_image/mcp_server.py` | Ten-tool FastMCP server over stdio |
 
 ## 4. Evidence policy
 
@@ -128,8 +128,8 @@ No module may upgrade an estimate to an observed fact. Semantic claims are alway
 ## 5. Provider policy
 
 - Default: off. Credentials alone never cause a network call.
-- `--vlm` or `REA_IMAGE_VLM=on`: request a provider.
-- `REA_IMAGE_VLM=auto`: use a provider only when complete credentials exist.
+- `--vlm` or `RIP_IMAGE_VLM=on`: request a provider.
+- `RIP_IMAGE_VLM=auto`: use a provider only when complete credentials exist.
 - `--no-vlm`: force deterministic mode.
 - Supplied semantic JSON or review answers bypass the provider entirely.
 - Provider failure returns `status="failed"` with a sanitised error, and the run continues. The prompt then explicitly tells the generator to take identity from the reference.
@@ -153,7 +153,7 @@ Model syntax is rejected from the universal prompt. `--ar`, `::weight`, parenthe
 
 - Add an analysis module: return `(typed_result, evidence, extras)` and call it from `pipeline.run_analysis`.
 - Add a provider: implement `VisionProvider.analyze()` and register it in `providers.semantic.provider_from_config`.
-- Add a knowledge category: create a folder under `rea_image/knowledge/data/<category>/` with Markdown files. Retrieval picks it up automatically.
+- Add a knowledge category: create a folder under `rip_image/knowledge/data/<category>/` with Markdown files. Retrieval picks it up automatically.
 - Add an export format: write a renderer in `export/` and add a CLI choice.
 - Add an MCP tool: decorate a guarded function in `mcp_server.py`; keep the `ok` envelope.
 

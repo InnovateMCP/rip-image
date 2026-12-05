@@ -1,18 +1,18 @@
 # MCP server
 
-REA Image runs as a local stdio MCP server. It reads local image files, returns JSON, and writes only when an export tool is called with `output_dir`.
+RIP Image runs as a local stdio MCP server. It reads local image files, returns JSON, and writes only when an export tool is called with `output_dir`.
 
 ## Start
 
 ```powershell
-rea-image mcp
+rip-image mcp
 # or
-rea-image-mcp
+rip-image-mcp
 # or
-python -m rea_image.mcp_server
+python -m rip_image.mcp_server
 ```
 
-The server loads `.env` from its working directory. Providers remain off unless `REA_IMAGE_VLM=on`/`auto` or a tool passes `use_provider: true`.
+The server loads `.env` from its working directory. Providers remain off unless `RIP_IMAGE_VLM=on`/`auto` or a tool passes `use_provider: true`.
 
 ## Tools
 
@@ -94,10 +94,10 @@ Claude Desktop / Claude Code style:
 ```json
 {
   "mcpServers": {
-    "rea-image": {
-      "command": "/path/to/rea-image/.venv/bin/python",
-      "args": ["-m", "rea_image.mcp_server"],
-      "cwd": "/path/to/rea-image"
+    "rip-image": {
+      "command": "/path/to/rip-image/.venv/bin/python",
+      "args": ["-m", "rip_image.mcp_server"],
+      "cwd": "/path/to/rip-image"
     }
   }
 }
@@ -108,10 +108,10 @@ Windows example:
 ```json
 {
   "mcpServers": {
-    "rea-image": {
-      "command": "C:\\path\\to\\rea-image\\.venv\\Scripts\\python.exe",
-      "args": ["-m", "rea_image.mcp_server"],
-      "cwd": "C:\\path\\to\\rea-image"
+    "rip-image": {
+      "command": "C:\\path\\to\\rip-image\\.venv\\Scripts\\python.exe",
+      "args": ["-m", "rip_image.mcp_server"],
+      "cwd": "C:\\path\\to\\rip-image"
     }
   }
 }
@@ -121,10 +121,10 @@ Generic local server:
 
 ```json
 {
-  "name": "rea-image",
+  "name": "rip-image",
   "transport": "stdio",
-  "command": ["/path/to/rea-image/.venv/bin/rea-image", "mcp"],
-  "cwd": "/path/to/rea-image"
+  "command": ["/path/to/rip-image/.venv/bin/rip-image", "mcp"],
+  "cwd": "/path/to/rip-image"
 }
 ```
 

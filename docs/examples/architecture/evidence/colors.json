@@ -6,7 +6,7 @@
     "width": 1376,
     "height": 768
   },
-  "generated_at": "2026-12-05T05:30:54.067870+00:00",
+  "generated_at": "2026-12-05T05:38:41.011557+00:00",
   "count": 4,
   "categories": {
     "observed": 2,
@@ -15,22 +15,22 @@
   },
   "evidence": [
     {
-      "claim": "Dominant palette: tan #a38562 (26%), tan #be9e7a (20%), charcoal #2c2d26 (16%)",
+      "claim": "Dominant palette: tan #a38562 (26%), tan #be9e7a (20%), charcoal #2c2d26 (15%)",
       "value": [
         {
           "hex": "#a38562",
           "name": "tan",
-          "share": 0.2611
+          "share": 0.2623
         },
         {
           "hex": "#be9e7a",
           "name": "tan",
-          "share": 0.2017
+          "share": 0.2022
         },
         {
           "hex": "#2c2d26",
           "name": "charcoal",
-          "share": 0.1559
+          "share": 0.1543
         }
       ],
       "category": "observed",

@@ -6,7 +6,7 @@
     "width": 896,
     "height": 1200
   },
-  "generated_at": "2026-12-05T05:30:55.149277+00:00",
+  "generated_at": "2026-12-05T05:38:42.140342+00:00",
   "count": 6,
   "categories": {
     "observed": 2,
@@ -31,7 +31,7 @@
     },
     {
       "claim": "Subject scale: large within the frame; medium-close framing; subject is fully contained within the frame",
-      "value": 0.239,
+      "value": 0.2391,
       "category": "observed",
       "confidence": 0.82,
       "source": "subject mask area",

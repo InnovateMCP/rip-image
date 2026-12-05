@@ -34,7 +34,7 @@ class GeminiProvider(VisionProvider):
         request = urllib.request.Request(
             url,
             data=json.dumps(body).encode("utf-8"),
-            headers={"Content-Type": "application/json", "User-Agent": "rea-image/0.1"},
+            headers={"Content-Type": "application/json", "User-Agent": "rip-image/0.1"},
             method="POST",
         )
         try:

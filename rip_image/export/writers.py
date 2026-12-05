@@ -1,4 +1,4 @@
-"""Output writers for the required REA Image artefact tree."""
+"""Output writers for the required RIP Image artefact tree."""
 
 from __future__ import annotations
 
@@ -72,7 +72,7 @@ def analysis_dict(analysis: AnalysisResult, *, redact_path: bool = True) -> dict
         data["source"]["path"] = None
     data["export"] = {
         "generated_at": datetime.now(timezone.utc).isoformat(),
-        "generator": "rea-image",
+        "generator": "rip-image",
         "schema_version": analysis.schema_version,
     }
     return data

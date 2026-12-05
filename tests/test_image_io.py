@@ -4,9 +4,9 @@ import re
 
 import pytest
 
-from rea_image.analysis.metadata import analyze_metadata
-from rea_image.errors import CorruptImageError, InputError, ReaImageError, UnsupportedFormatError
-from rea_image.image_io import load_image, save_reference
+from rip_image.analysis.metadata import analyze_metadata
+from rip_image.errors import CorruptImageError, InputError, RipImageError, UnsupportedFormatError
+from rip_image.image_io import load_image, save_reference
 
 
 def test_load_valid_image(sample_image):
@@ -32,7 +32,7 @@ def test_unsupported_format(tmp_path):
 def test_corrupt_image(tmp_path):
     path = tmp_path / "broken.png"
     path.write_bytes(b"\x89PNG\r\n\x1a\n" + b"\x00" * 32)
-    with pytest.raises(ReaImageError):
+    with pytest.raises(RipImageError):
         load_image(path)
 
 
@@ -92,7 +92,7 @@ def test_alpha_composited_over_white(tmp_path):
 
 def test_exif_gps_and_exposure_formatting(oriented_image, tmp_path):
     from PIL import ExifTags, Image
-    from rea_image.image_io import read_exif
+    from rip_image.image_io import read_exif
 
     img = Image.new("RGB", (32, 32), (10, 20, 30))
     exif = img.getexif()

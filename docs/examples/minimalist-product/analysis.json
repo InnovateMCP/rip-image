@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "created_at": "2026-12-05T05:30:55.136993+00:00",
+  "created_at": "2026-12-05T05:38:42.123563+00:00",
   "source": {
     "filename": "input.jpg",
     "path": null,
@@ -70,16 +70,16 @@
       492,
       372
     ],
-    "area_share": 0.239,
+    "area_share": 0.2391,
     "center": [
       0.625,
       0.675
     ],
     "placement": "lower right",
-    "isolation": 0.7238,
+    "isolation": 0.7245,
     "mask_available": true,
-    "subject_sharpness_ratio": 1.911,
-    "color_contrast": 0.6905,
+    "subject_sharpness_ratio": 1.915,
+    "color_contrast": 0.6904,
     "secondary_regions": [],
     "face_count": 0,
     "face_boxes": [],
@@ -301,7 +301,7 @@
     ],
     "lighting_pattern": "backlit / rim-lit composition",
     "notes": "",
-    "rim_score": 1.274,
+    "rim_score": 1.279,
     "specular_count": 2,
     "shadow_share": 0.049,
     "softness_spread": 0.449,
@@ -319,22 +319,22 @@
           204
         ],
         "name": "light grey",
-        "share": 0.3279,
+        "share": 0.3053,
         "role": "background",
-        "lightness": 0.859,
+        "lightness": 0.857,
         "saturation": 0.0
       },
       {
-        "hex": "#d4cdc3",
+        "hex": "#e1dcd4",
         "rgb": [
-          212,
-          205,
-          195
+          225,
+          220,
+          212
         ],
         "name": "light grey",
-        "share": 0.281,
+        "share": 0.2864,
         "role": "background",
-        "lightness": 0.832,
+        "lightness": 0.882,
         "saturation": 0.0
       }
     ],
@@ -347,35 +347,35 @@
           204
         ],
         "name": "light grey",
-        "share": 0.3279,
+        "share": 0.3053,
         "role": "background",
-        "lightness": 0.859,
+        "lightness": 0.857,
         "saturation": 0.0
       },
       {
-        "hex": "#d4cdc3",
+        "hex": "#e1dcd4",
+        "rgb": [
+          225,
+          220,
+          212
+        ],
+        "name": "light grey",
+        "share": 0.2864,
+        "role": "background",
+        "lightness": 0.882,
+        "saturation": 0.0
+      },
+      {
+        "hex": "#d4cdc4",
         "rgb": [
           212,
           205,
-          195
+          196
         ],
         "name": "light grey",
-        "share": 0.281,
+        "share": 0.2419,
         "role": "background",
-        "lightness": 0.832,
-        "saturation": 0.0
-      },
-      {
-        "hex": "#e1ddd5",
-        "rgb": [
-          225,
-          221,
-          213
-        ],
-        "name": "light grey",
-        "share": 0.2547,
-        "role": "background",
-        "lightness": 0.883,
+        "lightness": 0.833,
         "saturation": 0.0
       }
     ],
@@ -386,39 +386,39 @@
     "separation": "strong tonal or colour separation from the subject",
     "background_objects": [],
     "negative_space": 0.469,
-    "blur": 0.477,
+    "blur": 0.478,
     "edge_density": 0.187,
     "notes": "",
-    "background_sharpness_ratio": 0.523,
+    "background_sharpness_ratio": 0.522,
     "color_separation": 0.69,
-    "brightness_std": 0.0331
+    "brightness_std": 0.033
   },
   "colors": {
     "dominant_colors": [
       {
-        "hex": "#ddd8cf",
+        "hex": "#ddd8ce",
         "rgb": [
           221,
           216,
-          207
+          206
         ],
         "name": "light grey",
-        "share": 0.5973,
+        "share": 0.613,
         "role": "dominant",
-        "lightness": 0.867,
-        "saturation": 0.067
+        "lightness": 0.863,
+        "saturation": 0.063
       },
       {
-        "hex": "#cfc8bd",
+        "hex": "#cfc7bd",
         "rgb": [
           207,
-          200,
+          199,
           189
         ],
         "name": "light grey",
-        "share": 0.2177,
+        "share": 0.202,
         "role": "dominant",
-        "lightness": 0.812,
+        "lightness": 0.808,
         "saturation": 0.086
       },
       {
@@ -429,7 +429,7 @@
           144
         ],
         "name": "muted tan",
-        "share": 0.1072,
+        "share": 0.1071,
         "role": "dominant",
         "lightness": 0.722,
         "saturation": 0.216
@@ -437,30 +437,30 @@
     ],
     "secondary_colors": [
       {
-        "hex": "#10100c",
+        "hex": "#10110c",
         "rgb": [
           16,
-          16,
+          17,
           12
         ],
         "name": "near-black",
-        "share": 0.0458,
+        "share": 0.0461,
         "role": "secondary",
         "lightness": 0.063,
-        "saturation": 0.314
+        "saturation": 0.251
       },
       {
-        "hex": "#4a4a46",
+        "hex": "#4a4a47",
         "rgb": [
           74,
           74,
-          70
+          71
         ],
         "name": "dark grey",
-        "share": 0.0164,
+        "share": 0.0163,
         "role": "secondary",
-        "lightness": 0.286,
-        "saturation": 0.039
+        "lightness": 0.29,
+        "saturation": 0.055
       },
       {
         "hex": "#827c73",
@@ -470,7 +470,7 @@
           115
         ],
         "name": "grey",
-        "share": 0.0156,
+        "share": 0.0155,
         "role": "secondary",
         "lightness": 0.506,
         "saturation": 0.118
@@ -687,7 +687,7 @@
     },
     {
       "claim": "Subject occupies approximately 23.9% of the frame",
-      "value": 0.239,
+      "value": 0.2391,
       "category": "observed",
       "confidence": 0.78,
       "source": "segmentation",
@@ -695,11 +695,11 @@
       "detail": ""
     },
     {
-      "claim": "Subject isolation score 0.72 (colour separation 0.69, relative sharpness 1.91)",
+      "claim": "Subject isolation score 0.72 (colour separation 0.69, relative sharpness 1.92)",
       "value": {
         "isolation": 0.724,
         "color_contrast": 0.69,
-        "sharpness_ratio": 1.911
+        "sharpness_ratio": 1.915
       },
       "category": "inferred",
       "confidence": 0.68,
@@ -738,7 +738,7 @@
     },
     {
       "claim": "Subject scale: large within the frame; medium-close framing; subject is fully contained within the frame",
-      "value": 0.239,
+      "value": 0.2391,
       "category": "observed",
       "confidence": 0.82,
       "source": "subject mask area",
@@ -786,22 +786,22 @@
       "detail": ""
     },
     {
-      "claim": "Dominant palette: light grey #ddd8cf (60%), light grey #cfc8bd (22%), muted tan #b8a790 (11%)",
+      "claim": "Dominant palette: light grey #ddd8ce (61%), light grey #cfc7bd (20%), muted tan #b8a790 (11%)",
       "value": [
         {
-          "hex": "#ddd8cf",
+          "hex": "#ddd8ce",
           "name": "light grey",
-          "share": 0.5973
+          "share": 0.613
         },
         {
-          "hex": "#cfc8bd",
+          "hex": "#cfc7bd",
           "name": "light grey",
-          "share": 0.2177
+          "share": 0.202
         },
         {
           "hex": "#b8a790",
           "name": "muted tan",
-          "share": 0.1072
+          "share": 0.1071
         }
       ],
       "category": "observed",
@@ -878,8 +878,8 @@
       "detail": ""
     },
     {
-      "claim": "no distinct rim light (edge/body luminance ratio 1.27)",
-      "value": 1.274,
+      "claim": "no distinct rim light (edge/body luminance ratio 1.28)",
+      "value": 1.279,
       "category": "inferred",
       "confidence": 0.5,
       "source": "subject border vs interior luminance",
@@ -917,8 +917,8 @@
       "detail": ""
     },
     {
-      "claim": "Depth of field reads as moderate depth of field (subject/background sharpness ratio 1.91, in-focus area 7%)",
-      "value": 1.911,
+      "claim": "Depth of field reads as moderate depth of field (subject/background sharpness ratio 1.92, in-focus area 7%)",
+      "value": 1.915,
       "category": "inferred",
       "confidence": 0.66,
       "source": "tile focus map + foreground/background edge energy",
@@ -980,22 +980,22 @@
       "detail": ""
     },
     {
-      "claim": "Background palette: light grey #dbd6cc, light grey #d4cdc3, light grey #e1ddd5",
+      "claim": "Background palette: light grey #dbd6cc, light grey #e1dcd4, light grey #d4cdc4",
       "value": [
         {
           "hex": "#dbd6cc",
           "name": "light grey",
-          "share": 0.3279
+          "share": 0.3053
         },
         {
-          "hex": "#d4cdc3",
+          "hex": "#e1dcd4",
           "name": "light grey",
-          "share": 0.281
+          "share": 0.2864
         },
         {
-          "hex": "#e1ddd5",
+          "hex": "#d4cdc4",
           "name": "light grey",
-          "share": 0.2547
+          "share": 0.2419
         }
       ],
       "category": "observed",
@@ -1015,7 +1015,7 @@
     },
     {
       "claim": "Background depth: background slightly softer than the subject (background/subject sharpness ratio 0.52)",
-      "value": 0.523,
+      "value": 0.522,
       "category": "inferred",
       "confidence": 0.65,
       "source": "foreground/background edge energy",
@@ -1329,7 +1329,7 @@
   ],
   "prompt": {
     "mode": "text",
-    "universal": "A commercial product photograph of a matte-black gooseneck pour-over coffee kettle resting on a pale limestone block with photographic, natural perspective, controlled lighting.\n\nConical matte-black body, round flat lid with small knob, slender curved gooseneck spout on the left, angled handle on the right. Upright on the stone plinth, viewed straight-on in side profile. The kettle sits near the right-lower quadrant on a sharp-edged stone block, leaving generous empty wall space above and to the left. Render the subject with natural proportions, clear posture, and consistent surface detail.\n\nPlace the subject in the right third, about 38% from the right edge and in the lower third, about 68% from the top edge. The subject occupies approximately 24% of the frame area. Use medium-close framing. Keep the subject fully inside the frame.\n\nCompose for a portrait frame at 3:4. Subject on a rule-of-thirds intersection. Symmetry reads as strong bilateral symmetry with a score of 0.93. Keep roughly 47% of the frame as quiet negative space. Visual balance: visually heavier on the right, offset by quieter space on the left. Horizon placement: low in the frame (about 84% from the top), suggesting an upward camera tilt. Subject and background partly separated.\n\nCamera angle: table-height straight-on eye level with the kettle. Camera below the subject. Horizon roll is about 0.0 degrees.\n\nApparent lens character: apparent wide-angle perspective (inferred); apparent wide-angle field of view; strong converging perspective; visible perspective convergence; verticals lean toward a vanishing point. Visible lens behaviour: normal-to-short-telephoto commercial perspective with clean straight edges. Depth of field: moderate depth of field. Sharpest detail sits above the subject centre. Do not force a specific focal length; preserve the apparent perspective and depth-of-field behaviour.\n\nKey light comes soft directional light from camera left. Lighting pattern reads as backlit / rim-lit composition. Lit-to-shadow ratio is about 149.76:1, approximately 7.2 stops. Soft, warm-neutral diffused light with gentle falloff and a soft shadow extending to the right. Minimal fill; deep shadows with strong separation. Ambient level: low ambient fill; deep shadows. Visible or implied sources: large soft diffused window light from camera left. Apparent light colour: neutral, around 6200 K as an estimate.\n\nShadows fall toward the upper right. Shadow character: subject-side shadows; edge detail is hard to separate from the bright background; not measurable against a bright background. Highlight clipping is 0.0% and shadow clipping is 0.2%. Highlights retain detail without significant clipping. Reflections: a few small specular highlights.\n\nA minimalist studio tabletop with a smooth warm off-white plaster backdrop and a pale travertine/limestone block. Background palette: light grey #dbd6cc, light grey #d4cdc3, light grey #e1ddd5. Background texture: smooth, low-detail background. Background complexity: moderate background detail. Background depth: background slightly softer than the subject. Background gradient: even, flat background tone. Subject-to-background separation: strong tonal or colour separation from the subject. Visible secondary elements in the background: smooth warm off-white plaster wall, pale stone block.\n\nDominant palette light grey #ddd8cf at about 60%, light grey #cfc8bd at about 22%, muted tan #b8a790 at about 11%; secondary near-black #10100c, dark grey #4a4a46, grey #827c73. Colour temperature reads as neutral; white balance appears near-neutral. Tonal tint: neutral shadows and neutral highlights.\n\nApply a muted, low-saturation grade. Use muted colour with moderate contrast. High-key / bright overall. Black point 3 and white point 90 on a 0 to 100 lightness scale. Keep the grade consistent across the whole frame; do not introduce a different LUT or a split tone that is not measured.\n\nPowder-coated matte black metal, honed porous limestone, lightly textured warm plaster. Preserve the visible surface response of every material: skin, fabric weave, metal, glass, stone, wood, food or packaging as applicable. Materials must react plausibly to the measured light direction, with realistic highlights and micro-texture rather than a generic glossy finish.\n\nDepth of field reads as moderate depth of field. Focus plane: sharpest detail sits above the subject centre. Background slightly softer than the subject. Approximately 7% of the frame is in the sharp focus band. Keep the background blur smooth and natural at this focal depth; avoid artificial bokeh or over-sharpening.\n\nImage quality: sharp. Noise and grain: very low noise; clean, smooth tonal areas. Compression character: no significant compression artifacts. Dynamic range: 0.87 across the measured lightness range. Overall quality target: high visual quality. Render natural photographic detail; do not add artificial sharpening, denoising, HDR glow or a painterly finish.\n\nUse a 3:4 portrait aspect ratio. Target frame proportions are 896 by 1200 pixels. Keep full-bleed framing and do not add letterboxing or extra borders.\n\nMaintain consistent perspective, lighting direction, shadow placement, colour palette and tonal grade across the entire scene. Keep the visual hierarchy, proportions and relative positions of all elements coherent. Avoid unrelated extra objects, duplicate subjects, invented watermarks or text overlays. Render a single photographic image, not a collage, illustration, UI mock-up, contact sheet or split frame.\n",
+    "universal": "A commercial product photograph of a matte-black gooseneck pour-over coffee kettle resting on a pale limestone block with photographic, natural perspective, controlled lighting.\n\nConical matte-black body, round flat lid with small knob, slender curved gooseneck spout on the left, angled handle on the right. Upright on the stone plinth, viewed straight-on in side profile. The kettle sits near the right-lower quadrant on a sharp-edged stone block, leaving generous empty wall space above and to the left. Render the subject with natural proportions, clear posture, and consistent surface detail.\n\nPlace the subject in the right third, about 38% from the right edge and in the lower third, about 68% from the top edge. The subject occupies approximately 24% of the frame area. Use medium-close framing. Keep the subject fully inside the frame.\n\nCompose for a portrait frame at 3:4. Subject on a rule-of-thirds intersection. Symmetry reads as strong bilateral symmetry with a score of 0.93. Keep roughly 47% of the frame as quiet negative space. Visual balance: visually heavier on the right, offset by quieter space on the left. Horizon placement: low in the frame (about 84% from the top), suggesting an upward camera tilt. Subject and background partly separated.\n\nCamera angle: table-height straight-on eye level with the kettle. Camera below the subject. Horizon roll is about 0.0 degrees.\n\nApparent lens character: apparent wide-angle perspective (inferred); apparent wide-angle field of view; strong converging perspective; visible perspective convergence; verticals lean toward a vanishing point. Visible lens behaviour: normal-to-short-telephoto commercial perspective with clean straight edges. Depth of field: moderate depth of field. Sharpest detail sits above the subject centre. Do not force a specific focal length; preserve the apparent perspective and depth-of-field behaviour.\n\nKey light comes soft directional light from camera left. Lighting pattern reads as backlit / rim-lit composition. Lit-to-shadow ratio is about 149.76:1, approximately 7.2 stops. Soft, warm-neutral diffused light with gentle falloff and a soft shadow extending to the right. Minimal fill; deep shadows with strong separation. Ambient level: low ambient fill; deep shadows. Visible or implied sources: large soft diffused window light from camera left. Apparent light colour: neutral, around 6200 K as an estimate.\n\nShadows fall toward the upper right. Shadow character: subject-side shadows; edge detail is hard to separate from the bright background; not measurable against a bright background. Highlight clipping is 0.0% and shadow clipping is 0.2%. Highlights retain detail without significant clipping. Reflections: a few small specular highlights.\n\nA minimalist studio tabletop with a smooth warm off-white plaster backdrop and a pale travertine/limestone block. Background palette: light grey #dbd6cc, light grey #e1dcd4, light grey #d4cdc4. Background texture: smooth, low-detail background. Background complexity: moderate background detail. Background depth: background slightly softer than the subject. Background gradient: even, flat background tone. Subject-to-background separation: strong tonal or colour separation from the subject. Visible secondary elements in the background: smooth warm off-white plaster wall, pale stone block.\n\nDominant palette light grey #ddd8ce at about 61%, light grey #cfc7bd at about 20%, muted tan #b8a790 at about 11%; secondary near-black #10110c, dark grey #4a4a47, grey #827c73. Colour temperature reads as neutral; white balance appears near-neutral. Tonal tint: neutral shadows and neutral highlights.\n\nApply a muted, low-saturation grade. Use muted colour with moderate contrast. High-key / bright overall. Black point 3 and white point 90 on a 0 to 100 lightness scale. Keep the grade consistent across the whole frame; do not introduce a different LUT or a split tone that is not measured.\n\nPowder-coated matte black metal, honed porous limestone, lightly textured warm plaster. Preserve the visible surface response of every material: skin, fabric weave, metal, glass, stone, wood, food or packaging as applicable. Materials must react plausibly to the measured light direction, with realistic highlights and micro-texture rather than a generic glossy finish.\n\nDepth of field reads as moderate depth of field. Focus plane: sharpest detail sits above the subject centre. Background slightly softer than the subject. Approximately 7% of the frame is in the sharp focus band. Keep the background blur smooth and natural at this focal depth; avoid artificial bokeh or over-sharpening.\n\nImage quality: sharp. Noise and grain: very low noise; clean, smooth tonal areas. Compression character: no significant compression artifacts. Dynamic range: 0.87 across the measured lightness range. Overall quality target: high visual quality. Render natural photographic detail; do not add artificial sharpening, denoising, HDR glow or a painterly finish.\n\nUse a 3:4 portrait aspect ratio. Target frame proportions are 896 by 1200 pixels. Keep full-bleed framing and do not add letterboxing or extra borders.\n\nMaintain consistent perspective, lighting direction, shadow placement, colour palette and tonal grade across the entire scene. Keep the visual hierarchy, proportions and relative positions of all elements coherent. Avoid unrelated extra objects, duplicate subjects, invented watermarks or text overlays. Render a single photographic image, not a collage, illustration, UI mock-up, contact sheet or split frame.\n",
     "negative": "different subject, substituted person, extra people, extra objects, duplicated subject, changed pose, changed clothing, changed background, altered crop, changed aspect ratio, wrong lighting direction, flat lighting, overexposed highlights, crushed shadows, plastic skin, over-smoothed surfaces, oversaturated colours, HDR halos, artificial bokeh, blurry subject, invented text, garbled lettering, watermark, signature, logo, collage, contact sheet, illustration, painting, 3D render look, plastic surfaces, warped geometry, changed product proportions, invented logo, garbled label text, extra product, floating object, wrong shadow direction, messy background, dark moody shadows, underexposed subject, asymmetric composition, vivid saturation, landscape crop\n",
     "extra_features": null,
     "sections": {
@@ -1341,8 +1341,8 @@
       "lens_perspective": "Apparent lens character: apparent wide-angle perspective (inferred); apparent wide-angle field of view; strong converging perspective; visible perspective convergence; verticals lean toward a vanishing point. Visible lens behaviour: normal-to-short-telephoto commercial perspective with clean straight edges. Depth of field: moderate depth of field. Sharpest detail sits above the subject centre. Do not force a specific focal length; preserve the apparent perspective and depth-of-field behaviour.",
       "lighting": "Key light comes soft directional light from camera left. Lighting pattern reads as backlit / rim-lit composition. Lit-to-shadow ratio is about 149.76:1, approximately 7.2 stops. Soft, warm-neutral diffused light with gentle falloff and a soft shadow extending to the right. Minimal fill; deep shadows with strong separation. Ambient level: low ambient fill; deep shadows. Visible or implied sources: large soft diffused window light from camera left. Apparent light colour: neutral, around 6200 K as an estimate.",
       "shadows": "Shadows fall toward the upper right. Shadow character: subject-side shadows; edge detail is hard to separate from the bright background; not measurable against a bright background. Highlight clipping is 0.0% and shadow clipping is 0.2%. Highlights retain detail without significant clipping. Reflections: a few small specular highlights.",
-      "background": "A minimalist studio tabletop with a smooth warm off-white plaster backdrop and a pale travertine/limestone block. Background palette: light grey #dbd6cc, light grey #d4cdc3, light grey #e1ddd5. Background texture: smooth, low-detail background. Background complexity: moderate background detail. Background depth: background slightly softer than the subject. Background gradient: even, flat background tone. Subject-to-background separation: strong tonal or colour separation from the subject. Visible secondary elements in the background: smooth warm off-white plaster wall, pale stone block.",
-      "color_palette": "Dominant palette light grey #ddd8cf at about 60%, light grey #cfc8bd at about 22%, muted tan #b8a790 at about 11%; secondary near-black #10100c, dark grey #4a4a46, grey #827c73. Colour temperature reads as neutral; white balance appears near-neutral. Tonal tint: neutral shadows and neutral highlights.",
+      "background": "A minimalist studio tabletop with a smooth warm off-white plaster backdrop and a pale travertine/limestone block. Background palette: light grey #dbd6cc, light grey #e1dcd4, light grey #d4cdc4. Background texture: smooth, low-detail background. Background complexity: moderate background detail. Background depth: background slightly softer than the subject. Background gradient: even, flat background tone. Subject-to-background separation: strong tonal or colour separation from the subject. Visible secondary elements in the background: smooth warm off-white plaster wall, pale stone block.",
+      "color_palette": "Dominant palette light grey #ddd8ce at about 61%, light grey #cfc7bd at about 20%, muted tan #b8a790 at about 11%; secondary near-black #10110c, dark grey #4a4a47, grey #827c73. Colour temperature reads as neutral; white balance appears near-neutral. Tonal tint: neutral shadows and neutral highlights.",
       "color_grade": "Apply a muted, low-saturation grade. Use muted colour with moderate contrast. High-key / bright overall. Black point 3 and white point 90 on a 0 to 100 lightness scale. Keep the grade consistent across the whole frame; do not introduce a different LUT or a split tone that is not measured.",
       "materials_texture": "Powder-coated matte black metal, honed porous limestone, lightly textured warm plaster. Preserve the visible surface response of every material: skin, fabric weave, metal, glass, stone, wood, food or packaging as applicable. Materials must react plausibly to the measured light direction, with realistic highlights and micro-texture rather than a generic glossy finish.",
       "depth_of_field": "Depth of field reads as moderate depth of field. Focus plane: sharpest detail sits above the subject centre. Background slightly softer than the subject. Approximately 7% of the frame is in the sharp focus band. Keep the background blur smooth and natural at this focal depth; avoid artificial bokeh or over-sharpening.",
@@ -1375,10 +1375,10 @@
       }
     },
     "adaptations": {
-      "midjourney": "A commercial product photograph of a matte-black gooseneck pour-over coffee kettle resting on a pale limestone block with photographic, natural perspective, controlled lighting.\n\nConical matte-black body, round flat lid with small knob, slender curved gooseneck spout on the left, angled handle on the right. Upright on the stone plinth, viewed straight-on in side profile. The kettle sits near the right-lower quadrant on a sharp-edged stone block, leaving generous empty wall space above and to the left. Render the subject with natural proportions, clear posture, and consistent surface detail.\n\nPlace the subject in the right third, about 38% from the right edge and in the lower third, about 68% from the top edge. The subject occupies approximately 24% of the frame area. Use medium-close framing. Keep the subject fully inside the frame.\n\nCompose for a portrait frame at 3:4. Subject on a rule-of-thirds intersection. Symmetry reads as strong bilateral symmetry with a score of 0.93. Keep roughly 47% of the frame as quiet negative space. Visual balance: visually heavier on the right, offset by quieter space on the left. Horizon placement: low in the frame (about 84% from the top), suggesting an upward camera tilt. Subject and background partly separated.\n\nCamera angle: table-height straight-on eye level with the kettle. Camera below the subject. Horizon roll is about 0.0 degrees.\n\nApparent lens character: apparent wide-angle perspective (inferred); apparent wide-angle field of view; strong converging perspective; visible perspective convergence; verticals lean toward a vanishing point. Visible lens behaviour: normal-to-short-telephoto commercial perspective with clean straight edges. Depth of field: moderate depth of field. Sharpest detail sits above the subject centre. Do not force a specific focal length; preserve the apparent perspective and depth-of-field behaviour.\n\nKey light comes soft directional light from camera left. Lighting pattern reads as backlit / rim-lit composition. Lit-to-shadow ratio is about 149.76:1, approximately 7.2 stops. Soft, warm-neutral diffused light with gentle falloff and a soft shadow extending to the right. Minimal fill; deep shadows with strong separation. Ambient level: low ambient fill; deep shadows. Visible or implied sources: large soft diffused window light from camera left. Apparent light colour: neutral, around 6200 K as an estimate.\n\nShadows fall toward the upper right. Shadow character: subject-side shadows; edge detail is hard to separate from the bright background; not measurable against a bright background. Highlight clipping is 0.0% and shadow clipping is 0.2%. Highlights retain detail without significant clipping. Reflections: a few small specular highlights.\n\nA minimalist studio tabletop with a smooth warm off-white plaster backdrop and a pale travertine/limestone block. Background palette: light grey #dbd6cc, light grey #d4cdc3, light grey #e1ddd5. Background texture: smooth, low-detail background. Background complexity: moderate background detail. Background depth: background slightly softer than the subject. Background gradient: even, flat background tone. Subject-to-background separation: strong tonal or colour separation from the subject. Visible secondary elements in the background: smooth warm off-white plaster wall, pale stone block.\n\nDominant palette light grey #ddd8cf at about 60%, light grey #cfc8bd at about 22%, muted tan #b8a790 at about 11%; secondary near-black #10100c, dark grey #4a4a46, grey #827c73. Colour temperature reads as neutral; white balance appears near-neutral. Tonal tint: neutral shadows and neutral highlights.\n\nApply a muted, low-saturation grade. Use muted colour with moderate contrast. High-key / bright overall. Black point 3 and white point 90 on a 0 to 100 lightness scale. Keep the grade consistent across the whole frame; do not introduce a different LUT or a split tone that is not measured.\n\nPowder-coated matte black metal, honed porous limestone, lightly textured warm plaster. Preserve the visible surface response of every material: skin, fabric weave, metal, glass, stone, wood, food or packaging as applicable. Materials must react plausibly to the measured light direction, with realistic highlights and micro-texture rather than a generic glossy finish.\n\nDepth of field reads as moderate depth of field. Focus plane: sharpest detail sits above the subject centre. Background slightly softer than the subject. Approximately 7% of the frame is in the sharp focus band. Keep the background blur smooth and natural at this focal depth; avoid artificial bokeh or over-sharpening.\n\nImage quality: sharp. Noise and grain: very low noise; clean, smooth tonal areas. Compression character: no significant compression artifacts. Dynamic range: 0.87 across the measured lightness range. Overall quality target: high visual quality. Render natural photographic detail; do not add artificial sharpening, denoising, HDR glow or a painterly finish.\n\nUse a 3:4 portrait aspect ratio. Target frame proportions are 896 by 1200 pixels. Keep full-bleed framing and do not add letterboxing or extra borders.\n\nMaintain consistent perspective, lighting direction, shadow placement, colour palette and tonal grade across the entire scene. Keep the visual hierarchy, proportions and relative positions of all elements coherent. Avoid unrelated extra objects, duplicate subjects, invented watermarks or text overlays. Render a single photographic image, not a collage, illustration, UI mock-up, contact sheet or split frame. --ar 3:4",
-      "stable_diffusion": "Positive prompt:\nA commercial product photograph of a matte-black gooseneck pour-over coffee kettle resting on a pale limestone block with photographic, natural perspective, controlled lighting.\n\nConical matte-black body, round flat lid with small knob, slender curved gooseneck spout on the left, angled handle on the right. Upright on the stone plinth, viewed straight-on in side profile. The kettle sits near the right-lower quadrant on a sharp-edged stone block, leaving generous empty wall space above and to the left. Render the subject with natural proportions, clear posture, and consistent surface detail.\n\nPlace the subject in the right third, about 38% from the right edge and in the lower third, about 68% from the top edge. The subject occupies approximately 24% of the frame area. Use medium-close framing. Keep the subject fully inside the frame.\n\nCompose for a portrait frame at 3:4. Subject on a rule-of-thirds intersection. Symmetry reads as strong bilateral symmetry with a score of 0.93. Keep roughly 47% of the frame as quiet negative space. Visual balance: visually heavier on the right, offset by quieter space on the left. Horizon placement: low in the frame (about 84% from the top), suggesting an upward camera tilt. Subject and background partly separated.\n\nCamera angle: table-height straight-on eye level with the kettle. Camera below the subject. Horizon roll is about 0.0 degrees.\n\nApparent lens character: apparent wide-angle perspective (inferred); apparent wide-angle field of view; strong converging perspective; visible perspective convergence; verticals lean toward a vanishing point. Visible lens behaviour: normal-to-short-telephoto commercial perspective with clean straight edges. Depth of field: moderate depth of field. Sharpest detail sits above the subject centre. Do not force a specific focal length; preserve the apparent perspective and depth-of-field behaviour.\n\nKey light comes soft directional light from camera left. Lighting pattern reads as backlit / rim-lit composition. Lit-to-shadow ratio is about 149.76:1, approximately 7.2 stops. Soft, warm-neutral diffused light with gentle falloff and a soft shadow extending to the right. Minimal fill; deep shadows with strong separation. Ambient level: low ambient fill; deep shadows. Visible or implied sources: large soft diffused window light from camera left. Apparent light colour: neutral, around 6200 K as an estimate.\n\nShadows fall toward the upper right. Shadow character: subject-side shadows; edge detail is hard to separate from the bright background; not measurable against a bright background. Highlight clipping is 0.0% and shadow clipping is 0.2%. Highlights retain detail without significant clipping. Reflections: a few small specular highlights.\n\nA minimalist studio tabletop with a smooth warm off-white plaster backdrop and a pale travertine/limestone block. Background palette: light grey #dbd6cc, light grey #d4cdc3, light grey #e1ddd5. Background texture: smooth, low-detail background. Background complexity: moderate background detail. Background depth: background slightly softer than the subject. Background gradient: even, flat background tone. Subject-to-background separation: strong tonal or colour separation from the subject. Visible secondary elements in the background: smooth warm off-white plaster wall, pale stone block.\n\nDominant palette light grey #ddd8cf at about 60%, light grey #cfc8bd at about 22%, muted tan #b8a790 at about 11%; secondary near-black #10100c, dark grey #4a4a46, grey #827c73. Colour temperature reads as neutral; white balance appears near-neutral. Tonal tint: neutral shadows and neutral highlights.\n\nApply a muted, low-saturation grade. Use muted colour with moderate contrast. High-key / bright overall. Black point 3 and white point 90 on a 0 to 100 lightness scale. Keep the grade consistent across the whole frame; do not introduce a different LUT or a split tone that is not measured.\n\nPowder-coated matte black metal, honed porous limestone, lightly textured warm plaster. Preserve the visible surface response of every material: skin, fabric weave, metal, glass, stone, wood, food or packaging as applicable. Materials must react plausibly to the measured light direction, with realistic highlights and micro-texture rather than a generic glossy finish.\n\nDepth of field reads as moderate depth of field. Focus plane: sharpest detail sits above the subject centre. Background slightly softer than the subject. Approximately 7% of the frame is in the sharp focus band. Keep the background blur smooth and natural at this focal depth; avoid artificial bokeh or over-sharpening.\n\nImage quality: sharp. Noise and grain: very low noise; clean, smooth tonal areas. Compression character: no significant compression artifacts. Dynamic range: 0.87 across the measured lightness range. Overall quality target: high visual quality. Render natural photographic detail; do not add artificial sharpening, denoising, HDR glow or a painterly finish.\n\nUse a 3:4 portrait aspect ratio. Target frame proportions are 896 by 1200 pixels. Keep full-bleed framing and do not add letterboxing or extra borders.\n\nMaintain consistent perspective, lighting direction, shadow placement, colour palette and tonal grade across the entire scene. Keep the visual hierarchy, proportions and relative positions of all elements coherent. Avoid unrelated extra objects, duplicate subjects, invented watermarks or text overlays. Render a single photographic image, not a collage, illustration, UI mock-up, contact sheet or split frame.\n\nNegative prompt:\ndifferent subject, substituted person, extra people, extra objects, duplicated subject, changed pose, changed clothing, changed background, altered crop, changed aspect ratio, wrong lighting direction, flat lighting, overexposed highlights, crushed shadows, plastic skin, over-smoothed surfaces, oversaturated colours, HDR halos, artificial bokeh, blurry subject, invented text, garbled lettering, watermark, signature, logo, collage, contact sheet, illustration, painting, 3D render look, plastic surfaces, warped geometry, changed product proportions, invented logo, garbled label text, extra product, floating object, wrong shadow direction, messy background, dark moody shadows, underexposed subject, asymmetric composition, vivid saturation, landscape crop",
-      "flux_dalle_gemini": "A commercial product photograph of a matte-black gooseneck pour-over coffee kettle resting on a pale limestone block with photographic, natural perspective, controlled lighting.\n\nConical matte-black body, round flat lid with small knob, slender curved gooseneck spout on the left, angled handle on the right. Upright on the stone plinth, viewed straight-on in side profile. The kettle sits near the right-lower quadrant on a sharp-edged stone block, leaving generous empty wall space above and to the left. Render the subject with natural proportions, clear posture, and consistent surface detail.\n\nPlace the subject in the right third, about 38% from the right edge and in the lower third, about 68% from the top edge. The subject occupies approximately 24% of the frame area. Use medium-close framing. Keep the subject fully inside the frame.\n\nCompose for a portrait frame at 3:4. Subject on a rule-of-thirds intersection. Symmetry reads as strong bilateral symmetry with a score of 0.93. Keep roughly 47% of the frame as quiet negative space. Visual balance: visually heavier on the right, offset by quieter space on the left. Horizon placement: low in the frame (about 84% from the top), suggesting an upward camera tilt. Subject and background partly separated.\n\nCamera angle: table-height straight-on eye level with the kettle. Camera below the subject. Horizon roll is about 0.0 degrees.\n\nApparent lens character: apparent wide-angle perspective (inferred); apparent wide-angle field of view; strong converging perspective; visible perspective convergence; verticals lean toward a vanishing point. Visible lens behaviour: normal-to-short-telephoto commercial perspective with clean straight edges. Depth of field: moderate depth of field. Sharpest detail sits above the subject centre. Do not force a specific focal length; preserve the apparent perspective and depth-of-field behaviour.\n\nKey light comes soft directional light from camera left. Lighting pattern reads as backlit / rim-lit composition. Lit-to-shadow ratio is about 149.76:1, approximately 7.2 stops. Soft, warm-neutral diffused light with gentle falloff and a soft shadow extending to the right. Minimal fill; deep shadows with strong separation. Ambient level: low ambient fill; deep shadows. Visible or implied sources: large soft diffused window light from camera left. Apparent light colour: neutral, around 6200 K as an estimate.\n\nShadows fall toward the upper right. Shadow character: subject-side shadows; edge detail is hard to separate from the bright background; not measurable against a bright background. Highlight clipping is 0.0% and shadow clipping is 0.2%. Highlights retain detail without significant clipping. Reflections: a few small specular highlights.\n\nA minimalist studio tabletop with a smooth warm off-white plaster backdrop and a pale travertine/limestone block. Background palette: light grey #dbd6cc, light grey #d4cdc3, light grey #e1ddd5. Background texture: smooth, low-detail background. Background complexity: moderate background detail. Background depth: background slightly softer than the subject. Background gradient: even, flat background tone. Subject-to-background separation: strong tonal or colour separation from the subject. Visible secondary elements in the background: smooth warm off-white plaster wall, pale stone block.\n\nDominant palette light grey #ddd8cf at about 60%, light grey #cfc8bd at about 22%, muted tan #b8a790 at about 11%; secondary near-black #10100c, dark grey #4a4a46, grey #827c73. Colour temperature reads as neutral; white balance appears near-neutral. Tonal tint: neutral shadows and neutral highlights.\n\nApply a muted, low-saturation grade. Use muted colour with moderate contrast. High-key / bright overall. Black point 3 and white point 90 on a 0 to 100 lightness scale. Keep the grade consistent across the whole frame; do not introduce a different LUT or a split tone that is not measured.\n\nPowder-coated matte black metal, honed porous limestone, lightly textured warm plaster. Preserve the visible surface response of every material: skin, fabric weave, metal, glass, stone, wood, food or packaging as applicable. Materials must react plausibly to the measured light direction, with realistic highlights and micro-texture rather than a generic glossy finish.\n\nDepth of field reads as moderate depth of field. Focus plane: sharpest detail sits above the subject centre. Background slightly softer than the subject. Approximately 7% of the frame is in the sharp focus band. Keep the background blur smooth and natural at this focal depth; avoid artificial bokeh or over-sharpening.\n\nImage quality: sharp. Noise and grain: very low noise; clean, smooth tonal areas. Compression character: no significant compression artifacts. Dynamic range: 0.87 across the measured lightness range. Overall quality target: high visual quality. Render natural photographic detail; do not add artificial sharpening, denoising, HDR glow or a painterly finish.\n\nUse a 3:4 portrait aspect ratio. Target frame proportions are 896 by 1200 pixels. Keep full-bleed framing and do not add letterboxing or extra borders.\n\nMaintain consistent perspective, lighting direction, shadow placement, colour palette and tonal grade across the entire scene. Keep the visual hierarchy, proportions and relative positions of all elements coherent. Avoid unrelated extra objects, duplicate subjects, invented watermarks or text overlays. Render a single photographic image, not a collage, illustration, UI mock-up, contact sheet or split frame.",
-      "concise": "commercial product photograph of a matte-black gooseneck pour-over coffee kettle resting on a pale limestone block. Subject in the right third, about 38% from the right edge, in the lower third, about 68% from the top edge, occupying about 24% of the frame. medium-close framing. Key light soft directional light from camera left, 149.76:1 ratio, soft, warm-neutral diffused light with gentle falloff and a soft shadow extending to the right. smooth, low-detail background; palette light grey #ddd8cf, light grey #cfc8bd, muted tan #b8a790. moderate depth of field; muted, low-saturation grade; 3:4."
+      "midjourney": "A commercial product photograph of a matte-black gooseneck pour-over coffee kettle resting on a pale limestone block with photographic, natural perspective, controlled lighting.\n\nConical matte-black body, round flat lid with small knob, slender curved gooseneck spout on the left, angled handle on the right. Upright on the stone plinth, viewed straight-on in side profile. The kettle sits near the right-lower quadrant on a sharp-edged stone block, leaving generous empty wall space above and to the left. Render the subject with natural proportions, clear posture, and consistent surface detail.\n\nPlace the subject in the right third, about 38% from the right edge and in the lower third, about 68% from the top edge. The subject occupies approximately 24% of the frame area. Use medium-close framing. Keep the subject fully inside the frame.\n\nCompose for a portrait frame at 3:4. Subject on a rule-of-thirds intersection. Symmetry reads as strong bilateral symmetry with a score of 0.93. Keep roughly 47% of the frame as quiet negative space. Visual balance: visually heavier on the right, offset by quieter space on the left. Horizon placement: low in the frame (about 84% from the top), suggesting an upward camera tilt. Subject and background partly separated.\n\nCamera angle: table-height straight-on eye level with the kettle. Camera below the subject. Horizon roll is about 0.0 degrees.\n\nApparent lens character: apparent wide-angle perspective (inferred); apparent wide-angle field of view; strong converging perspective; visible perspective convergence; verticals lean toward a vanishing point. Visible lens behaviour: normal-to-short-telephoto commercial perspective with clean straight edges. Depth of field: moderate depth of field. Sharpest detail sits above the subject centre. Do not force a specific focal length; preserve the apparent perspective and depth-of-field behaviour.\n\nKey light comes soft directional light from camera left. Lighting pattern reads as backlit / rim-lit composition. Lit-to-shadow ratio is about 149.76:1, approximately 7.2 stops. Soft, warm-neutral diffused light with gentle falloff and a soft shadow extending to the right. Minimal fill; deep shadows with strong separation. Ambient level: low ambient fill; deep shadows. Visible or implied sources: large soft diffused window light from camera left. Apparent light colour: neutral, around 6200 K as an estimate.\n\nShadows fall toward the upper right. Shadow character: subject-side shadows; edge detail is hard to separate from the bright background; not measurable against a bright background. Highlight clipping is 0.0% and shadow clipping is 0.2%. Highlights retain detail without significant clipping. Reflections: a few small specular highlights.\n\nA minimalist studio tabletop with a smooth warm off-white plaster backdrop and a pale travertine/limestone block. Background palette: light grey #dbd6cc, light grey #e1dcd4, light grey #d4cdc4. Background texture: smooth, low-detail background. Background complexity: moderate background detail. Background depth: background slightly softer than the subject. Background gradient: even, flat background tone. Subject-to-background separation: strong tonal or colour separation from the subject. Visible secondary elements in the background: smooth warm off-white plaster wall, pale stone block.\n\nDominant palette light grey #ddd8ce at about 61%, light grey #cfc7bd at about 20%, muted tan #b8a790 at about 11%; secondary near-black #10110c, dark grey #4a4a47, grey #827c73. Colour temperature reads as neutral; white balance appears near-neutral. Tonal tint: neutral shadows and neutral highlights.\n\nApply a muted, low-saturation grade. Use muted colour with moderate contrast. High-key / bright overall. Black point 3 and white point 90 on a 0 to 100 lightness scale. Keep the grade consistent across the whole frame; do not introduce a different LUT or a split tone that is not measured.\n\nPowder-coated matte black metal, honed porous limestone, lightly textured warm plaster. Preserve the visible surface response of every material: skin, fabric weave, metal, glass, stone, wood, food or packaging as applicable. Materials must react plausibly to the measured light direction, with realistic highlights and micro-texture rather than a generic glossy finish.\n\nDepth of field reads as moderate depth of field. Focus plane: sharpest detail sits above the subject centre. Background slightly softer than the subject. Approximately 7% of the frame is in the sharp focus band. Keep the background blur smooth and natural at this focal depth; avoid artificial bokeh or over-sharpening.\n\nImage quality: sharp. Noise and grain: very low noise; clean, smooth tonal areas. Compression character: no significant compression artifacts. Dynamic range: 0.87 across the measured lightness range. Overall quality target: high visual quality. Render natural photographic detail; do not add artificial sharpening, denoising, HDR glow or a painterly finish.\n\nUse a 3:4 portrait aspect ratio. Target frame proportions are 896 by 1200 pixels. Keep full-bleed framing and do not add letterboxing or extra borders.\n\nMaintain consistent perspective, lighting direction, shadow placement, colour palette and tonal grade across the entire scene. Keep the visual hierarchy, proportions and relative positions of all elements coherent. Avoid unrelated extra objects, duplicate subjects, invented watermarks or text overlays. Render a single photographic image, not a collage, illustration, UI mock-up, contact sheet or split frame. --ar 3:4",
+      "stable_diffusion": "Positive prompt:\nA commercial product photograph of a matte-black gooseneck pour-over coffee kettle resting on a pale limestone block with photographic, natural perspective, controlled lighting.\n\nConical matte-black body, round flat lid with small knob, slender curved gooseneck spout on the left, angled handle on the right. Upright on the stone plinth, viewed straight-on in side profile. The kettle sits near the right-lower quadrant on a sharp-edged stone block, leaving generous empty wall space above and to the left. Render the subject with natural proportions, clear posture, and consistent surface detail.\n\nPlace the subject in the right third, about 38% from the right edge and in the lower third, about 68% from the top edge. The subject occupies approximately 24% of the frame area. Use medium-close framing. Keep the subject fully inside the frame.\n\nCompose for a portrait frame at 3:4. Subject on a rule-of-thirds intersection. Symmetry reads as strong bilateral symmetry with a score of 0.93. Keep roughly 47% of the frame as quiet negative space. Visual balance: visually heavier on the right, offset by quieter space on the left. Horizon placement: low in the frame (about 84% from the top), suggesting an upward camera tilt. Subject and background partly separated.\n\nCamera angle: table-height straight-on eye level with the kettle. Camera below the subject. Horizon roll is about 0.0 degrees.\n\nApparent lens character: apparent wide-angle perspective (inferred); apparent wide-angle field of view; strong converging perspective; visible perspective convergence; verticals lean toward a vanishing point. Visible lens behaviour: normal-to-short-telephoto commercial perspective with clean straight edges. Depth of field: moderate depth of field. Sharpest detail sits above the subject centre. Do not force a specific focal length; preserve the apparent perspective and depth-of-field behaviour.\n\nKey light comes soft directional light from camera left. Lighting pattern reads as backlit / rim-lit composition. Lit-to-shadow ratio is about 149.76:1, approximately 7.2 stops. Soft, warm-neutral diffused light with gentle falloff and a soft shadow extending to the right. Minimal fill; deep shadows with strong separation. Ambient level: low ambient fill; deep shadows. Visible or implied sources: large soft diffused window light from camera left. Apparent light colour: neutral, around 6200 K as an estimate.\n\nShadows fall toward the upper right. Shadow character: subject-side shadows; edge detail is hard to separate from the bright background; not measurable against a bright background. Highlight clipping is 0.0% and shadow clipping is 0.2%. Highlights retain detail without significant clipping. Reflections: a few small specular highlights.\n\nA minimalist studio tabletop with a smooth warm off-white plaster backdrop and a pale travertine/limestone block. Background palette: light grey #dbd6cc, light grey #e1dcd4, light grey #d4cdc4. Background texture: smooth, low-detail background. Background complexity: moderate background detail. Background depth: background slightly softer than the subject. Background gradient: even, flat background tone. Subject-to-background separation: strong tonal or colour separation from the subject. Visible secondary elements in the background: smooth warm off-white plaster wall, pale stone block.\n\nDominant palette light grey #ddd8ce at about 61%, light grey #cfc7bd at about 20%, muted tan #b8a790 at about 11%; secondary near-black #10110c, dark grey #4a4a47, grey #827c73. Colour temperature reads as neutral; white balance appears near-neutral. Tonal tint: neutral shadows and neutral highlights.\n\nApply a muted, low-saturation grade. Use muted colour with moderate contrast. High-key / bright overall. Black point 3 and white point 90 on a 0 to 100 lightness scale. Keep the grade consistent across the whole frame; do not introduce a different LUT or a split tone that is not measured.\n\nPowder-coated matte black metal, honed porous limestone, lightly textured warm plaster. Preserve the visible surface response of every material: skin, fabric weave, metal, glass, stone, wood, food or packaging as applicable. Materials must react plausibly to the measured light direction, with realistic highlights and micro-texture rather than a generic glossy finish.\n\nDepth of field reads as moderate depth of field. Focus plane: sharpest detail sits above the subject centre. Background slightly softer than the subject. Approximately 7% of the frame is in the sharp focus band. Keep the background blur smooth and natural at this focal depth; avoid artificial bokeh or over-sharpening.\n\nImage quality: sharp. Noise and grain: very low noise; clean, smooth tonal areas. Compression character: no significant compression artifacts. Dynamic range: 0.87 across the measured lightness range. Overall quality target: high visual quality. Render natural photographic detail; do not add artificial sharpening, denoising, HDR glow or a painterly finish.\n\nUse a 3:4 portrait aspect ratio. Target frame proportions are 896 by 1200 pixels. Keep full-bleed framing and do not add letterboxing or extra borders.\n\nMaintain consistent perspective, lighting direction, shadow placement, colour palette and tonal grade across the entire scene. Keep the visual hierarchy, proportions and relative positions of all elements coherent. Avoid unrelated extra objects, duplicate subjects, invented watermarks or text overlays. Render a single photographic image, not a collage, illustration, UI mock-up, contact sheet or split frame.\n\nNegative prompt:\ndifferent subject, substituted person, extra people, extra objects, duplicated subject, changed pose, changed clothing, changed background, altered crop, changed aspect ratio, wrong lighting direction, flat lighting, overexposed highlights, crushed shadows, plastic skin, over-smoothed surfaces, oversaturated colours, HDR halos, artificial bokeh, blurry subject, invented text, garbled lettering, watermark, signature, logo, collage, contact sheet, illustration, painting, 3D render look, plastic surfaces, warped geometry, changed product proportions, invented logo, garbled label text, extra product, floating object, wrong shadow direction, messy background, dark moody shadows, underexposed subject, asymmetric composition, vivid saturation, landscape crop",
+      "flux_dalle_gemini": "A commercial product photograph of a matte-black gooseneck pour-over coffee kettle resting on a pale limestone block with photographic, natural perspective, controlled lighting.\n\nConical matte-black body, round flat lid with small knob, slender curved gooseneck spout on the left, angled handle on the right. Upright on the stone plinth, viewed straight-on in side profile. The kettle sits near the right-lower quadrant on a sharp-edged stone block, leaving generous empty wall space above and to the left. Render the subject with natural proportions, clear posture, and consistent surface detail.\n\nPlace the subject in the right third, about 38% from the right edge and in the lower third, about 68% from the top edge. The subject occupies approximately 24% of the frame area. Use medium-close framing. Keep the subject fully inside the frame.\n\nCompose for a portrait frame at 3:4. Subject on a rule-of-thirds intersection. Symmetry reads as strong bilateral symmetry with a score of 0.93. Keep roughly 47% of the frame as quiet negative space. Visual balance: visually heavier on the right, offset by quieter space on the left. Horizon placement: low in the frame (about 84% from the top), suggesting an upward camera tilt. Subject and background partly separated.\n\nCamera angle: table-height straight-on eye level with the kettle. Camera below the subject. Horizon roll is about 0.0 degrees.\n\nApparent lens character: apparent wide-angle perspective (inferred); apparent wide-angle field of view; strong converging perspective; visible perspective convergence; verticals lean toward a vanishing point. Visible lens behaviour: normal-to-short-telephoto commercial perspective with clean straight edges. Depth of field: moderate depth of field. Sharpest detail sits above the subject centre. Do not force a specific focal length; preserve the apparent perspective and depth-of-field behaviour.\n\nKey light comes soft directional light from camera left. Lighting pattern reads as backlit / rim-lit composition. Lit-to-shadow ratio is about 149.76:1, approximately 7.2 stops. Soft, warm-neutral diffused light with gentle falloff and a soft shadow extending to the right. Minimal fill; deep shadows with strong separation. Ambient level: low ambient fill; deep shadows. Visible or implied sources: large soft diffused window light from camera left. Apparent light colour: neutral, around 6200 K as an estimate.\n\nShadows fall toward the upper right. Shadow character: subject-side shadows; edge detail is hard to separate from the bright background; not measurable against a bright background. Highlight clipping is 0.0% and shadow clipping is 0.2%. Highlights retain detail without significant clipping. Reflections: a few small specular highlights.\n\nA minimalist studio tabletop with a smooth warm off-white plaster backdrop and a pale travertine/limestone block. Background palette: light grey #dbd6cc, light grey #e1dcd4, light grey #d4cdc4. Background texture: smooth, low-detail background. Background complexity: moderate background detail. Background depth: background slightly softer than the subject. Background gradient: even, flat background tone. Subject-to-background separation: strong tonal or colour separation from the subject. Visible secondary elements in the background: smooth warm off-white plaster wall, pale stone block.\n\nDominant palette light grey #ddd8ce at about 61%, light grey #cfc7bd at about 20%, muted tan #b8a790 at about 11%; secondary near-black #10110c, dark grey #4a4a47, grey #827c73. Colour temperature reads as neutral; white balance appears near-neutral. Tonal tint: neutral shadows and neutral highlights.\n\nApply a muted, low-saturation grade. Use muted colour with moderate contrast. High-key / bright overall. Black point 3 and white point 90 on a 0 to 100 lightness scale. Keep the grade consistent across the whole frame; do not introduce a different LUT or a split tone that is not measured.\n\nPowder-coated matte black metal, honed porous limestone, lightly textured warm plaster. Preserve the visible surface response of every material: skin, fabric weave, metal, glass, stone, wood, food or packaging as applicable. Materials must react plausibly to the measured light direction, with realistic highlights and micro-texture rather than a generic glossy finish.\n\nDepth of field reads as moderate depth of field. Focus plane: sharpest detail sits above the subject centre. Background slightly softer than the subject. Approximately 7% of the frame is in the sharp focus band. Keep the background blur smooth and natural at this focal depth; avoid artificial bokeh or over-sharpening.\n\nImage quality: sharp. Noise and grain: very low noise; clean, smooth tonal areas. Compression character: no significant compression artifacts. Dynamic range: 0.87 across the measured lightness range. Overall quality target: high visual quality. Render natural photographic detail; do not add artificial sharpening, denoising, HDR glow or a painterly finish.\n\nUse a 3:4 portrait aspect ratio. Target frame proportions are 896 by 1200 pixels. Keep full-bleed framing and do not add letterboxing or extra borders.\n\nMaintain consistent perspective, lighting direction, shadow placement, colour palette and tonal grade across the entire scene. Keep the visual hierarchy, proportions and relative positions of all elements coherent. Avoid unrelated extra objects, duplicate subjects, invented watermarks or text overlays. Render a single photographic image, not a collage, illustration, UI mock-up, contact sheet or split frame.",
+      "concise": "commercial product photograph of a matte-black gooseneck pour-over coffee kettle resting on a pale limestone block. Subject in the right third, about 38% from the right edge, in the lower third, about 68% from the top edge, occupying about 24% of the frame. medium-close framing. Key light soft directional light from camera left, 149.76:1 ratio, soft, warm-neutral diffused light with gentle falloff and a soft shadow extending to the right. smooth, low-detail background; palette light grey #ddd8ce, light grey #cfc7bd, muted tan #b8a790. moderate depth of field; muted, low-saturation grade; 3:4."
     }
   },
   "provider": {
@@ -1397,8 +1397,8 @@
     "Quality limits prompt confidence: high visual quality."
   ],
   "export": {
-    "generated_at": "2026-12-05T05:30:55.146191+00:00",
-    "generator": "rea-image",
+    "generated_at": "2026-12-05T05:38:42.132984+00:00",
+    "generator": "rip-image",
     "schema_version": "1.0"
   }
 }

@@ -4,8 +4,8 @@ import json
 
 import pytest
 
-from rea_image.errors import OutputExistsError
-from rea_image.export.writers import export_bundle, export_prompts
+from rip_image.errors import OutputExistsError
+from rip_image.export.writers import export_bundle, export_prompts
 
 REQUIRED = [
     "IMAGE.md",
@@ -40,7 +40,7 @@ def test_analysis_json_is_parseable_and_redacted(analysed, tmp_path):
     assert data["prompt"]["universal"].startswith("A ")
     assert data["evidence"]
     assert data["prompt"]["quality"]["score"] >= 75
-    assert data["export"]["generator"] == "rea-image"
+    assert data["export"]["generator"] == "rip-image"
 
 
 def test_prompt_files_are_plain_text(analysed, tmp_path):
@@ -78,7 +78,7 @@ def test_report_is_self_contained(analysed, tmp_path):
 
 
 def test_markdown_dossier_sections(analysed, tmp_path):
-    export_bundle(analysed, tmp_path / "out", command="rea-image analyse image.png -o out")
+    export_bundle(analysed, tmp_path / "out", command="rip-image analyse image.png -o out")
     text = (tmp_path / "out" / "IMAGE.md").read_text(encoding="utf-8")
     for heading in (
         "# still_life.png",
@@ -96,7 +96,7 @@ def test_markdown_dossier_sections(analysed, tmp_path):
         "## Reproduction",
     ):
         assert heading in text
-    assert "rea-image analyse" in text
+    assert "rip-image analyse" in text
     assert "terracotta" in text
 
 

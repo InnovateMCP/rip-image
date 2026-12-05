@@ -6,7 +6,7 @@
     "width": 896,
     "height": 1200
   },
-  "generated_at": "2026-12-05T05:30:55.149792+00:00",
+  "generated_at": "2026-12-05T05:38:42.141444+00:00",
   "count": 8,
   "categories": {
     "observed": 2,
@@ -51,8 +51,8 @@
       "detail": ""
     },
     {
-      "claim": "no distinct rim light (edge/body luminance ratio 1.27)",
-      "value": 1.274,
+      "claim": "no distinct rim light (edge/body luminance ratio 1.28)",
+      "value": 1.279,
       "category": "inferred",
       "confidence": 0.5,
       "source": "subject border vs interior luminance",

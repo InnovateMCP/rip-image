@@ -1,4 +1,4 @@
-"""Allow ``python -m rea_image`` to behave like the ``rea-image`` script."""
+"""Allow ``python -m rip_image`` to behave like the ``rip-image`` script."""
 
 from __future__ import annotations
 

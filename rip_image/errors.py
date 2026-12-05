@@ -5,10 +5,10 @@ from __future__ import annotations
 from typing import Any
 
 
-class ReaImageError(Exception):
-    """Base class for expected REA Image failures."""
+class RipImageError(Exception):
+    """Base class for expected RIP Image failures."""
 
-    code = "rea_image_error"
+    code = "rip_image_error"
     exit_code = 1
 
     def __init__(self, message: str, *, detail: Any | None = None):
@@ -23,7 +23,7 @@ class ReaImageError(Exception):
         return out
 
 
-class InputError(ReaImageError):
+class InputError(RipImageError):
     code = "input_error"
     exit_code = 2
 
@@ -40,17 +40,17 @@ class ImageTooLargeError(InputError):
     code = "image_too_large"
 
 
-class ConfigError(ReaImageError):
+class ConfigError(RipImageError):
     code = "config_error"
     exit_code = 3
 
 
-class ProviderError(ReaImageError):
+class ProviderError(RipImageError):
     code = "provider_error"
     exit_code = 4
 
 
-class OutputError(ReaImageError):
+class OutputError(RipImageError):
     code = "output_error"
     exit_code = 5
 
@@ -59,6 +59,6 @@ class OutputExistsError(OutputError):
     code = "output_exists"
 
 
-class AnalysisError(ReaImageError):
+class AnalysisError(RipImageError):
     code = "analysis_error"
     exit_code = 6

@@ -4,8 +4,8 @@ import json
 
 import pytest
 
-from rea_image.errors import InputError
-from rea_image.review import apply_review, create_review_pack, load_answers
+from rip_image.errors import InputError
+from rip_image.review import apply_review, create_review_pack, load_answers
 
 
 def test_review_pack_files(analysed, tmp_path):

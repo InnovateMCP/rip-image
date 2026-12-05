@@ -75,7 +75,7 @@ def run_semantic_provider(
         return None, ProviderResult(
             requested=True,
             status="not_configured",
-            error="No vision provider configured. Set REA_IMAGE_VLM_* or GEMINI_API_KEY, or use the agent review workflow.",
+            error="No vision provider configured. Set RIP_IMAGE_VLM_* or GEMINI_API_KEY, or use the agent review workflow.",
         )
     started = time.time()
     try:

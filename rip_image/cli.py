@@ -1,4 +1,4 @@
-"""Command-line interface for REA Image."""
+"""Command-line interface for RIP Image."""
 
 from __future__ import annotations
 
@@ -9,7 +9,7 @@ from typing import Any, Sequence
 
 from . import __version__
 from .analysis.pipeline import AnalysisRun, analyse_image
-from .errors import InputError, ReaImageError
+from .errors import InputError, RipImageError
 from .export.markdown import render_markdown
 from .export.writers import analysis_dict, export_bundle
 from .knowledge.retrieval import KnowledgeBase, ingest_file, write_index
@@ -18,17 +18,17 @@ from .review import apply_review, create_review_pack, load_answers
 from .util import dumps, load_env_file, read_json, setup_logging
 
 EPILOG = """examples:
-  rea-image analyse image.png
-  rea-image analyse image.png -o out --format json
-  rea-image prompt image.png --negative
-  rea-image prompt image.png -o out --adapt midjourney
-  rea-image export image.png --format txt -o out
-  rea-image review image.png -o out
-  rea-image apply-review image.png -o out
-  rea-image knowledge --stats
-  rea-image knowledge --search "soft window light portrait"
-  rea-image knowledge --ingest notes.pdf --category lighting
-  rea-image mcp
+  rip-image analyse image.png
+  rip-image analyse image.png -o out --format json
+  rip-image prompt image.png --negative
+  rip-image prompt image.png -o out --adapt midjourney
+  rip-image export image.png --format txt -o out
+  rip-image review image.png -o out
+  rip-image apply-review image.png -o out
+  rip-image knowledge --stats
+  rip-image knowledge --search "soft window light portrait"
+  rip-image knowledge --ingest notes.pdf --category lighting
+  rip-image mcp
 """
 
 
@@ -145,7 +145,7 @@ def _summary(run: AnalysisRun) -> str:
 
 
 def _output_command(args: argparse.Namespace, run: AnalysisRun) -> str:
-    parts = ["rea-image", args.command, f'"{Path(args.image).name}"', "-o", f'"{args.output}"']
+    parts = ["rip-image", args.command, f'"{Path(args.image).name}"', "-o", f'"{args.output}"']
     if getattr(args, "semantic", None):
         parts.extend(["--semantic", f'"{args.semantic}"'])
     return " ".join(parts)
@@ -241,7 +241,7 @@ def cmd_prompt(args: argparse.Namespace) -> int:
 
 def cmd_export(args: argparse.Namespace) -> int:
     run = _run(args)
-    output = Path(args.output).expanduser() if args.output else Path(args.image).expanduser().parent / f"{Path(args.image).stem}-rea-image"
+    output = Path(args.output).expanduser() if args.output else Path(args.image).expanduser().parent / f"{Path(args.image).stem}-rip-image"
     args.output = str(output)
     result = export_bundle(
         run,
@@ -284,7 +284,7 @@ def cmd_review(args: argparse.Namespace) -> int:
         print(f"Crop        {pack.subject_crop}")
     print("")
     print("Fill review_answers.json, then run:")
-    print(f'  rea-image apply-review "{Path(args.image).name}" -o "{args.output}"')
+    print(f'  rip-image apply-review "{Path(args.image).name}" -o "{args.output}"')
     return 0
 
 
@@ -349,7 +349,7 @@ def cmd_knowledge(args: argparse.Namespace) -> int:
         for name, count in stats["categories"].items():
             print(f"  {name:<18} {count}")
         print("")
-        print("Add sources with: rea-image knowledge --ingest <file.pdf|md|txt> --category <category>")
+        print("Add sources with: rip-image knowledge --ingest <file.pdf|md|txt> --category <category>")
     return 0
 
 
@@ -361,12 +361,12 @@ def cmd_mcp(args: argparse.Namespace) -> int:
 
 def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(
-        prog="rea-image",
+        prog="rip-image",
         description="Evidence-based image reverse engineering and model-independent prompt reconstruction.",
         epilog=EPILOG,
         formatter_class=argparse.RawDescriptionHelpFormatter,
     )
-    parser.add_argument("--version", action="version", version=f"rea-image {__version__}")
+    parser.add_argument("--version", action="version", version=f"rip-image {__version__}")
     sub = parser.add_subparsers(dest="command", required=True)
 
     analyse = sub.add_parser("analyse", aliases=["analyze"], help="analyse an image and optionally export the dossier")
@@ -401,7 +401,7 @@ def build_parser() -> argparse.ArgumentParser:
 
     export = sub.add_parser("export", help="export the full artefact tree")
     export.add_argument("image", help="path to a supported image")
-    export.add_argument("-o", "--output", help="output directory (default <image>-rea-image)")
+    export.add_argument("-o", "--output", help="output directory (default <image>-rip-image)")
     export.add_argument("--format", choices=["txt", "json", "markdown", "html", "summary"], default="summary", help="what to print after export")
     export.add_argument("--max-side", type=int, default=1600)
     export.add_argument("--semantic", help="JSON file with a semantic description")
@@ -442,7 +442,7 @@ def build_parser() -> argparse.ArgumentParser:
     knowledge.add_argument("--limit", type=int, default=5, help="maximum search results")
     knowledge.add_argument("--ingest", metavar="FILE", help="ingest a PDF, Markdown or text source")
     knowledge.add_argument("--index", action="store_true", help="write a JSON index of all chunks")
-    knowledge.add_argument("--user-dir", help="user knowledge root (default ./knowledge or REA_IMAGE_KNOWLEDGE_DIR)")
+    knowledge.add_argument("--user-dir", help="user knowledge root (default ./knowledge or RIP_IMAGE_KNOWLEDGE_DIR)")
     knowledge.add_argument("--format", choices=["text", "json"], default="text")
     _add_logging(knowledge)
     knowledge.set_defaults(func=cmd_knowledge)
@@ -462,7 +462,7 @@ def main(argv: Sequence[str] | None = None) -> int:
     json_mode = getattr(args, "format", None) == "json"
     try:
         return int(args.func(args) or 0)
-    except ReaImageError as exc:
+    except RipImageError as exc:
         if json_mode:
             _print_json(exc.as_dict())
         print(f"error: {exc.message}", file=sys.stderr)

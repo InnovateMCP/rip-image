@@ -6,7 +6,7 @@
     "width": 896,
     "height": 1200
   },
-  "generated_at": "2026-12-05T05:30:55.149277+00:00",
+  "generated_at": "2026-12-05T05:38:42.140904+00:00",
   "count": 4,
   "categories": {
     "observed": 2,
@@ -15,22 +15,22 @@
   },
   "evidence": [
     {
-      "claim": "Dominant palette: light grey #ddd8cf (60%), light grey #cfc8bd (22%), muted tan #b8a790 (11%)",
+      "claim": "Dominant palette: light grey #ddd8ce (61%), light grey #cfc7bd (20%), muted tan #b8a790 (11%)",
       "value": [
         {
-          "hex": "#ddd8cf",
+          "hex": "#ddd8ce",
           "name": "light grey",
-          "share": 0.5973
+          "share": 0.613
         },
         {
-          "hex": "#cfc8bd",
+          "hex": "#cfc7bd",
           "name": "light grey",
-          "share": 0.2177
+          "share": 0.202
         },
         {
           "hex": "#b8a790",
           "name": "muted tan",
-          "share": 0.1072
+          "share": 0.1071
         }
       ],
       "category": "observed",

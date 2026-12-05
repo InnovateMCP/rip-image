@@ -6,7 +6,7 @@
     "width": 896,
     "height": 1200
   },
-  "generated_at": "2026-12-05T05:30:55.150675+00:00",
+  "generated_at": "2026-12-05T05:38:42.141974+00:00",
   "count": 5,
   "categories": {
     "observed": 1,
@@ -15,22 +15,22 @@
   },
   "evidence": [
     {
-      "claim": "Background palette: light grey #dbd6cc, light grey #d4cdc3, light grey #e1ddd5",
+      "claim": "Background palette: light grey #dbd6cc, light grey #e1dcd4, light grey #d4cdc4",
       "value": [
         {
           "hex": "#dbd6cc",
           "name": "light grey",
-          "share": 0.3279
+          "share": 0.3053
         },
         {
-          "hex": "#d4cdc3",
+          "hex": "#e1dcd4",
           "name": "light grey",
-          "share": 0.281
+          "share": 0.2864
         },
         {
-          "hex": "#e1ddd5",
+          "hex": "#d4cdc4",
           "name": "light grey",
-          "share": 0.2547
+          "share": 0.2419
         }
       ],
       "category": "observed",
@@ -50,7 +50,7 @@
     },
     {
       "claim": "Background depth: background slightly softer than the subject (background/subject sharpness ratio 0.52)",
-      "value": 0.523,
+      "value": 0.522,
       "category": "inferred",
       "confidence": 0.65,
       "source": "foreground/background edge energy",

@@ -1,4 +1,4 @@
-"""REA Image: evidence-based image reverse engineering."""
+"""RIP Image: evidence-based image reverse engineering."""
 
 from __future__ import annotations
 

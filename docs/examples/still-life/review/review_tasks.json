@@ -1,13 +1,13 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-05T05:31:15.134640+00:00",
+  "generated_at": "2026-12-05T05:38:40.298162+00:00",
   "image": {
     "filename": "still_life.png",
     "sha256": "4e6040f3fc2fff08d2e6d94ce42d50186facb2e6c211146f4bfee37334fe20b9",
     "width": 1200,
     "height": 1600
   },
-  "instructions": "Fill review_answers.json using only what you can see in the reference image. Leave a field null when the image cannot establish it; do not guess. The required fields are main_subject and scene_description. Keep the subject description identity-free. When finished, run: rea-image apply-review <image> -o <output-dir>",
+  "instructions": "Fill review_answers.json using only what you can see in the reference image. Leave a field null when the image cannot establish it; do not guess. The required fields are main_subject and scene_description. Keep the subject description identity-free. When finished, run: rip-image apply-review <image> -o <output-dir>",
   "required_fields": [
     "main_subject",
     "scene_description"

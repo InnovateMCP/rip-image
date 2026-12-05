@@ -2,7 +2,7 @@ from __future__ import annotations
 
 import re
 
-from rea_image.models import EvidenceCategory
+from rip_image.models import EvidenceCategory
 
 
 def test_analysis_produces_typed_modules(analysed):
@@ -92,7 +92,7 @@ def test_semantic_fields_flow_into_result(analysed):
 
 
 def test_no_provider_is_not_fabricated(sample_image):
-    from rea_image.analysis.pipeline import analyse_image
+    from rip_image.analysis.pipeline import analyse_image
 
     run = analyse_image(sample_image, use_provider=False)
     a = run.analysis
@@ -105,8 +105,8 @@ def test_offcenter_subject_lighting_has_no_nan_warning(tmp_path):
     import warnings
     import numpy as np
     from PIL import Image
-    from rea_image.analysis.lighting import analyze_lighting
-    from rea_image.models import SubjectResult
+    from rip_image.analysis.lighting import analyze_lighting
+    from rip_image.models import SubjectResult
 
     arr = np.full((200, 200, 3), 20, dtype=np.uint8)
     # Bright gradient inside bottom-right subject only, brightest on lower-right.
@@ -126,7 +126,7 @@ def test_offcenter_subject_lighting_has_no_nan_warning(tmp_path):
 def test_vertical_lines_roll_is_bounded():
     import numpy as np
     from PIL import Image, ImageDraw
-    from rea_image.analysis.composition import _line_geometry
+    from rip_image.analysis.composition import _line_geometry
 
     img = Image.new("L", (400, 400), 20)
     draw = ImageDraw.Draw(img)
@@ -140,8 +140,8 @@ def test_vertical_lines_roll_is_bounded():
 
 def test_physical_focal_length_not_mislabeled_as_35mm():
     import numpy as np
-    from rea_image.analysis.camera import analyze_camera
-    from rea_image.models import CompositionResult, ExifInfo, SubjectResult
+    from rip_image.analysis.camera import analyze_camera
+    from rip_image.models import CompositionResult, ExifInfo, SubjectResult
 
     rgb = np.full((128, 128, 3), 120, dtype=np.uint8)
     cam, _, _ = analyze_camera(
@@ -157,8 +157,8 @@ def test_physical_focal_length_not_mislabeled_as_35mm():
 
 
 def test_focal_length_contradiction_triggers():
-    from rea_image.analysis.pipeline import _contradictions
-    from rea_image.models import AnalysisResult, CameraResult, ExifInfo, MetadataResult, SourceInfo
+    from rip_image.analysis.pipeline import _contradictions
+    from rip_image.models import AnalysisResult, CameraResult, ExifInfo, MetadataResult, SourceInfo
 
     analysis = AnalysisResult(
         source=SourceInfo(
@@ -179,8 +179,8 @@ def test_focal_length_contradiction_triggers():
 def test_thin_image_produces_valid_json(tmp_path):
     import json
     from PIL import Image
-    from rea_image.analysis.pipeline import analyse_image
-    from rea_image.export.writers import analysis_dict
+    from rip_image.analysis.pipeline import analyse_image
+    from rip_image.export.writers import analysis_dict
 
     path = tmp_path / "strip.png"
     Image.new("RGB", (200, 4), (100, 120, 140)).save(path)

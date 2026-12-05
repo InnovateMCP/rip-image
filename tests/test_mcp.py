@@ -5,7 +5,7 @@ import json
 import os
 import sys
 
-import rea_image.mcp_server as server
+import rip_image.mcp_server as server
 
 REQUIRED_TOOLS = {
     "analyse_image",
@@ -97,7 +97,7 @@ def test_stdio_server_lists_and_calls(sample_image):
     async def check():
         params = StdioServerParameters(
             command=sys.executable,
-            args=["-m", "rea_image.mcp_server"],
+            args=["-m", "rip_image.mcp_server"],
             cwd=str(os.path.dirname(os.path.dirname(__file__))),
             env=dict(os.environ),
         )

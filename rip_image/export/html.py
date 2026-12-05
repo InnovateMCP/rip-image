@@ -368,7 +368,7 @@ def render_html(analysis: AnalysisResult, loaded: LoadedImage) -> str:
         semantic_block = (
             '<section class="card"><h2>Subject and scene <span class="tag">semantic reader unavailable</span></h2>'
             "<p>The deterministic engine does not invent identity, pose, materials or scene context. "
-            "Run <code>rea-image review</code> or configure a vision provider to add a sighted description.</p></section>"
+            "Run <code>rip-image review</code> or configure a vision provider to add a sighted description.</p></section>"
         )
 
     score = a.prompt.quality.score
@@ -379,14 +379,14 @@ def render_html(analysis: AnalysisResult, loaded: LoadedImage) -> str:
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{_e(a.source.filename)} — REA Image report</title>
+<title>{_e(a.source.filename)} — RIP Image report</title>
 <style>{CSS}</style>
 </head>
 <body>
 <main>
 <header class="hero">
   <div>
-    <div class="kicker">REA Image · evidence-based reconstruction</div>
+    <div class="kicker">RIP Image · evidence-based reconstruction</div>
     <h1>{_e(a.source.filename)}</h1>
     <p class="lede">{_e(sem.main_subject if sem and sem.main_subject else 'A measured reconstruction dossier for the reference image. Semantic subject description was not supplied, so identity is left to the reference.')}</p>
     <p><span class="badge {score_class}">prompt {score}/100</span>

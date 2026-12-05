@@ -4,7 +4,7 @@ import json
 
 import pytest
 
-from rea_image.knowledge.retrieval import KnowledgeBase, ingest_file, write_index
+from rip_image.knowledge.retrieval import KnowledgeBase, ingest_file, write_index
 
 REQUIRED_CATEGORIES = {
     "photography",

@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "created_at": "2026-12-05T05:30:33.783845+00:00",
+  "created_at": "2026-12-05T05:38:40.231535+00:00",
   "source": {
     "filename": "still_life.png",
     "path": null,
@@ -1472,8 +1472,8 @@
     "Quality limits prompt confidence: good visual quality."
   ],
   "export": {
-    "generated_at": "2026-12-05T05:30:33.794377+00:00",
-    "generator": "rea-image",
+    "generated_at": "2026-12-05T05:38:40.239832+00:00",
+    "generator": "rip-image",
     "schema_version": "1.0"
   }
 }

@@ -29,7 +29,7 @@ STOPWORDS = {
 
 
 def default_user_root() -> Path:
-    raw = os.getenv("REA_IMAGE_KNOWLEDGE_DIR", "").strip()
+    raw = os.getenv("RIP_IMAGE_KNOWLEDGE_DIR", "").strip()
     if raw:
         return Path(raw).expanduser()
     local = Path.cwd() / "knowledge"
@@ -256,7 +256,7 @@ def extract_text(path: Path) -> str:
         try:
             import fitz  # type: ignore
         except ImportError as exc:
-            raise RuntimeError("PDF ingestion requires PyMuPDF: pip install 'rea-image[knowledge]'") from exc
+            raise RuntimeError("PDF ingestion requires PyMuPDF: pip install 'rip-image[knowledge]'") from exc
         try:
             doc = fitz.open(str(path))
             pages = []

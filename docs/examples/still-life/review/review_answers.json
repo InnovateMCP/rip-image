@@ -1,5 +1,5 @@
 {
-  "_instructions": "Fill review_answers.json using only what you can see in the reference image. Leave a field null when the image cannot establish it; do not guess. The required fields are main_subject and scene_description. Keep the subject description identity-free. When finished, run: rea-image apply-review <image> -o <output-dir>",
+  "_instructions": "Fill review_answers.json using only what you can see in the reference image. Leave a field null when the image cannot establish it; do not guess. The required fields are main_subject and scene_description. Keep the subject description identity-free. When finished, run: rip-image apply-review <image> -o <output-dir>",
   "_image": "still_life.png",
   "_sha256": "4e6040f3fc2fff08d2e6d94ce42d50186facb2e6c211146f4bfee37334fe20b9",
   "_measured_hints": {

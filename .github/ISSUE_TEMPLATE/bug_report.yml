@@ -1,5 +1,5 @@
 name: Bug report
-description: Report a bug in REA Image (CLI, MCP server, analysis, or exports)
+description: Report a bug in RIP Image (CLI, MCP server, analysis, or exports)
 title: "[Bug]: "
 labels: ["bug"]
 body:
@@ -16,7 +16,7 @@ body:
       label: Steps to reproduce
       description: Exact CLI command, MCP tool call, or Python snippet.
       placeholder: |
-        rea-image analyse photo.png --no-vlm
+        rip-image analyse photo.png --no-vlm
     validations:
       required: true
   - type: textarea

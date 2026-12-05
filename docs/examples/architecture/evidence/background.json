@@ -6,7 +6,7 @@
     "width": 1376,
     "height": 768
   },
-  "generated_at": "2026-12-05T05:30:54.070665+00:00",
+  "generated_at": "2026-12-05T05:38:41.022352+00:00",
   "count": 5,
   "categories": {
     "observed": 1,
@@ -15,22 +15,22 @@
   },
   "evidence": [
     {
-      "claim": "Background palette: grey #987e5e, dark muted chocolate #3c3c34, beige #cbac87",
+      "claim": "Background palette: grey #957c5c, dark muted chocolate #3b3b34, tan #c9a985",
       "value": [
         {
-          "hex": "#987e5e",
+          "hex": "#957c5c",
           "name": "grey",
-          "share": 0.4093
+          "share": 0.3931
         },
         {
-          "hex": "#3c3c34",
+          "hex": "#3b3b34",
           "name": "dark muted chocolate",
-          "share": 0.3109
+          "share": 0.3031
         },
         {
-          "hex": "#cbac87",
-          "name": "beige",
-          "share": 0.2386
+          "hex": "#c9a985",
+          "name": "tan",
+          "share": 0.2626
         }
       ],
       "category": "observed",

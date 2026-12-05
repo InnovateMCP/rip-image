@@ -6,7 +6,7 @@
     "width": 896,
     "height": 1200
   },
-  "generated_at": "2026-12-05T05:30:55.150153+00:00",
+  "generated_at": "2026-12-05T05:38:42.141444+00:00",
   "count": 7,
   "categories": {
     "observed": 0,
@@ -15,8 +15,8 @@
   },
   "evidence": [
     {
-      "claim": "Depth of field reads as moderate depth of field (subject/background sharpness ratio 1.91, in-focus area 7%)",
-      "value": 1.911,
+      "claim": "Depth of field reads as moderate depth of field (subject/background sharpness ratio 1.92, in-focus area 7%)",
+      "value": 1.915,
       "category": "inferred",
       "confidence": 0.66,
       "source": "tile focus map + foreground/background edge energy",

@@ -10,7 +10,7 @@ import sys
 from pathlib import Path
 from typing import Any
 
-LOG = logging.getLogger("rea_image")
+LOG = logging.getLogger("rip_image")
 
 
 def setup_logging(verbose: bool = False, quiet: bool = False) -> None:

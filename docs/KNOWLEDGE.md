@@ -1,6 +1,6 @@
 # Knowledge base
 
-REA Image uses a small, transparent photography knowledge base to ground prompt vocabulary and negative terms. Nothing is trained. Retrieval is TF-IDF over Markdown/text chunks, with a curated style playbook.
+RIP Image uses a small, transparent photography knowledge base to ground prompt vocabulary and negative terms. Nothing is trained. Retrieval is TF-IDF over Markdown/text chunks, with a curated style playbook.
 
 ## Categories
 
@@ -14,7 +14,7 @@ REA Image uses a small, transparent photography knowledge base to ground prompt 
 | `image_quality` | quality diagnosis | sharpness, noise, compression, blur |
 | `prompt_examples` | prompt patterns, reconstruction principles | structure, fidelity, negative phrasing |
 
-The built-in corpus ships inside the package at `rea_image/knowledge/data/`.
+The built-in corpus ships inside the package at `rip_image/knowledge/data/`.
 
 ## Retrieval
 
@@ -40,13 +40,13 @@ The playbook contributes a few style terms to the opening sentence and a few neg
 ## Commands
 
 ```powershell
-rea-image knowledge --stats
-rea-image knowledge --search "soft window light portrait"
-rea-image knowledge --search "warm grade" --category color_grading --limit 3
-rea-image knowledge --ingest notes.pdf --category lighting
-rea-image knowledge --ingest notes.md --category composition
-rea-image knowledge --index
-rea-image knowledge --user-dir ./my-knowledge --stats
+rip-image knowledge --stats
+rip-image knowledge --search "soft window light portrait"
+rip-image knowledge --search "warm grade" --category color_grading --limit 3
+rip-image knowledge --ingest notes.pdf --category lighting
+rip-image knowledge --ingest notes.md --category composition
+rip-image knowledge --index
+rip-image knowledge --user-dir ./my-knowledge --stats
 ```
 
 `--stats` shows roots, document count, chunk count and category counts.
@@ -62,7 +62,7 @@ rea-image knowledge --user-dir ./my-knowledge --stats
 Resolution order:
 
 1. `--user-dir` on the command.
-2. `REA_IMAGE_KNOWLEDGE_DIR`.
+2. `RIP_IMAGE_KNOWLEDGE_DIR`.
 3. `./knowledge` in the current working directory.
 
 The user root is optional. A missing directory is ignored. User documents are merged with built-ins; duplicate paths are skipped.
@@ -72,7 +72,7 @@ The user root is optional. A missing directory is ignored. User documents are me
 PDF support uses PyMuPDF:
 
 ```powershell
-python -m pip install "rea-image[knowledge]"
+python -m pip install "rip-image[knowledge]"
 ```
 
 Each page is extracted with `page.get_text("text")` and joined with blank lines. Scanned PDFs without a text layer produce no usable text and are rejected. OCR is deliberately out of scope.
@@ -82,7 +82,7 @@ Each page is extracted with `page.get_text("text")` and joined with blank lines.
 Create a Markdown file under the matching category:
 
 ```text
-rea_image/knowledge/data/lighting/my-notes.md
+rip_image/knowledge/data/lighting/my-notes.md
 ```
 
 Start with a single `# Title`. The loader uses that as the document title and the folder name as the category. No registration is required.

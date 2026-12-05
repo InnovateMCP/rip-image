@@ -1,8 +1,8 @@
 # CLI Demonstration (Real Output)
 
-Captured by running `rea-image` on `tests/fixtures/still_life.png` in deterministic mode (`--no-vlm`).
+Captured by running `rip-image` on `tests/fixtures/still_life.png` in deterministic mode (`--no-vlm`).
 
-## `rea-image analyse tests/fixtures/still_life.png --no-vlm --quiet`
+## `rip-image analyse tests/fixtures/still_life.png --no-vlm --quiet`
 
 ```text
 File        still_life.png
@@ -54,7 +54,7 @@ Maintain consistent perspective, lighting direction, shadow placement, colour pa
 Pass -o <dir> to write image_prompt.txt, negative_prompt.txt, IMAGE.md, analysis.json, report.html, evidence/ and assets/.
 ```
 
-## `rea-image prompt tests/fixtures/still_life.png --no-vlm --quiet --adapt midjourney`
+## `rip-image prompt tests/fixtures/still_life.png --no-vlm --quiet --adapt midjourney`
 
 ```text
 A commercial product photograph featuring a single primary subject positioned centred horizontally and slightly above the vertical centre, occupying roughly 10% of the frame.

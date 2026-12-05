@@ -12,9 +12,9 @@ Instead, report it privately via GitHub Security Advisories on the repository (`
 
 ## Built-in safety and privacy boundaries
 
-- **No silent network calls:** Vision providers are disabled by default even when API keys exist in the environment. Network calls only occur on explicit opt-in (`--vlm`, `REA_IMAGE_VLM=on|auto`, or `use_provider=true`).
+- **No silent network calls:** Vision providers are disabled by default even when API keys exist in the environment. Network calls only occur on explicit opt-in (`--vlm`, `RIP_IMAGE_VLM=on|auto`, or `use_provider=true`).
 - **Key redaction:** HTTP error messages from vision providers are scrubbed against the configured API key before logging or returning to callers.
-- **GPS redaction:** `rea_image/image_io.py` records only whether GPS EXIF metadata exists (`gps_present: true/false`) and never extracts or writes coordinates.
+- **GPS redaction:** `rip_image/image_io.py` records only whether GPS EXIF metadata exists (`gps_present: true/false`) and never extracts or writes coordinates.
 - **Path redaction:** Exported `analysis.json` sets `source.path` to `null` by default so local machine paths are not leaked in shared bundles.
 - **Decompression-bomb protection:** `load_image` enforces `MAX_PIXELS = 320_000_000` and checks file signatures before decoding.
 - **Overwrite protection:** Export commands refuse to overwrite existing output trees unless `--overwrite` (`overwrite=True`) is explicitly passed.

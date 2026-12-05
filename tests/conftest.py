@@ -89,6 +89,6 @@ def semantic_dict() -> dict:
 
 @pytest.fixture()
 def analysed(sample_image, semantic_dict):
-    from rea_image.analysis.pipeline import analyse_image
+    from rip_image.analysis.pipeline import analyse_image
 
     return analyse_image(sample_image, semantic=semantic_dict, use_provider=False)

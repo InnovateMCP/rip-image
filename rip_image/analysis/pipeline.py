@@ -65,7 +65,7 @@ class AnalysisOptions:
 
     max_side: int = 1600
     semantic: SemanticResult | None = None
-    use_provider: bool | None = None  # None = follow REA_IMAGE_VLM (off unless opted in)
+    use_provider: bool | None = None  # None = follow RIP_IMAGE_VLM (off unless opted in)
     provider_config: ProviderConfig | None = None
     knowledge: bool = True
     knowledge_limit: int = 5
@@ -389,7 +389,7 @@ def _provider_requested() -> bool | None:
     silently makes a network call just because credentials happen to exist.
     """
 
-    raw = os.getenv("REA_IMAGE_VLM", "").strip().lower()
+    raw = os.getenv("RIP_IMAGE_VLM", "").strip().lower()
     if not raw:
         return False
     if raw in ("1", "true", "yes", "on"):
@@ -398,7 +398,7 @@ def _provider_requested() -> bool | None:
         return False
     if raw == "auto":
         return None
-    LOG.warning("ignoring unknown REA_IMAGE_VLM=%r; expected on, off or auto", raw)
+    LOG.warning("ignoring unknown RIP_IMAGE_VLM=%r; expected on, off or auto", raw)
     return False
 
 
