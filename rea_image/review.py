@@ -407,6 +407,7 @@ def apply_review(
     max_side: int = 1600,
     overwrite: bool = True,
     extra_features: str | None = None,
+    prompt_mode: str = "text",
 ) -> tuple[AnalysisRun, ExportResult]:
     """Rerun analysis with review answers and regenerate the export tree."""
 
@@ -414,7 +415,13 @@ def apply_review(
     answers = Path(answers_path) if answers_path else out / "review" / "review_answers.json"
     _, semantic = load_answers(answers)
     LOG.info("applying semantic review from %s", answers)
-    run = analyse_image(image_path, max_side=max_side, semantic=semantic, extra_features=extra_features)
+    run = analyse_image(
+        image_path,
+        max_side=max_side,
+        semantic=semantic,
+        extra_features=extra_features,
+        prompt_mode=prompt_mode,
+    )
     command = f'rea-image apply-review "{Path(image_path).name}" -o "{out}"'
     result = export_bundle(run, out, overwrite=overwrite, command=command)
     return run, result

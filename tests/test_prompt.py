@@ -32,12 +32,15 @@ def test_universal_prompt_covers_every_required_section(analysed):
 
 
 def test_universal_prompt_is_model_independent(analysed):
-    text = analysed.analysis.prompt.universal
+    prompt = analysed.analysis.prompt
+    text = prompt.universal
+    assert prompt.mode == "text"
     assert "--ar" not in text
     assert "::" not in text
     assert not re.search(r"\b(?:masterpiece|best quality|8k|ultra-detailed)\b", text, re.I)
     assert "3:4" in text
-    assert "reference" in text.lower()
+    assert "reference image" not in text.lower()
+    assert "from the reference" not in text.lower()
     assert "terracotta" in text.lower()
 
 
@@ -63,7 +66,15 @@ def test_deterministic_prompt_scores_lower_and_warns(sample_image, analysed):
     deterministic = run.analysis.prompt
     assert deterministic.quality.score < analysed.analysis.prompt.quality.score
     assert any("no semantic subject" in issue for issue in deterministic.quality.issues)
-    assert "reference" in deterministic.universal.lower()
+    assert "single photographic image" in deterministic.universal.lower()
+    assert "reference image" not in deterministic.universal.lower()
+
+
+def test_reference_mode_retains_reference_instructions(sample_image, semantic_dict):
+    run = analyse_image(sample_image, semantic=semantic_dict, use_provider=False, prompt_mode="reference")
+    assert run.analysis.prompt.mode == "reference"
+    assert "reference image" in run.analysis.prompt.universal.lower()
+    assert run.analysis.prompt.quality.passed is True
 
 
 def test_prompt_has_no_placeholder_text(analysed):

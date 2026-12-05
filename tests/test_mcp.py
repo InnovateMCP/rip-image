@@ -83,8 +83,10 @@ def test_mcp_extra_features_in_prompt(sample_image, semantic_dict):
         extra_features="soft morning mist over the table",
     )
     assert prompt["ok"] is True
+    assert prompt["mode"] == "text"
     assert prompt["extra_features"] == "soft morning mist over the table"
     assert "soft morning mist over the table" in prompt["universal"]
+    assert "reference image" not in prompt["universal"].lower()
     assert "extra features" in prompt["addon_question"].lower()
 
 

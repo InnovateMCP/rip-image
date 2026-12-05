@@ -36,9 +36,13 @@ def check_prompt(analysis: AnalysisResult, prompt: PromptResult) -> PromptQualit
             issues.append(f"missing prompt section: {key}")
 
     if not analysis.semantic:
-        issues.append("no semantic subject description: identity and scene recreation rely on the reference image")
+        issues.append(
+            "no semantic subject description: subject identity relies on the reference image"
+            if prompt.mode == "reference"
+            else "no semantic subject description: supply subject and scene details for a complete text-to-image prompt"
+        )
     if len(text) < 700:
-        issues.append("prompt is too short to describe the reference comprehensively")
+        issues.append("prompt is too short to describe the scene comprehensively")
     if len(text) > 6000:
         warnings.append("prompt is unusually long; some models may truncate it")
     if re.search(r"\b(?:TODO|TBD|placeholder|lorem ipsum)\b", low):
@@ -56,8 +60,10 @@ def check_prompt(analysis: AnalysisResult, prompt: PromptResult) -> PromptQualit
         analysis.semantic and analysis.semantic.light_direction and analysis.semantic.light_direction.lower()[:30] in low
     ):
         warnings.append("key-light direction may be missing or paraphrased")
-    if "reference" not in low:
+    if prompt.mode == "reference" and "reference" not in low:
         issues.append("prompt lacks an explicit reference-fidelity instruction")
+    elif prompt.mode == "text" and "single photographic image" not in low:
+        issues.append("prompt lacks a single-image framing instruction")
     if analysis.composition.rule_of_thirds.startswith("no stable") and "no stable" in low:
         warnings.append("composition could not be anchored to a subject region")
 

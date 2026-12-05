@@ -59,7 +59,13 @@ def _semantic_from_file(path: str | Path | None) -> dict[str, Any] | None:
 
 
 def _add_extra_args(parser: argparse.ArgumentParser) -> None:
-    parser.add_argument("--extra", help="extra features to add to the reconstruction prompt")
+    parser.add_argument("--extra", help="extra features to add to the prompt")
+    parser.add_argument(
+        "--mode",
+        choices=["text", "reference"],
+        default="text",
+        help="text (default) writes a standalone prompt to remake the image; reference keeps reference-image instructions",
+    )
     parser.add_argument(
         "--ask-extra",
         action="store_true",
@@ -110,6 +116,7 @@ def _run(args: argparse.Namespace, *, prompt_for_extra: bool = True) -> Analysis
         use_provider=use_provider,
         knowledge=not getattr(args, "no_knowledge", False),
         extra_features=extra_features,
+        prompt_mode=getattr(args, "mode", "text"),
     )
 
 
@@ -291,6 +298,7 @@ def cmd_apply_review(args: argparse.Namespace) -> int:
         max_side=args.max_side,
         overwrite=not args.no_overwrite,
         extra_features=extra_features,
+        prompt_mode=getattr(args, "mode", "text"),
     )
     print(_summary(run))
     print("")

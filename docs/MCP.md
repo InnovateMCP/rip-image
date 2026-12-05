@@ -18,16 +18,16 @@ The server loads `.env` from its working directory. Providers remain off unless 
 
 | Tool | Required | Optional | Returns |
 | --- | --- | --- | --- |
-| `analyse_image` | `image_path` | `max_side`, `semantic`, `use_provider`, `knowledge`, `extra_features`, `output_dir`, `overwrite` | Summary + full analysis + optional outputs |
+| `analyse_image` | `image_path` | `max_side`, `semantic`, `use_provider`, `knowledge`, `extra_features`, `prompt_mode`, `output_dir`, `overwrite` | Summary + full analysis + optional outputs |
 | `analyse_composition` | `image_path` | `max_side`, `semantic` | Composition result + evidence |
 | `analyse_lighting` | `image_path` | `max_side`, `semantic` | Lighting result + evidence |
 | `analyse_camera` | `image_path` | `max_side`, `semantic` | Camera result + evidence |
 | `analyse_colors` | `image_path` | `max_side`, `semantic` | Colour result + evidence |
 | `analyse_quality` | `image_path` | `max_side`, `semantic` | Quality result + evidence |
-| `generate_image_prompt` | `image_path` | `max_side`, `semantic`, `knowledge`, `extra_features` | Universal prompt, negative prompt, sections, adaptations, quality, `addon_question` |
+| `generate_image_prompt` | `image_path` | `max_side`, `semantic`, `knowledge`, `extra_features`, `prompt_mode` | Standalone remake prompt (`mode='text'`), negative prompt, sections, adaptations, quality, `addon_question` |
 | `generate_negative_prompt` | `image_path` | `max_side`, `semantic`, `knowledge` | Negative prompt + quality |
-| `export_prompt_txt` | `image_path`, `output_dir` | `max_side`, `semantic`, `knowledge`, `extra_features`, `overwrite` | Paths to `image_prompt.txt` and `negative_prompt.txt` |
-| `export_analysis` | `image_path`, `output_dir` | `max_side`, `semantic`, `knowledge`, `extra_features`, `overwrite` | Complete artefact tree |
+| `export_prompt_txt` | `image_path`, `output_dir` | `max_side`, `semantic`, `knowledge`, `extra_features`, `prompt_mode`, `overwrite` | Paths to `image_prompt.txt` and `negative_prompt.txt` |
+| `export_analysis` | `image_path`, `output_dir` | `max_side`, `semantic`, `knowledge`, `extra_features`, `prompt_mode`, `overwrite` | Complete artefact tree |
 
 All ten are registered on startup and listed by `tools/list`.
 

@@ -72,8 +72,11 @@ def test_analyse_with_output(sample_image, tmp_path):
 def test_prompt_command(sample_image):
     proc = run_cli("prompt", sample_image, "--no-vlm", "--quiet")
     assert proc.returncode == 0, proc.stderr
-    assert proc.stdout.startswith("A ")
-    assert "reference" in proc.stdout.lower()
+    assert proc.stdout.startswith(("A ", "An "))
+    assert "single photographic image" in proc.stdout.lower()
+    assert "reference image" not in proc.stdout.lower()
+    ref = run_cli("prompt", sample_image, "--no-vlm", "--quiet", "--mode", "reference")
+    assert "reference image" in ref.stdout.lower()
     negative = run_cli("prompt", sample_image, "--negative", "--no-vlm", "--quiet")
     assert "different subject" in negative.stdout
     adapted = run_cli("prompt", sample_image, "--adapt", "midjourney", "--no-vlm", "--quiet")

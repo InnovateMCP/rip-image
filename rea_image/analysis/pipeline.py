@@ -70,6 +70,7 @@ class AnalysisOptions:
     knowledge: bool = True
     knowledge_limit: int = 5
     extra_features: str | None = None
+    prompt_mode: str = "text"
 
 
 @dataclass
@@ -561,7 +562,12 @@ def run_analysis(
     analysis.knowledge = references
 
     LOG.info("generating reconstruction prompt")
-    prompt: PromptResult = generate_prompt(analysis, knowledge=playbook, extra_features=options.extra_features)
+    prompt: PromptResult = generate_prompt(
+        analysis,
+        knowledge=playbook,
+        extra_features=options.extra_features,
+        mode=options.prompt_mode,
+    )
     prompt.quality = check_prompt(analysis, prompt)
     analysis.prompt = prompt
 
@@ -598,6 +604,7 @@ def analyse_image(
     knowledge: bool = True,
     knowledge_limit: int = 5,
     extra_features: str | None = None,
+    prompt_mode: str = "text",
 ) -> AnalysisRun:
     """Convenience wrapper used by the CLI, MCP server and tests."""
 
@@ -611,5 +618,6 @@ def analyse_image(
             knowledge=knowledge,
             knowledge_limit=knowledge_limit,
             extra_features=extra_features,
+            prompt_mode=prompt_mode,
         ),
     )

@@ -24,10 +24,9 @@ from .util import LOG, load_env_file, setup_logging
 mcp = FastMCP(
     "rea-image",
     instructions=(
-        "Evidence-based image reverse engineering. Tools measure an image, separate observed from inferred and "
-        "uncertain claims, and produce a model-independent reconstruction prompt. Semantic description is never "
-        "invented: supply it explicitly or use the CLI review workflow. Start with analyse_image, then request "
-        "generate_image_prompt and export_analysis when the dossier should be written to disk. "
+        "Image analysis and prompt-to-image MCP server. Tools measure an image (colors, lighting, camera, framing, quality, EXIF), "
+        "separate observed from inferred and uncertain claims, and write a standalone text-to-image prompt to remake or recreate the scene "
+        "(default mode='text', without requiring a reference image). Semantic description is never invented: supply it explicitly or use the CLI review workflow. "
         "Before providing a generated prompt to the user, ask: 'Would you like to add extra features in the image?' "
         "If yes, pass their additions in extra_features to generate_image_prompt, analyse_image, export_prompt_txt, or export_analysis."
     ),
@@ -57,6 +56,7 @@ def _run(
     use_provider: bool | None = None,
     knowledge: bool = True,
     extra_features: str | None = None,
+    prompt_mode: str = "text",
 ) -> AnalysisRun:
     return run_image_analysis(
         image_path,
@@ -65,6 +65,7 @@ def _run(
         use_provider=use_provider,
         knowledge=knowledge,
         extra_features=extra_features,
+        prompt_mode=prompt_mode,
     )
 
 
@@ -140,10 +141,11 @@ def analyse_image(
     use_provider: bool | None = None,
     knowledge: bool = True,
     extra_features: str | None = None,
+    prompt_mode: str = "text",
     output_dir: str | None = None,
     overwrite: bool = False,
 ) -> dict[str, Any]:
-    """Analyse one image and return the full evidence-based dossier.
+    """Analyse one image and return the full evidence-based dossier and remake prompt.
 
     Args:
         image_path: Local path to a JPEG, PNG, WebP, TIFF, BMP, GIF, PPM or JPEG 2000 image.
@@ -151,7 +153,8 @@ def analyse_image(
         semantic: Optional sighted description. See SEMANTIC_SCHEMA_HINT. Never fabricated by this server.
         use_provider: Ask a configured vision provider for the semantic pass. Leave unset to follow REA_IMAGE_VLM (off unless opted in).
         knowledge: Retrieve relevant built-in photography knowledge.
-        extra_features: Optional user-requested extra features to include in the reconstruction prompt.
+        extra_features: Optional user-requested extra features to include in the prompt.
+        prompt_mode: 'text' (default) writes a standalone prompt to remake/recreate the image; 'reference' keeps reference-image instructions.
         output_dir: When set, write the complete artefact tree to this directory.
         overwrite: Replace existing files in output_dir.
     """
@@ -163,6 +166,7 @@ def analyse_image(
         use_provider=use_provider,
         knowledge=knowledge,
         extra_features=extra_features,
+        prompt_mode=prompt_mode,
     )
     extra: dict[str, Any] = {}
     if output_dir:
@@ -244,14 +248,12 @@ def generate_image_prompt(
     semantic: dict[str, Any] | None = None,
     knowledge: bool = True,
     extra_features: str | None = None,
+    prompt_mode: str = "text",
 ) -> dict[str, Any]:
-    """Generate the universal, model-independent reconstruction prompt plus quality report.
+    """Generate a standalone text-to-image prompt to remake/recreate the image, plus quality report.
 
     Before presenting the prompt to the user, ask if they would like to add extra features in the image;
     if yes, call again with extra_features.
-
-    The prompt covers subject, identity, placement, composition, camera, lens, lighting, shadows, background,
-    palette, grade, materials, depth of field, quality, aspect ratio and reference fidelity.
     """
 
     run = _run(
@@ -260,11 +262,13 @@ def generate_image_prompt(
         semantic=semantic,
         knowledge=knowledge,
         extra_features=extra_features,
+        prompt_mode=prompt_mode,
     )
     prompt = run.analysis.prompt
     return {
         "ok": True,
         "image": run.analysis.source.filename,
+        "mode": prompt.mode,
         "universal": prompt.universal,
         "negative": prompt.negative,
         "extra_features": prompt.extra_features,
@@ -305,6 +309,7 @@ def export_prompt_txt(
     semantic: dict[str, Any] | None = None,
     knowledge: bool = True,
     extra_features: str | None = None,
+    prompt_mode: str = "text",
     overwrite: bool = False,
 ) -> dict[str, Any]:
     """Write image_prompt.txt and negative_prompt.txt to output_dir."""
@@ -315,6 +320,7 @@ def export_prompt_txt(
         semantic=semantic,
         knowledge=knowledge,
         extra_features=extra_features,
+        prompt_mode=prompt_mode,
     )
     result = export_prompts(run, output_dir, overwrite=overwrite)
     return {
@@ -337,6 +343,7 @@ def export_analysis(
     semantic: dict[str, Any] | None = None,
     knowledge: bool = True,
     extra_features: str | None = None,
+    prompt_mode: str = "text",
     overwrite: bool = False,
 ) -> dict[str, Any]:
     """Write the complete artefact tree: prompts, IMAGE.md, analysis.json, report.html, evidence/ and assets/."""
@@ -347,6 +354,7 @@ def export_analysis(
         semantic=semantic,
         knowledge=knowledge,
         extra_features=extra_features,
+        prompt_mode=prompt_mode,
     )
     result = export_bundle(run, output_dir, overwrite=overwrite)
     return {

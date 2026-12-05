@@ -184,28 +184,39 @@ def _semantic_or_none(a: AnalysisResult, field: str) -> str | None:
     return None
 
 
+def _article(noun: str) -> str:
+    return "An" if noun.strip()[:1].lower() in ("a", "e", "i", "o", "u") else "A"
+
+
 def build_sections(
     a: AnalysisResult,
     knowledge: dict[str, Any] | None = None,
     extra_features: str | None = None,
+    mode: str = "text",
 ) -> dict[str, str]:
     knowledge = knowledge or {}
     extra = _clean_sentence(extra_features)
+    text_mode = _text_mode(mode)
     sem = a.semantic
-    subject = _subject_anchor(a)
+    subject = _subject_anchor(a, mode=mode)
     style_noun = _style_noun(a)
-    h_pos, v_pos = _placement(a.subject.center)
+    h_pos, v_pos = _placement(a.subject.center, mode=mode)
     area_pct = max(1.0, a.subject.area_share * 100)
 
     terms = [t for t in knowledge.get("terms", []) if t and t.lower() not in style_noun.lower()]
     term_phrase = f" with {', '.join(terms[:3])}" if terms else ""
 
-    opening = f"A {style_noun} of {subject}{term_phrase}."
+    opening = f"{_article(style_noun)} {style_noun} of {subject}{term_phrase}."
     if sem and sem.main_subject:
         main_subject = opening
+    elif text_mode:
+        main_subject = (
+            f"{_article(style_noun)} {style_noun} featuring a single primary subject positioned {h_pos} and {v_pos}, "
+            f"occupying roughly {area_pct:.0f}% of the frame."
+        )
     else:
         main_subject = (
-            f"A {style_noun} reconstruction of the reference image. "
+            f"{_article(style_noun)} {style_noun} reconstruction of the reference image. "
             "The primary subject, its identity, pose and appearance must come from the reference image itself."
         )
 
@@ -219,17 +230,30 @@ def build_sections(
             identity_parts.append(_clean_sentence(sem.clothing_accessories) or "")
         if sem.objects_relationships:
             identity_parts.append(_clean_sentence(sem.objects_relationships) or "")
-    identity_parts.append(
-        "Preserve the subject's exact visible proportions, features, pose and material character from the reference; do not substitute a different person or object"
-    )
+    if text_mode:
+        identity_parts.append(
+            "Render the subject with natural proportions, clear posture, and consistent surface detail"
+        )
+    else:
+        identity_parts.append(
+            "Preserve the subject's exact visible proportions, features, pose and material character from the reference; do not substitute a different person or object"
+        )
     identity = _join_sentences(identity_parts)
 
     placement = _join_sentences(
         [
             f"Place the subject {h_pos} and {v_pos}",
-            f"The subject occupies approximately {area_pct:.0f}% of the frame area, matching the reference scale",
+            (
+                f"The subject occupies approximately {area_pct:.0f}% of the frame area"
+                if text_mode
+                else f"The subject occupies approximately {area_pct:.0f}% of the frame area, matching the reference scale"
+            ),
             f"Use {a.composition.framing}",
-            ("the subject is cropped by a frame edge as in the reference" if "cropped by" in a.composition.crop else "keep the subject fully inside the frame"),
+            (
+                ("the subject is cropped by a frame edge" if text_mode else "the subject is cropped by a frame edge as in the reference")
+                if "cropped by" in a.composition.crop
+                else "keep the subject fully inside the frame"
+            ),
         ]
     )
 
@@ -299,6 +323,8 @@ def build_sections(
     background_parts: list[str] = []
     if sem and sem.scene_description:
         background_parts.append(_clean_sentence(sem.scene_description) or "")
+    elif text_mode:
+        background_parts.append("Keep the background consistent with the palette, texture, and depth described below")
     else:
         background_parts.append("Recreate the background visible in the reference without replacing the setting")
     background_parts.extend(
@@ -341,7 +367,9 @@ def build_sections(
         "Preserve the visible surface response of every material: skin, fabric weave, metal, glass, stone, wood, food or packaging as applicable"
     )
     materials_parts.append(
-        "Materials must react plausibly to the measured light direction, with highlights and micro-texture matching the reference rather than a generic glossy finish"
+        "Materials must react plausibly to the measured light direction, with realistic highlights and micro-texture rather than a generic glossy finish"
+        if text_mode
+        else "Materials must react plausibly to the measured light direction, with highlights and micro-texture matching the reference rather than a generic glossy finish"
     )
     if sem and sem.clothing_accessories:
         materials_parts.append(f"Wardrobe and worn materials: {_clean_sentence(sem.clothing_accessories)}")
@@ -353,7 +381,11 @@ def build_sections(
             f"Focus plane: {a.camera.focus_plane}",
             a.background.depth,
             f"Approximately {a.camera.in_focus_area * 100:.0f}% of the frame is in the sharp focus band",
-            "Preserve the amount and distribution of background blur; do not add artificial bokeh or sharpen the background beyond the reference",
+            (
+                "Keep the background blur smooth and natural at this focal depth; avoid artificial bokeh or over-sharpening"
+                if text_mode
+                else "Preserve the amount and distribution of background blur; do not add artificial bokeh or sharpen the background beyond the reference"
+            ),
         ]
     )
 
@@ -364,34 +396,54 @@ def build_sections(
             f"Compression character: {a.quality.compression_artifacts}",
             f"Dynamic range: {a.quality.dynamic_range:.2f} across the measured lightness range",
             f"Overall quality target: {a.quality.overall}",
-            "Match the reference's level of detail; do not add artificial sharpening, denoising, HDR glow or a painterly finish",
+            (
+                "Render natural photographic detail; do not add artificial sharpening, denoising, HDR glow or a painterly finish"
+                if text_mode
+                else "Match the reference's level of detail; do not add artificial sharpening, denoising, HDR glow or a painterly finish"
+            ),
         ]
     )
 
     aspect = _join_sentences(
         [
             f"Use a {a.metadata.aspect_ratio} {a.metadata.orientation} aspect ratio",
-            f"Reference dimensions are {a.metadata.width} by {a.metadata.height} pixels",
-            "Keep the original framing and do not add letterboxing or extra borders",
+            (
+                f"Target frame proportions are {a.metadata.width} by {a.metadata.height} pixels"
+                if text_mode
+                else f"Reference dimensions are {a.metadata.width} by {a.metadata.height} pixels"
+            ),
+            "Keep full-bleed framing and do not add letterboxing or extra borders",
         ]
     )
 
-    fidelity_parts = [
-        "Use the reference image as the authoritative source for subject identity, pose, placement, scale, crop, lighting direction, background layout, colour palette and grade",
-        "Preserve the visual hierarchy and the relative positions and sizes of all objects",
-        (
-            "Do not remove, duplicate or substitute existing objects, people, text, logos or scenery; only add the requested extra features"
-            if extra
-            else "Do not add, remove, duplicate or substitute objects, people, text, logos or scenery"
-        ),
-        "Do not change the framing, camera angle or aspect ratio",
-        "If a property is not specified above, follow the reference rather than inventing detail",
-        "Render a single photographic image, not a collage, illustration, UI mock-up, contact sheet or text overlay",
-    ]
-    if not sem:
-        fidelity_parts.append(
-            "No semantic subject description was available for this run; the reference image itself must supply the subject, and no different person or object may be invented"
-        )
+    if text_mode:
+        fidelity_parts = [
+            "Maintain consistent perspective, lighting direction, shadow placement, colour palette and tonal grade across the entire scene",
+            "Keep the visual hierarchy, proportions and relative positions of all elements coherent",
+            (
+                "Include only the requested extra features while keeping the rest of the scene cohesive"
+                if extra
+                else "Avoid unrelated extra objects, duplicate subjects, invented watermarks or text overlays"
+            ),
+            "Render a single photographic image, not a collage, illustration, UI mock-up, contact sheet or split frame",
+        ]
+    else:
+        fidelity_parts = [
+            "Use the reference image as the authoritative source for subject identity, pose, placement, scale, crop, lighting direction, background layout, colour palette and grade",
+            "Preserve the visual hierarchy and the relative positions and sizes of all objects",
+            (
+                "Do not remove, duplicate or substitute existing objects, people, text, logos or scenery; only add the requested extra features"
+                if extra
+                else "Do not add, remove, duplicate or substitute objects, people, text, logos or scenery"
+            ),
+            "Do not change the framing, camera angle or aspect ratio",
+            "If a property is not specified above, follow the reference rather than inventing detail",
+            "Render a single photographic image, not a collage, illustration, UI mock-up, contact sheet or text overlay",
+        ]
+        if not sem:
+            fidelity_parts.append(
+                "No semantic subject description was available for this run; the reference image itself must supply the subject, and no different person or object may be invented"
+            )
     fidelity = _join_sentences(fidelity_parts)
 
     sections = {
@@ -510,13 +562,16 @@ def generate_prompt(
     *,
     knowledge: dict[str, Any] | None = None,
     extra_features: str | None = None,
+    mode: str = "text",
 ) -> PromptResult:
+    prompt_mode = "reference" if mode == "reference" else "text"
     extra = _clean_sentence(extra_features)
-    sections = build_sections(analysis, knowledge, extra_features=extra)
+    sections = build_sections(analysis, knowledge, extra_features=extra, mode=prompt_mode)
     universal = build_universal(sections)
     negative = build_negative(analysis, knowledge)
     adaptations = build_adaptations(analysis, universal, negative, extra_features=extra)
     return PromptResult(
+        mode=prompt_mode,
         universal=universal,
         negative=negative,
         extra_features=extra,
