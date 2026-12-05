@@ -143,7 +143,9 @@ rea-image prompt "IMAGE" --semantic semantic.json --negative
 rea-image prompt "IMAGE" --semantic semantic.json --adapt midjourney
 ```
 
-### 5. Report to the user
+### 5. Ask about extra features and report to the user
+
+Before providing the generated prompt, ask the user: **"Would you like to add extra features in the image?"** If yes, regenerate the prompt with those additions using `--extra "..."` (CLI) or `extra_features="..."` (MCP) before presenting it.
 
 Lead with the deliverable, then the evidence:
 
@@ -162,7 +164,8 @@ If the host exposes REA Image as an MCP server, use:
 
 1. `analyse_image(image_path=...)`
 2. `generate_image_prompt(image_path=..., semantic={...})` when you have looked at the image
-3. `export_analysis(image_path=..., output_dir=...)` to write the tree
+3. Ask the user: *"Would you like to add extra features in the image?"* — if yes, call `generate_image_prompt(image_path=..., semantic={...}, extra_features="...")`
+4. `export_analysis(image_path=..., output_dir=..., extra_features=...)` to write the tree
 
 Read `summary.provider_status` and `analysis.uncertainties` before trusting the prompt. If a tool returns `{"ok": false, "code": "output_exists"}`, ask before passing `overwrite: true`.
 

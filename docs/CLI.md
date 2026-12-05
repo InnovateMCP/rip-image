@@ -50,10 +50,13 @@ rea-image analyse image.png --no-knowledge --max-side 1200
 | `--vlm` | off | Force a configured vision provider |
 | `--no-vlm` | off | Never call a provider |
 | `--no-knowledge` | off | Skip knowledge retrieval |
+| `--extra TEXT` | none | Extra features to add to the reconstruction prompt |
+| `--ask-extra` | off | Ask interactively whether to add extra features |
+| `--no-ask` | off | Never prompt interactively for extra features |
 | `--overwrite` | off | Replace existing generated files |
 | `--quiet`, `--verbose` | off | Logging level |
 
-Without `-o`, `analyse` prints a summary and the universal prompt. With `-o`, it prints the summary and the paths it wrote.
+Without `-o`, `analyse` prints a summary and the universal prompt. With `-o`, it prints the summary and the paths it wrote. In an interactive terminal (`text` output without `--quiet` or `--no-ask`), `analyse`, `prompt`, `export`, and `apply-review` ask whether you would like to add extra features before generating the prompt.
 
 ## `prompt`
 

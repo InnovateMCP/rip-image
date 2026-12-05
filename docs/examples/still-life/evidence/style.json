@@ -1,0 +1,59 @@
+{
+  "module": "style",
+  "source": {
+    "filename": "still_life.png",
+    "sha256": "4e6040f3fc2fff08d2e6d94ce42d50186facb2e6c211146f4bfee37334fe20b9",
+    "width": 1200,
+    "height": 1600
+  },
+  "generated_at": "2026-12-05T04:34:02.610242+00:00",
+  "count": 4,
+  "categories": {
+    "observed": 0,
+    "inferred": 3,
+    "uncertain": 1
+  },
+  "evidence": [
+    {
+      "claim": "Photographic style reads as commercial / product photography (confidence 45%)",
+      "value": "commercial / product photography",
+      "category": "inferred",
+      "confidence": 0.45,
+      "source": "heuristic scorer",
+      "module": "style",
+      "detail": ""
+    },
+    {
+      "claim": "Style cues: simple, controlled background, bright high-key treatment",
+      "value": [
+        "simple, controlled background",
+        "bright high-key treatment"
+      ],
+      "category": "inferred",
+      "confidence": 0.55,
+      "source": "measured cues",
+      "module": "style",
+      "detail": ""
+    },
+    {
+      "claim": "Mood reads as calm, rustic, contemplative",
+      "value": "calm, rustic, contemplative",
+      "category": "inferred",
+      "confidence": 0.45,
+      "source": "tone, saturation and lighting",
+      "module": "style",
+      "detail": ""
+    },
+    {
+      "claim": "Alternative styles remain plausible: architectural photography",
+      "value": [
+        "architectural photography"
+      ],
+      "category": "uncertain",
+      "confidence": 0.35,
+      "source": "scores close to the primary",
+      "module": "style",
+      "detail": ""
+    }
+  ]
+}

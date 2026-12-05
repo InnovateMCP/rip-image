@@ -124,7 +124,7 @@ class KnowledgeBase:
 
     def search(self, query: str, *, limit: int = 5, category: str | None = None) -> list[KnowledgeRef]:
         chunks = self.chunks()
-        if not chunks or not query.strip():
+        if not chunks or not query.strip() or limit <= 0:
             return []
         idf = self._idf or {}
         query_tokens = tokenize(query)

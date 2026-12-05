@@ -48,3 +48,17 @@ def test_incomplete_provider_is_reported_not_fatal(clean_provider_env, sample_im
     assert run.analysis.provider.status == "not_configured"
     assert run.analysis.provider.error
     assert run.analysis.prompt.universal
+
+
+def test_parse_json_response_strips_think_block():
+    from rea_image.providers.base import normalize_semantic, parse_json_response
+
+    raw = '<think>Considering {"draft": true} here</think>\n```json\n{"main_subject": "ceramic mug"}\n```'
+    parsed = parse_json_response(raw)
+    assert parsed == {"main_subject": "ceramic mug"}
+
+    prefill = 'reasoning {"draft": 1}</think>{"main_subject": "tea cup"}'
+    assert parse_json_response(prefill) == {"main_subject": "tea cup"}
+
+    sem = normalize_semantic({"main_subject": "mug", "scene_description": "wood table", "background": None})
+    assert sem.scene_description == "wood table"

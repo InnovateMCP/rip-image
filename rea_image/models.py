@@ -366,8 +366,10 @@ class PromptQuality(BaseModel):
 class PromptResult(BaseModel):
     model_config = ConfigDict(extra="allow")
 
+    mode: Literal["text", "reference"] = "text"
     universal: str = ""
     negative: str = ""
+    extra_features: str | None = None
     sections: dict[str, str] = Field(default_factory=dict)
     quality: PromptQuality = Field(default_factory=PromptQuality)
     adaptations: dict[str, str] = Field(default_factory=dict)

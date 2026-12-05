@@ -18,16 +18,16 @@ The server loads `.env` from its working directory. Providers remain off unless 
 
 | Tool | Required | Optional | Returns |
 | --- | --- | --- | --- |
-| `analyse_image` | `image_path` | `max_side`, `semantic`, `use_provider`, `knowledge`, `output_dir`, `overwrite` | Summary + full analysis + optional outputs |
+| `analyse_image` | `image_path` | `max_side`, `semantic`, `use_provider`, `knowledge`, `extra_features`, `output_dir`, `overwrite` | Summary + full analysis + optional outputs |
 | `analyse_composition` | `image_path` | `max_side`, `semantic` | Composition result + evidence |
 | `analyse_lighting` | `image_path` | `max_side`, `semantic` | Lighting result + evidence |
 | `analyse_camera` | `image_path` | `max_side`, `semantic` | Camera result + evidence |
 | `analyse_colors` | `image_path` | `max_side`, `semantic` | Colour result + evidence |
 | `analyse_quality` | `image_path` | `max_side`, `semantic` | Quality result + evidence |
-| `generate_image_prompt` | `image_path` | `max_side`, `semantic`, `knowledge` | Universal prompt, negative prompt, sections, adaptations, quality |
+| `generate_image_prompt` | `image_path` | `max_side`, `semantic`, `knowledge`, `extra_features` | Universal prompt, negative prompt, sections, adaptations, quality, `addon_question` |
 | `generate_negative_prompt` | `image_path` | `max_side`, `semantic`, `knowledge` | Negative prompt + quality |
-| `export_prompt_txt` | `image_path`, `output_dir` | `max_side`, `semantic`, `knowledge`, `overwrite` | Paths to `image_prompt.txt` and `negative_prompt.txt` |
-| `export_analysis` | `image_path`, `output_dir` | `max_side`, `semantic`, `knowledge`, `overwrite` | Complete artefact tree |
+| `export_prompt_txt` | `image_path`, `output_dir` | `max_side`, `semantic`, `knowledge`, `extra_features`, `overwrite` | Paths to `image_prompt.txt` and `negative_prompt.txt` |
+| `export_analysis` | `image_path`, `output_dir` | `max_side`, `semantic`, `knowledge`, `extra_features`, `overwrite` | Complete artefact tree |
 
 All ten are registered on startup and listed by `tools/list`.
 
@@ -95,9 +95,23 @@ Claude Desktop / Claude Code style:
 {
   "mcpServers": {
     "rea-image": {
-      "command": "D:\\rea-image\\.venv\\Scripts\\python.exe",
+      "command": "/path/to/rea-image/.venv/bin/python",
       "args": ["-m", "rea_image.mcp_server"],
-      "cwd": "D:\\rea-image"
+      "cwd": "/path/to/rea-image"
+    }
+  }
+}
+```
+
+Windows example:
+
+```json
+{
+  "mcpServers": {
+    "rea-image": {
+      "command": "C:\\path\\to\\rea-image\\.venv\\Scripts\\python.exe",
+      "args": ["-m", "rea_image.mcp_server"],
+      "cwd": "C:\\path\\to\\rea-image"
     }
   }
 }
@@ -109,8 +123,8 @@ Generic local server:
 {
   "name": "rea-image",
   "transport": "stdio",
-  "command": ["D:\\rea-image\\.venv\\Scripts\\rea-image.exe", "mcp"],
-  "cwd": "D:\\rea-image"
+  "command": ["/path/to/rea-image/.venv/bin/rea-image", "mcp"],
+  "cwd": "/path/to/rea-image"
 }
 ```
 
@@ -119,8 +133,9 @@ Generic local server:
 1. Call `analyse_image` with only `image_path`.
 2. Read `summary.provider_status` and `analysis.uncertainties`.
 3. If semantic coverage is missing and the agent can see the image, call `generate_image_prompt` with a `semantic` object.
-4. If the dossier is wanted on disk, call `export_analysis` with `output_dir`.
-5. If `output_exists` is returned, ask the user before passing `overwrite: true`.
+4. Before presenting the prompt, ask the user: *"Would you like to add extra features in the image?"* If yes, re-run with `extra_features`.
+5. If the dossier is wanted on disk, call `export_analysis` with `output_dir`.
+6. If `output_exists` is returned, ask the user before passing `overwrite: true`.
 
 ## Security and privacy
 

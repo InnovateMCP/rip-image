@@ -1,0 +1,79 @@
+{
+  "module": "background",
+  "source": {
+    "filename": "still_life.png",
+    "sha256": "4e6040f3fc2fff08d2e6d94ce42d50186facb2e6c211146f4bfee37334fe20b9",
+    "width": 1200,
+    "height": 1600
+  },
+  "generated_at": "2026-12-05T04:34:02.610242+00:00",
+  "count": 5,
+  "categories": {
+    "observed": 1,
+    "inferred": 4,
+    "uncertain": 0
+  },
+  "evidence": [
+    {
+      "claim": "Background palette: brown #7a583a, muted beige #c7b7a5, light muted cream #e1d3c0",
+      "value": [
+        {
+          "hex": "#7a583a",
+          "name": "brown",
+          "share": 0.284
+        },
+        {
+          "hex": "#c7b7a5",
+          "name": "muted beige",
+          "share": 0.2838
+        },
+        {
+          "hex": "#e1d3c0",
+          "name": "light muted cream",
+          "share": 0.2385
+        }
+      ],
+      "category": "observed",
+      "confidence": 0.8,
+      "source": "k-means over background pixels",
+      "module": "background",
+      "detail": ""
+    },
+    {
+      "claim": "Background texture: smooth, low-detail background; simple background with little competing detail",
+      "value": "smooth, low-detail background",
+      "category": "inferred",
+      "confidence": 0.62,
+      "source": "background edge energy",
+      "module": "background",
+      "detail": ""
+    },
+    {
+      "claim": "Background depth: background clearly behind the subject plane and out of focus (background/subject sharpness ratio 0.18)",
+      "value": 0.179,
+      "category": "inferred",
+      "confidence": 0.65,
+      "source": "foreground/background edge energy",
+      "module": "background",
+      "detail": ""
+    },
+    {
+      "claim": "Subject/background separation: strong tonal or colour separation from the subject",
+      "value": 0.545,
+      "category": "inferred",
+      "confidence": 0.6,
+      "source": "Lab colour distance + luminance difference",
+      "module": "background",
+      "detail": ""
+    },
+    {
+      "claim": "Background gradient: soft vertical gradient, lighter at the top",
+      "value": "soft vertical gradient, lighter at the top",
+      "category": "inferred",
+      "confidence": 0.55,
+      "source": "quadrant luminance",
+      "module": "background",
+      "detail": ""
+    }
+  ]
+}

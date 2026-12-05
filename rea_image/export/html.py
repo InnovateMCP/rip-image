@@ -399,6 +399,7 @@ def render_html(analysis: AnalysisResult, loaded: LoadedImage) -> str:
 
 <section class="card" style="margin-bottom:18px">
   <h2>Reconstruction prompt <span class="tag">model-independent</span></h2>
+  {f'<p><strong>Requested extra features:</strong> {_e(a.prompt.extra_features)}</p>' if a.prompt.extra_features else ''}
   <div class="prompt-box">{_e(a.prompt.universal.rstrip())}</div>
   <h3>Negative prompt</h3>
   <div class="prompt-box negative">{_e(a.prompt.negative.rstrip())}</div>

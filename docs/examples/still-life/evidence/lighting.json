@@ -1,0 +1,93 @@
+{
+  "module": "lighting",
+  "source": {
+    "filename": "still_life.png",
+    "sha256": "4e6040f3fc2fff08d2e6d94ce42d50186facb2e6c211146f4bfee37334fe20b9",
+    "width": 1200,
+    "height": 1600
+  },
+  "generated_at": "2026-12-05T04:34:02.610242+00:00",
+  "count": 8,
+  "categories": {
+    "observed": 2,
+    "inferred": 5,
+    "uncertain": 1
+  },
+  "evidence": [
+    {
+      "claim": "Key light direction: from behind the subject (backlit; background brighter than subject) (brightest subject quadrant: top_left)",
+      "value": "top_left",
+      "category": "inferred",
+      "confidence": 0.55,
+      "source": "subject luminance quadrants + background separation",
+      "module": "lighting",
+      "detail": ""
+    },
+    {
+      "claim": "Lit-to-shadow contrast is approximately 3.5:1 (1.8 stops)",
+      "value": 3.47,
+      "category": "observed",
+      "confidence": 0.7,
+      "source": "linear luminance percentiles within the subject region",
+      "module": "lighting",
+      "detail": ""
+    },
+    {
+      "claim": "Light quality reads as moderately hard directional light",
+      "value": "moderately hard directional light",
+      "category": "inferred",
+      "confidence": 0.58,
+      "source": "contrast ratio + tonal transition spread",
+      "module": "lighting",
+      "detail": ""
+    },
+    {
+      "claim": "Fill light: minimal fill; deep shadows with strong separation; ambient level: low ambient fill; deep shadows",
+      "value": "minimal fill; deep shadows with strong separation",
+      "category": "inferred",
+      "confidence": 0.6,
+      "source": "shadow-side luminance",
+      "module": "lighting",
+      "detail": ""
+    },
+    {
+      "claim": "bright edge / rim light visible around the subject (edge/body luminance ratio 1.59)",
+      "value": 1.593,
+      "category": "inferred",
+      "confidence": 0.5,
+      "source": "subject border vs interior luminance",
+      "module": "lighting",
+      "detail": ""
+    },
+    {
+      "claim": "Exposure: balanced midtone exposure; clipped highlights 0.00%, clipped shadows 0.00%",
+      "value": {
+        "highlights_pct": 0.0,
+        "shadows_pct": 0.0
+      },
+      "category": "observed",
+      "confidence": 0.9,
+      "source": "L* percentile clipping",
+      "module": "lighting",
+      "detail": ""
+    },
+    {
+      "claim": "Light source type: single dominant source; natural or artificial cannot be confirmed from pixels alone",
+      "value": "single dominant source; natural or artificial cannot be confirmed from pixels alone",
+      "category": "uncertain",
+      "confidence": 0.42,
+      "source": "point lights + colour temperature + contrast",
+      "module": "lighting",
+      "detail": ""
+    },
+    {
+      "claim": "Background median luminance is 0.442 vs subject 0.189, supporting a backlit reading",
+      "value": 0.2531,
+      "category": "inferred",
+      "confidence": 0.66,
+      "source": "foreground/background luminance",
+      "module": "lighting",
+      "detail": ""
+    }
+  ]
+}

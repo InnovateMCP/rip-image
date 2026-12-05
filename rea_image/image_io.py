@@ -131,13 +131,26 @@ def read_exif(img: Image.Image) -> dict[str, Any]:
         exif_ifd = exif.get_ifd(ExifTags.IFD.Exif)
         for tag_id, value in exif_ifd.items():
             name = ExifTags.TAGS.get(tag_id, str(tag_id))
+            if name == "GPSInfo" or tag_id == tag_name.get("GPSInfo"):
+                out["gps_present"] = bool(value)
+                continue
             out.setdefault(name, value)
     except Exception:  # noqa: BLE001
         pass
 
+    try:
+        gps_ifd = exif.get_ifd(ExifTags.IFD.GPSInfo)
+        if gps_ifd:
+            out["gps_present"] = True
+    except Exception:  # noqa: BLE001
+        pass
+
     # Some writers store GPS inside the Exif IFD under its numeric tag.
-    if tag_name.get("GPSInfo") in out:
+    gps_tag_str = str(tag_name.get("GPSInfo", ""))
+    if "GPSInfo" in out or (gps_tag_str and gps_tag_str in out):
         out["gps_present"] = True
+        out.pop("GPSInfo", None)
+        out.pop(gps_tag_str, None)
 
     normalized: dict[str, Any] = {}
     mapping = {
@@ -163,6 +176,8 @@ def read_exif(img: Image.Image) -> dict[str, Any]:
     for src, dst in mapping.items():
         if src in out:
             normalized[dst] = out[src]
+    if out.get("gps_present"):
+        normalized["gps_present"] = True
 
     for key in ("focal_length_mm", "f_number"):
         if key in normalized:
@@ -175,7 +190,11 @@ def read_exif(img: Image.Image) -> dict[str, Any]:
     if "exposure_time" in normalized:
         seconds = _rational_to_float(normalized["exposure_time"])
         if seconds is not None:
-            normalized["exposure_time"] = f"1/{round(1 / seconds)} s" if 0 < seconds < 1 else f"{seconds:g} s"
+            recip = round(1 / seconds) if seconds > 0 else 0
+            if 0 < seconds <= 0.5 and recip >= 2 and abs(seconds - 1.0 / recip) / seconds <= 0.08:
+                normalized["exposure_time"] = f"1/{recip} s"
+            else:
+                normalized["exposure_time"] = f"{seconds:g} s"
         else:
             normalized["exposure_time"] = _clean_text(normalized["exposure_time"])
     if "iso" in normalized:
@@ -262,24 +281,27 @@ def load_image(path: str | Path, *, max_side: int = 1600, apply_orientation: boo
         raise CorruptImageError(f"corrupt or unreadable image: {path.name}: {exc}") from exc
 
     try:
-        img = Image.open(path)
-        img.load()
+        with Image.open(path) as img:
+            img.load()
+            frame_count = int(getattr(img, "n_frames", 1) or 1)
+            is_animated = frame_count > 1
+            if is_animated:
+                img.seek(0)
+                img.load()
+
+            fmt = (img.format or path.suffix.lstrip(".")).upper()
+            mode = img.mode
+            exif = read_exif(img)
+            orientation_tag, orientation = _orientation(img, exif)
+            width, height = img.size
+            has_alpha = img.mode in ("RGBA", "LA") or (img.mode == "P" and "transparency" in img.info)
+            icc_present = bool(img.info.get("icc_profile"))
+            dpi = img.info.get("dpi")
+            info = dict(img.info)
+            pil = ImageOps.exif_transpose(img) if apply_orientation else img.copy()
     except (OSError, ValueError) as exc:
         raise CorruptImageError(f"corrupt or unreadable image: {path.name}: {exc}") from exc
 
-    frame_count = int(getattr(img, "n_frames", 1) or 1)
-    is_animated = frame_count > 1
-    if is_animated:
-        img.seek(0)
-        img.load()
-
-    fmt = (img.format or path.suffix.lstrip(".")).upper()
-    exif = read_exif(img)
-    orientation_tag, orientation = _orientation(img, exif)
-    width, height = img.size
-    has_alpha = img.mode in ("RGBA", "LA") or (img.mode == "P" and "transparency" in img.info)
-    icc_present = bool(img.info.get("icc_profile"))
-    dpi = img.info.get("dpi")
     if isinstance(dpi, tuple) and len(dpi) >= 2:
         try:
             dpi = (float(dpi[0]), float(dpi[1]))
@@ -294,8 +316,7 @@ def load_image(path: str | Path, *, max_side: int = 1600, apply_orientation: boo
     if is_animated:
         warnings.append(f"Animated image ({frame_count} frames): only the first frame was analysed.")
 
-    pil = ImageOps.exif_transpose(img) if apply_orientation else img.copy()
-    transposed = pil.size != (width, height) or (orientation_tag or 1) != 1
+    transposed = apply_orientation and (pil.size != (width, height) or (orientation_tag or 1) != 1)
     pil = _full_oriented_pil(pil)
     width, height = pil.size
 
@@ -313,13 +334,13 @@ def load_image(path: str | Path, *, max_side: int = 1600, apply_orientation: boo
         analysis_width=arr.shape[1],
         analysis_height=arr.shape[0],
         format=fmt,
-        mode=img.mode,
+        mode=mode,
         file_size_bytes=size,
         sha256=_hash_file(path),
         orientation_tag=orientation_tag,
         orientation=orientation,
         exif=exif,
-        info=dict(img.info),
+        info=info,
         has_alpha=has_alpha,
         is_animated=is_animated,
         frame_count=frame_count,

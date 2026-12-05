@@ -99,3 +99,91 @@ def test_no_provider_is_not_fabricated(sample_image):
     assert a.semantic is None
     assert a.provider.status == "skipped"
     assert any("No semantic description" in item for item in a.uncertainties)
+
+
+def test_offcenter_subject_lighting_has_no_nan_warning(tmp_path):
+    import warnings
+    import numpy as np
+    from PIL import Image
+    from rea_image.analysis.lighting import analyze_lighting
+    from rea_image.models import SubjectResult
+
+    arr = np.full((200, 200, 3), 20, dtype=np.uint8)
+    # Bright gradient inside bottom-right subject only, brightest on lower-right.
+    arr[120:180, 120:150] = 140
+    arr[120:180, 150:180] = 230
+    mask = np.zeros((200, 200), dtype=np.float32)
+    mask[120:180, 120:180] = 1.0
+    subject = SubjectResult(primary_box=[0.6, 0.6, 0.3, 0.3], area_share=0.09)
+
+    with warnings.catch_warnings(record=True) as caught:
+        warnings.simplefilter("always")
+        result, _, _ = analyze_lighting(arr, subject, mask)
+    assert not any("Mean of empty slice" in str(w.message) for w in caught)
+    assert result.brightest_quadrant in ("top_right", "bottom_right")
+
+
+def test_vertical_lines_roll_is_bounded():
+    import numpy as np
+    from PIL import Image, ImageDraw
+    from rea_image.analysis.composition import _line_geometry
+
+    img = Image.new("L", (400, 400), 20)
+    draw = ImageDraw.Draw(img)
+    # Tilted slightly ~1.6 deg: one line leans right, one leans left around vertical.
+    draw.line((120, 20, 110, 380), fill=240, width=4)
+    draw.line((280, 20, 270, 380), fill=240, width=4)
+    lines = _line_geometry(np.asarray(img))
+    assert lines["vertical_count"] >= 2
+    assert abs(lines["roll"]) < 10.0
+
+
+def test_physical_focal_length_not_mislabeled_as_35mm():
+    import numpy as np
+    from rea_image.analysis.camera import analyze_camera
+    from rea_image.models import CompositionResult, ExifInfo, SubjectResult
+
+    rgb = np.full((128, 128, 3), 120, dtype=np.uint8)
+    cam, _, _ = analyze_camera(
+        rgb,
+        SubjectResult(),
+        CompositionResult(),
+        {},
+        ExifInfo(focal_length_mm=4.2),
+    )
+    assert cam.focal_length_35mm_exif is None
+    assert "physical focal length from EXIF" in cam.apparent_focal_length
+    assert "35 mm equivalent unknown" in cam.apparent_focal_length
+
+
+def test_focal_length_contradiction_triggers():
+    from rea_image.analysis.pipeline import _contradictions
+    from rea_image.models import AnalysisResult, CameraResult, ExifInfo, MetadataResult, SourceInfo
+
+    analysis = AnalysisResult(
+        source=SourceInfo(
+            filename="x.png", sha256="0" * 64, format="PNG",
+            width=100, height=100, analysis_width=100, analysis_height=100, file_size_bytes=10,
+        ),
+        metadata=MetadataResult(
+            file_name="x.png", extension=".png", file_size_bytes=10, format="PNG", mode="RGB",
+            width=100, height=100, megapixels=0.01, aspect_ratio="1:1", aspect_decimal=1.0,
+            orientation="square", exif_present=True, exif=ExifInfo(focal_length_35mm=24.0),
+        ),
+        camera=CameraResult(focal_length_class="wide-angle"),
+    )
+    conflicts = _contradictions(analysis, {"camera": {"visual_focal_class": "short telephoto"}})
+    assert any(c.topic == "focal length" for c in conflicts)
+
+
+def test_thin_image_produces_valid_json(tmp_path):
+    import json
+    from PIL import Image
+    from rea_image.analysis.pipeline import analyse_image
+    from rea_image.export.writers import analysis_dict
+
+    path = tmp_path / "strip.png"
+    Image.new("RGB", (200, 4), (100, 120, 140)).save(path)
+    run = analyse_image(path, use_provider=False)
+    dumped = json.dumps(analysis_dict(run.analysis), allow_nan=False)
+    assert '"vignette_ratio": 1.0' in dumped

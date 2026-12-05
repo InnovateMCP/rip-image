@@ -81,3 +81,8 @@ def test_write_index(tmp_path):
     data = json.loads(path.read_text(encoding="utf-8"))
     assert data["chunks"]
     assert "builtin_root" in data
+
+
+def test_search_zero_limit_returns_empty():
+    kb = KnowledgeBase(user_root=None)
+    assert kb.search("soft window light", limit=0) == []

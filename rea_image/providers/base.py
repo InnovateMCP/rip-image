@@ -79,13 +79,23 @@ def normalize_semantic(data: dict[str, Any], *, source: str = "agent", confidenc
     if not isinstance(data, dict):
         raise ValueError("semantic input must be a JSON object")
     flat: dict[str, Any] = {}
+    canonical_keys: set[str] = set()
     for key, value in data.items():
-        norm = str(key).strip().lower().replace("-", "_")
-        norm = SEMANTIC_ALIASES.get(norm, norm)
-        if norm == "subject_box" and value is not None:
-            flat[norm] = value
-        elif norm in SemanticResult.model_fields:
-            flat[norm] = value
+        raw_norm = str(key).strip().lower().replace("-", "_")
+        is_canonical = raw_norm in SemanticResult.model_fields
+        norm = raw_norm if is_canonical else SEMANTIC_ALIASES.get(raw_norm, raw_norm)
+        if norm != "subject_box" and norm not in SemanticResult.model_fields:
+            continue
+        if norm == "subject_box" and value is None:
+            continue
+        is_empty = value in (None, "", [])
+        if norm in canonical_keys and not is_canonical:
+            continue
+        if is_empty and norm in flat and flat[norm] not in (None, "", []):
+            continue
+        flat[norm] = value
+        if is_canonical:
+            canonical_keys.add(norm)
 
     box = flat.get("subject_box")
     if box is not None:
@@ -159,7 +169,10 @@ class VisionProvider(ABC):
 
 def parse_json_response(text: str) -> dict[str, Any]:
     """Extract the last complete top-level JSON object from a model reply."""
-    text = re.sub(r"</think>[\s\S]*?(?=\{)", "", text or "", flags=re.I)
+    text = text or ""
+    text = re.sub(r"<think>[\s\S]*?</think>", "", text, flags=re.I)
+    if re.search(r"</think>", text, flags=re.I):
+        text = re.sub(r"^[\s\S]*?</think>", "", text, flags=re.I)
     text = re.sub(r"^```(?:json)?\s*|\s*```$", "", text.strip())
     decoder = json.JSONDecoder()
     found: dict[str, Any] | None = None

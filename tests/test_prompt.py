@@ -70,3 +70,31 @@ def test_prompt_has_no_placeholder_text(analysed):
     low = analysed.analysis.prompt.universal.lower()
     for word in ("todo", "tbd", "placeholder", "lorem ipsum", "n/a"):
         assert word not in low
+
+
+def test_negative_prompt_skips_missing_rim_light_when_absent(analysed):
+    from rea_image.prompt.engine import build_negative
+
+    a = analysed.analysis.model_copy(deep=True)
+    for text in ("no distinct rim light", "subject edges fall into shadow; no rim light", "not detected"):
+        a.lighting.rim_light = text
+        neg = build_negative(a)
+        assert "missing rim light" not in neg
+    a.lighting.rim_light = "bright edge / rim light visible around the subject"
+    assert "missing rim light" in build_negative(a)
+
+
+def test_extra_features_included_in_prompt(sample_image, semantic_dict):
+    run = analyse_image(
+        sample_image,
+        semantic=semantic_dict,
+        use_provider=False,
+        extra_features="warm golden hour sunbeams and falling autumn leaves",
+    )
+    prompt = run.analysis.prompt
+    assert prompt.extra_features == "warm golden hour sunbeams and falling autumn leaves"
+    assert "extra_features" in prompt.sections
+    assert "golden hour sunbeams" in prompt.universal
+    assert "golden hour sunbeams" in prompt.adaptations["concise"]
+    assert "golden hour sunbeams" in prompt.adaptations["midjourney"]
+    assert prompt.quality.passed is True

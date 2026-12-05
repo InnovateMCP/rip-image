@@ -15,7 +15,7 @@ from mcp.server.fastmcp import FastMCP
 
 from . import __version__
 from .analysis.pipeline import AnalysisRun, analyse_image as run_image_analysis
-from .errors import ReaImageError
+from .errors import InputError, ReaImageError
 from .export.writers import analysis_dict, export_bundle, export_prompts
 from .models import EvidenceCategory
 from .providers.base import normalize_semantic
@@ -27,7 +27,9 @@ mcp = FastMCP(
         "Evidence-based image reverse engineering. Tools measure an image, separate observed from inferred and "
         "uncertain claims, and produce a model-independent reconstruction prompt. Semantic description is never "
         "invented: supply it explicitly or use the CLI review workflow. Start with analyse_image, then request "
-        "generate_image_prompt and export_analysis when the dossier should be written to disk."
+        "generate_image_prompt and export_analysis when the dossier should be written to disk. "
+        "Before providing a generated prompt to the user, ask: 'Would you like to add extra features in the image?' "
+        "If yes, pass their additions in extra_features to generate_image_prompt, analyse_image, export_prompt_txt, or export_analysis."
     ),
 )
 
@@ -44,7 +46,7 @@ def _semantic(semantic: dict[str, Any] | None):
     try:
         return normalize_semantic(semantic, source="mcp_client", confidence=0.78)
     except (TypeError, ValueError) as exc:
-        raise ValueError(f"semantic object is not usable: {exc}") from exc
+        raise InputError(f"semantic object is not usable: {exc}") from exc
 
 
 def _run(
@@ -54,6 +56,7 @@ def _run(
     semantic: dict[str, Any] | None,
     use_provider: bool | None = None,
     knowledge: bool = True,
+    extra_features: str | None = None,
 ) -> AnalysisRun:
     return run_image_analysis(
         image_path,
@@ -61,6 +64,7 @@ def _run(
         semantic=_semantic(semantic),
         use_provider=use_provider,
         knowledge=knowledge,
+        extra_features=extra_features,
     )
 
 
@@ -135,6 +139,7 @@ def analyse_image(
     semantic: dict[str, Any] | None = None,
     use_provider: bool | None = None,
     knowledge: bool = True,
+    extra_features: str | None = None,
     output_dir: str | None = None,
     overwrite: bool = False,
 ) -> dict[str, Any]:
@@ -146,6 +151,7 @@ def analyse_image(
         semantic: Optional sighted description. See SEMANTIC_SCHEMA_HINT. Never fabricated by this server.
         use_provider: Ask a configured vision provider for the semantic pass. Leave unset to follow REA_IMAGE_VLM (off unless opted in).
         knowledge: Retrieve relevant built-in photography knowledge.
+        extra_features: Optional user-requested extra features to include in the reconstruction prompt.
         output_dir: When set, write the complete artefact tree to this directory.
         overwrite: Replace existing files in output_dir.
     """
@@ -156,6 +162,7 @@ def analyse_image(
         semantic=semantic,
         use_provider=use_provider,
         knowledge=knowledge,
+        extra_features=extra_features,
     )
     extra: dict[str, Any] = {}
     if output_dir:
@@ -236,25 +243,37 @@ def generate_image_prompt(
     max_side: int = 1600,
     semantic: dict[str, Any] | None = None,
     knowledge: bool = True,
+    extra_features: str | None = None,
 ) -> dict[str, Any]:
     """Generate the universal, model-independent reconstruction prompt plus quality report.
+
+    Before presenting the prompt to the user, ask if they would like to add extra features in the image;
+    if yes, call again with extra_features.
 
     The prompt covers subject, identity, placement, composition, camera, lens, lighting, shadows, background,
     palette, grade, materials, depth of field, quality, aspect ratio and reference fidelity.
     """
 
-    run = _run(image_path, max_side=max_side, semantic=semantic, knowledge=knowledge)
+    run = _run(
+        image_path,
+        max_side=max_side,
+        semantic=semantic,
+        knowledge=knowledge,
+        extra_features=extra_features,
+    )
     prompt = run.analysis.prompt
     return {
         "ok": True,
         "image": run.analysis.source.filename,
         "universal": prompt.universal,
         "negative": prompt.negative,
+        "extra_features": prompt.extra_features,
         "sections": prompt.sections,
         "adaptations": prompt.adaptations,
         "quality": prompt.quality.model_dump(mode="json"),
         "semantic_available": run.analysis.semantic is not None,
         "provider_status": run.analysis.provider.status,
+        "addon_question": "Would you like to add extra features in the image?",
     }
 
 
@@ -285,11 +304,18 @@ def export_prompt_txt(
     max_side: int = 1600,
     semantic: dict[str, Any] | None = None,
     knowledge: bool = True,
+    extra_features: str | None = None,
     overwrite: bool = False,
 ) -> dict[str, Any]:
     """Write image_prompt.txt and negative_prompt.txt to output_dir."""
 
-    run = _run(image_path, max_side=max_side, semantic=semantic, knowledge=knowledge)
+    run = _run(
+        image_path,
+        max_side=max_side,
+        semantic=semantic,
+        knowledge=knowledge,
+        extra_features=extra_features,
+    )
     result = export_prompts(run, output_dir, overwrite=overwrite)
     return {
         "ok": True,
@@ -297,6 +323,7 @@ def export_prompt_txt(
         "output_dir": str(result.output_dir),
         "prompt_txt": str(result.prompt_txt),
         "negative_txt": str(result.negative_txt),
+        "extra_features": run.analysis.prompt.extra_features,
         "quality": run.analysis.prompt.quality.model_dump(mode="json"),
     }
 
@@ -309,16 +336,24 @@ def export_analysis(
     max_side: int = 1600,
     semantic: dict[str, Any] | None = None,
     knowledge: bool = True,
+    extra_features: str | None = None,
     overwrite: bool = False,
 ) -> dict[str, Any]:
     """Write the complete artefact tree: prompts, IMAGE.md, analysis.json, report.html, evidence/ and assets/."""
 
-    run = _run(image_path, max_side=max_side, semantic=semantic, knowledge=knowledge)
+    run = _run(
+        image_path,
+        max_side=max_side,
+        semantic=semantic,
+        knowledge=knowledge,
+        extra_features=extra_features,
+    )
     result = export_bundle(run, output_dir, overwrite=overwrite)
     return {
         "ok": True,
         "image": run.analysis.source.filename,
         "outputs": result.as_dict(),
+        "extra_features": run.analysis.prompt.extra_features,
         "quality": run.analysis.prompt.quality.model_dump(mode="json"),
     }
 

@@ -1,0 +1,81 @@
+{
+  "module": "quality",
+  "source": {
+    "filename": "still_life.png",
+    "sha256": "4e6040f3fc2fff08d2e6d94ce42d50186facb2e6c211146f4bfee37334fe20b9",
+    "width": 1200,
+    "height": 1600
+  },
+  "generated_at": "2026-12-05T04:34:02.610242+00:00",
+  "count": 7,
+  "categories": {
+    "observed": 3,
+    "inferred": 4,
+    "uncertain": 0
+  },
+  "evidence": [
+    {
+      "claim": "Sharpness: acceptable but not crisp (Laplacian variance 17, quality score 0.39)",
+      "value": 16.5,
+      "category": "observed",
+      "confidence": 0.78,
+      "source": "Laplacian variance / Tenengrad",
+      "module": "quality",
+      "detail": ""
+    },
+    {
+      "claim": "Noise: very low noise (robust sigma 0.00); clean, smooth tonal areas",
+      "value": 0.0,
+      "category": "inferred",
+      "confidence": 0.58,
+      "source": "flat-region residual estimate",
+      "module": "quality",
+      "detail": ""
+    },
+    {
+      "claim": "Compression: mild compression artifacts (blockiness ratio 1.13)",
+      "value": 1.134,
+      "category": "observed",
+      "confidence": 0.65,
+      "source": "8-pixel block-boundary analysis",
+      "module": "quality",
+      "detail": ""
+    },
+    {
+      "claim": "Dynamic range: 0.56 (L* 2nd-98th percentile); 0.00% of pixels clipped",
+      "value": 0.557,
+      "category": "observed",
+      "confidence": 0.85,
+      "source": "L* percentiles",
+      "module": "quality",
+      "detail": ""
+    },
+    {
+      "claim": "Motion blur: no significant directional motion blur detected (structure-tensor coherence 0.44)",
+      "value": 0.44,
+      "category": "inferred",
+      "confidence": 0.4,
+      "source": "structure tensor",
+      "module": "quality",
+      "detail": ""
+    },
+    {
+      "claim": "Overall quality: good visual quality",
+      "value": 0.626,
+      "category": "inferred",
+      "confidence": 0.62,
+      "source": "combined sharpness / noise / compression / range score",
+      "module": "quality",
+      "detail": ""
+    },
+    {
+      "claim": "Depth-related blur: very shallow depth of field; focus plane sharpest detail sits above the subject centre",
+      "value": "very shallow depth of field",
+      "category": "inferred",
+      "confidence": 0.6,
+      "source": "focus map",
+      "module": "quality",
+      "detail": ""
+    }
+  ]
+}

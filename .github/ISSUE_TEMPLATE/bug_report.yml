@@ -1,0 +1,37 @@
+name: Bug report
+description: Report a bug in REA Image (CLI, MCP server, analysis, or exports)
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: Describe the bug and what you expected instead.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps to reproduce
+      description: Exact CLI command, MCP tool call, or Python snippet.
+      placeholder: |
+        rea-image analyse photo.png --no-vlm
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: OS, Python version, and MCP client (if applicable).
+      placeholder: |
+        - OS: Windows 11 / Ubuntu 24.04
+        - Python: 3.11
+        - MCP Client: Claude Desktop / Cursor / CLI
+    validations:
+      required: true
+  - type: textarea
+    id: output
+    attributes:
+      label: Error output or logs
+      render: text

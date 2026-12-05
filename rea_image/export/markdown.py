@@ -92,6 +92,9 @@ def render_markdown(analysis: AnalysisResult, *, command: str | None = None) -> 
     lines.append("")
     lines.append("Model-independent, natural-language prompt. It contains no model-specific flags.")
     lines.append("")
+    if a.prompt.extra_features:
+        lines.append(f"Requested extra features: {a.prompt.extra_features}")
+        lines.append("")
     lines.append("```text")
     lines.append(a.prompt.universal.rstrip())
     lines.append("```")

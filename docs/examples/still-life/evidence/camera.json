@@ -1,0 +1,95 @@
+{
+  "module": "camera",
+  "source": {
+    "filename": "still_life.png",
+    "sha256": "4e6040f3fc2fff08d2e6d94ce42d50186facb2e6c211146f4bfee37334fe20b9",
+    "width": 1200,
+    "height": 1600
+  },
+  "generated_at": "2026-12-05T04:34:02.610242+00:00",
+  "count": 8,
+  "categories": {
+    "observed": 1,
+    "inferred": 6,
+    "uncertain": 1
+  },
+  "evidence": [
+    {
+      "claim": "Depth of field reads as very shallow depth of field (subject/background sharpness ratio 5.59, in-focus area 3%)",
+      "value": 5.594,
+      "category": "inferred",
+      "confidence": 0.66,
+      "source": "tile focus map + foreground/background edge energy",
+      "module": "camera",
+      "detail": ""
+    },
+    {
+      "claim": "Focus plane: sharpest detail sits above the subject centre",
+      "value": "sharpest detail sits above the subject centre",
+      "category": "inferred",
+      "confidence": 0.55,
+      "source": "focus-energy centroid vs subject centre",
+      "module": "camera",
+      "detail": ""
+    },
+    {
+      "claim": "Camera angle: low angle, looking slightly upward; camera below the subject",
+      "value": "low angle, looking slightly upward",
+      "category": "inferred",
+      "confidence": 0.5,
+      "source": "horizon position + vanishing geometry",
+      "module": "camera",
+      "detail": ""
+    },
+    {
+      "claim": "Perspective: strong converging perspective (strength 0.79); visible perspective convergence; verticals lean toward a vanishing point",
+      "value": 0.793,
+      "category": "inferred",
+      "confidence": 0.55,
+      "source": "vertical line convergence",
+      "module": "camera",
+      "detail": ""
+    },
+    {
+      "claim": "Lens appearance: apparent wide-angle perspective (inferred)",
+      "value": "wide-angle",
+      "category": "inferred",
+      "confidence": 0.4,
+      "source": "perspective + depth-of-field heuristics",
+      "module": "camera",
+      "detail": ""
+    },
+    {
+      "claim": "Apparent subject distance: medium-close to the camera",
+      "value": "medium-close to the camera",
+      "category": "inferred",
+      "confidence": 0.5,
+      "source": "subject scale in frame",
+      "module": "camera",
+      "detail": ""
+    },
+    {
+      "claim": "Exact focal length and camera model cannot be established from the pixels; no EXIF camera data is present",
+      "value": null,
+      "category": "uncertain",
+      "confidence": 0.9,
+      "source": "exif",
+      "module": "camera",
+      "detail": ""
+    },
+    {
+      "claim": "1 vanishing point cluster detected from 8 near-vertical lines",
+      "value": [
+        [
+          627.9,
+          828.7
+        ]
+      ],
+      "category": "observed",
+      "confidence": 0.45,
+      "source": "Hough line intersections",
+      "module": "camera",
+      "detail": ""
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "_instructions": "Fill review_answers.json using only what you can see in the reference image. Leave a field null when the image cannot establish it; do not guess. The required fields are main_subject and scene_description. Keep the subject description identity-free. When finished, run: rea-image apply-review <image> -o <output-dir>",
+  "_image": "still_life.png",
+  "_sha256": "4e6040f3fc2fff08d2e6d94ce42d50186facb2e6c211146f4bfee37334fe20b9",
+  "_measured_hints": {
+    "subject_box": [
+      0.36,
+      0.22,
+      0.33,
+      0.5
+    ],
+    "placement": "center",
+    "area_share": 0.127,
+    "composition": "moderate framing with visible surroundings",
+    "key_light": "from behind the subject (backlit; background brighter than subject)",
+    "depth_of_field": "very shallow depth of field",
+    "palette": [
+      "#7b5739",
+      "#e1d4c0",
+      "#c0b09e"
+    ],
+    "style": "commercial / product photography"
+  },
+  "main_subject": null,
+  "subject_appearance": null,
+  "subject_pose": null,
+  "clothing_accessories": null,
+  "secondary_subjects": null,
+  "objects_relationships": null,
+  "scene_description": null,
+  "background_objects": null,
+  "materials_textures": null,
+  "photography_style": null,
+  "light_sources": null,
+  "light_direction": null,
+  "light_quality": null,
+  "camera_angle": null,
+  "lens_appearance": null,
+  "depth_of_field": null,
+  "color_notes": null,
+  "text_or_logos": null,
+  "mood": null,
+  "subject_box": null,
+  "uncertainties": null,
+  "notes": null
+}

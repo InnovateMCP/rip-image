@@ -88,3 +88,22 @@ def test_alpha_composited_over_white(tmp_path):
     assert loaded.has_alpha is True
     assert any("Transparency" in warning for warning in loaded.warnings)
     assert tuple(loaded.analysis_rgb[0, 0]) == (255, 255, 255)
+
+
+def test_exif_gps_and_exposure_formatting(oriented_image, tmp_path):
+    from PIL import ExifTags, Image
+    from rea_image.image_io import read_exif
+
+    img = Image.new("RGB", (32, 32), (10, 20, 30))
+    exif = img.getexif()
+    exif[ExifTags.Base.ExposureTime] = 0.8  # must not round to 1/1 s
+    exif[ExifTags.Base.GPSInfo] = {1: "N"}
+    path = tmp_path / "gps.jpg"
+    img.save(path, format="JPEG", exif=exif)
+    with Image.open(path) as reopened:
+        parsed = read_exif(reopened)
+    assert parsed["exposure_time"] == "0.8 s"
+    assert parsed["gps_present"] is True
+
+    loaded_no_rot = load_image(oriented_image, apply_orientation=False)
+    assert loaded_no_rot.orientation_transposed is False

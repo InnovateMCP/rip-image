@@ -133,3 +133,23 @@ def test_review_and_apply_cli(sample_image, tmp_path):
     applied = run_cli("apply-review", sample_image, "-o", str(out), "--quiet")
     assert applied.returncode == 0, applied.stderr
     assert "terracotta vase" in (out / "image_prompt.txt").read_text(encoding="utf-8")
+
+
+def test_prompt_extra_flag_and_ask_extra(sample_image):
+    direct = run_cli("prompt", sample_image, "--no-vlm", "--quiet", "--extra", "soft lens flare")
+    assert direct.returncode == 0, direct.stderr
+    assert "soft lens flare" in direct.stdout
+
+    proc = subprocess.run(
+        [sys.executable, "-m", "rea_image.cli", "prompt", sample_image, "--no-vlm", "--quiet", "--ask-extra"],
+        cwd=str(ROOT),
+        input="y\ndramatic twilight sky\n",
+        capture_output=True,
+        text=True,
+        encoding="utf-8",
+        errors="replace",
+        timeout=240,
+    )
+    assert proc.returncode == 0, proc.stderr
+    assert "Would you like to add extra features in the image?" in proc.stdout
+    assert "dramatic twilight sky" in proc.stdout

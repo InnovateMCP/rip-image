@@ -1,0 +1,177 @@
+{
+  "schema_version": "1.0",
+  "generated_at": "2026-12-05T04:36:22.717381+00:00",
+  "image": {
+    "filename": "still_life.png",
+    "sha256": "4e6040f3fc2fff08d2e6d94ce42d50186facb2e6c211146f4bfee37334fe20b9",
+    "width": 1200,
+    "height": 1600
+  },
+  "instructions": "Fill review_answers.json using only what you can see in the reference image. Leave a field null when the image cannot establish it; do not guess. The required fields are main_subject and scene_description. Keep the subject description identity-free. When finished, run: rea-image apply-review <image> -o <output-dir>",
+  "required_fields": [
+    "main_subject",
+    "scene_description"
+  ],
+  "tasks": [
+    {
+      "field": "main_subject",
+      "question": "What is the primary subject? Name it precisely in one sentence.",
+      "hint": "Example: 'a hand-thrown terracotta vase holding dried eucalyptus'. Avoid identity claims.",
+      "required": true,
+      "kind": "text"
+    },
+    {
+      "field": "subject_appearance",
+      "question": "Describe the subject's visible appearance: age range only if clear, build, hair, surface, material, expression, distinguishing features.",
+      "hint": "Describe what is visible. Never name a real person or infer identity.",
+      "required": false,
+      "kind": "text"
+    },
+    {
+      "field": "subject_pose",
+      "question": "Describe the pose, body orientation, gaze, gesture or action.",
+      "hint": "For objects: orientation, how it sits, which side faces the camera.",
+      "required": false,
+      "kind": "text"
+    },
+    {
+      "field": "clothing_accessories",
+      "question": "Describe clothing, fabrics, jewellery and worn props. Use null if none.",
+      "hint": "Include colour and material where visible.",
+      "required": false,
+      "kind": "text"
+    },
+    {
+      "field": "secondary_subjects",
+      "question": "List secondary people or objects that matter compositionally.",
+      "hint": "One item per line or comma-separated.",
+      "required": false,
+      "kind": "list"
+    },
+    {
+      "field": "objects_relationships",
+      "question": "How are objects arranged relative to each other and to the subject?",
+      "hint": "Use spatial language: left/right, in front/behind, overlapping, support surface.",
+      "required": false,
+      "kind": "text"
+    },
+    {
+      "field": "scene_description",
+      "question": "Describe the visible environment: indoor/outdoor, surfaces, architecture, weather.",
+      "hint": "Only what is visible or strongly implied. Do not invent a location.",
+      "required": true,
+      "kind": "text"
+    },
+    {
+      "field": "background_objects",
+      "question": "List distinct background objects or features.",
+      "hint": "One item per line or comma-separated.",
+      "required": false,
+      "kind": "list"
+    },
+    {
+      "field": "materials_textures",
+      "question": "Describe visible materials and surface finishes.",
+      "hint": "Skin, fabric weave, metal, glass, wood, stone, food texture, paint, plaster.",
+      "required": false,
+      "kind": "text"
+    },
+    {
+      "field": "photography_style",
+      "question": "What photographic style or genre is this?",
+      "hint": "Commercial/product, editorial, portrait, fashion, cinematic still, architectural, landscape, lifestyle, documentary, minimalist, food, still life.",
+      "required": false,
+      "kind": "text"
+    },
+    {
+      "field": "light_sources",
+      "question": "List visible or strongly implied light sources.",
+      "hint": "Example: 'large window at camera left', 'bare strobe behind a diffusion panel'.",
+      "required": false,
+      "kind": "list"
+    },
+    {
+      "field": "light_direction",
+      "question": "From where does the key light come, as seen in the frame?",
+      "hint": "Direction and height: camera left, above, behind, frontal.",
+      "required": false,
+      "kind": "text"
+    },
+    {
+      "field": "light_quality",
+      "question": "Describe light quality: hard/soft, contrast, fill, rim, colour temperature.",
+      "hint": "Example: 'soft warm window light, moderate contrast, gentle fill from the right'.",
+      "required": false,
+      "kind": "text"
+    },
+    {
+      "field": "camera_angle",
+      "question": "What is the apparent camera height and angle?",
+      "hint": "Eye level, table level, slightly above, high angle, low angle, straight-on.",
+      "required": false,
+      "kind": "text"
+    },
+    {
+      "field": "lens_appearance",
+      "question": "Describe apparent perspective and lens behaviour. Do not state an exact focal length.",
+      "hint": "Wide/normal/telephoto look, compression, distortion, field of view.",
+      "required": false,
+      "kind": "text"
+    },
+    {
+      "field": "depth_of_field",
+      "question": "What is sharp and what is blurred?",
+      "hint": "Subject sharp with soft background, deep focus throughout, motion blur.",
+      "required": false,
+      "kind": "text"
+    },
+    {
+      "field": "color_notes",
+      "question": "Describe the palette, dominant hues, grade, saturation and contrast.",
+      "hint": "Name colours and the grade: warm earth tones, cool shadows, muted film grade.",
+      "required": false,
+      "kind": "text"
+    },
+    {
+      "field": "text_or_logos",
+      "question": "Transcribe or describe visible text and logos. Use null if none.",
+      "hint": "Quote exact wording and note placement.",
+      "required": false,
+      "kind": "text"
+    },
+    {
+      "field": "mood",
+      "question": "What is the mood or tone?",
+      "hint": "A short phrase: calm, rustic, contemplative.",
+      "required": false,
+      "kind": "text"
+    },
+    {
+      "field": "subject_box",
+      "question": "Give a normalized subject box [x, y, width, height] in 0..1, or null to use the measured box.",
+      "hint": "Use the grid overlay in review/overview_grid.jpg. Example: [0.36, 0.22, 0.33, 0.50].",
+      "required": false,
+      "kind": "box"
+    },
+    {
+      "field": "uncertainties",
+      "question": "List properties the image cannot establish.",
+      "hint": "One item per line or comma-separated.",
+      "required": false,
+      "kind": "list"
+    },
+    {
+      "field": "notes",
+      "question": "Anything important not covered above?",
+      "hint": "Optional.",
+      "required": false,
+      "kind": "text"
+    }
+  ],
+  "answers_file": "review_answers.json",
+  "assets": {
+    "overview": "overview.jpg",
+    "grid": "overview_grid.jpg",
+    "subject_crop": "subject_crop.jpg"
+  }
+}

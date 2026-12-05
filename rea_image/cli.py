@@ -58,19 +58,58 @@ def _semantic_from_file(path: str | Path | None) -> dict[str, Any] | None:
         raise InputError(f"semantic JSON is not usable: {exc}") from exc
 
 
-def _run(args: argparse.Namespace) -> AnalysisRun:
+def _add_extra_args(parser: argparse.ArgumentParser) -> None:
+    parser.add_argument("--extra", help="extra features to add to the reconstruction prompt")
+    parser.add_argument(
+        "--ask-extra",
+        action="store_true",
+        help="ask whether to add extra features before generating the prompt",
+    )
+    parser.add_argument(
+        "--no-ask",
+        action="store_true",
+        help="never prompt interactively for extra features",
+    )
+
+
+def _resolve_extra_features(args: argparse.Namespace) -> str | None:
+    explicit = getattr(args, "extra", None)
+    if explicit is not None:
+        return explicit.strip() or None
+    if getattr(args, "no_ask", False):
+        return None
+    ask_flag = getattr(args, "ask_extra", False)
+    interactive = sys.stdin.isatty() and getattr(args, "format", "text") == "text" and not getattr(args, "quiet", False)
+    if not ask_flag and not interactive:
+        return None
+    try:
+        answer = input("Would you like to add extra features in the image? [y/N]: ").strip().lower()
+    except EOFError:
+        return None
+    if answer in ("y", "yes"):
+        try:
+            details = input("Describe the extra features to add: ").strip()
+        except EOFError:
+            return None
+        return details or None
+    return None
+
+
+def _run(args: argparse.Namespace, *, prompt_for_extra: bool = True) -> AnalysisRun:
     semantic = _semantic_from_file(getattr(args, "semantic", None))
     use_provider: bool | None = None
     if getattr(args, "no_vlm", False):
         use_provider = False
     elif getattr(args, "vlm", False):
         use_provider = True
+    extra_features = _resolve_extra_features(args) if prompt_for_extra else None
     return analyse_image(
         args.image,
         max_side=args.max_side,
         semantic=semantic,
         use_provider=use_provider,
         knowledge=not getattr(args, "no_knowledge", False),
+        extra_features=extra_features,
     )
 
 
@@ -219,7 +258,7 @@ def cmd_export(args: argparse.Namespace) -> int:
 
 
 def cmd_review(args: argparse.Namespace) -> int:
-    run = _run(args)
+    run = _run(args, prompt_for_extra=False)
     result = export_bundle(
         run,
         args.output,
@@ -243,14 +282,15 @@ def cmd_review(args: argparse.Namespace) -> int:
 
 
 def cmd_apply_review(args: argparse.Namespace) -> int:
-    answers = Path(args.answers) if args.answers else Path(args.output) / "review" / "review_answers.json"
-    raw, semantic = load_answers(answers)
+    answers = Path(args.answers).expanduser() if args.answers else Path(args.output).expanduser() / "review" / "review_answers.json"
+    extra_features = _resolve_extra_features(args)
     run, result = apply_review(
         args.image,
         args.output,
         answers_path=answers,
         max_side=args.max_side,
         overwrite=not args.no_overwrite,
+        extra_features=extra_features,
     )
     print(_summary(run))
     print("")
@@ -331,6 +371,7 @@ def build_parser() -> argparse.ArgumentParser:
     analyse.add_argument("--no-vlm", action="store_true", help="never call a vision provider")
     analyse.add_argument("--no-knowledge", action="store_true", help="skip knowledge retrieval")
     analyse.add_argument("--overwrite", action="store_true", help="replace existing output files")
+    _add_extra_args(analyse)
     _add_logging(analyse)
     analyse.set_defaults(func=cmd_analyse)
 
@@ -346,6 +387,7 @@ def build_parser() -> argparse.ArgumentParser:
     prompt.add_argument("--no-vlm", action="store_true")
     prompt.add_argument("--no-knowledge", action="store_true")
     prompt.add_argument("--overwrite", action="store_true")
+    _add_extra_args(prompt)
     _add_logging(prompt)
     prompt.set_defaults(func=cmd_prompt)
 
@@ -359,6 +401,7 @@ def build_parser() -> argparse.ArgumentParser:
     export.add_argument("--no-vlm", action="store_true")
     export.add_argument("--no-knowledge", action="store_true")
     export.add_argument("--overwrite", action="store_true")
+    _add_extra_args(export)
     _add_logging(export)
     export.set_defaults(func=cmd_export)
 
@@ -380,6 +423,7 @@ def build_parser() -> argparse.ArgumentParser:
     apply_parser.add_argument("--answers", help="answer file (default <output>/review/review_answers.json)")
     apply_parser.add_argument("--max-side", type=int, default=1600)
     apply_parser.add_argument("--no-overwrite", action="store_true", help="refuse to replace generated files")
+    _add_extra_args(apply_parser)
     _add_logging(apply_parser)
     apply_parser.set_defaults(func=cmd_apply_review)
 

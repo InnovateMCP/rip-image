@@ -61,8 +61,14 @@ def _ratio_words(value: float, low: float, high: float) -> str:
     return "moderate"
 
 
-def _placement(center: list[float] | None) -> tuple[str, str]:
+def _text_mode(mode: str) -> bool:
+    return mode != "reference"
+
+
+def _placement(center: list[float] | None, mode: str = "text") -> tuple[str, str]:
     if not center:
+        if _text_mode(mode):
+            return "centred in the frame", "at the measured subject scale"
         return "the subject in the reference position", "the reference scale"
     cx, cy = center
     if cx < 0.38:
@@ -88,9 +94,11 @@ def _placement(center: list[float] | None) -> tuple[str, str]:
     return h, v
 
 
-def _subject_anchor(a: AnalysisResult) -> str:
+def _subject_anchor(a: AnalysisResult, mode: str = "text") -> str:
     if a.semantic and a.semantic.main_subject:
         return _clean_sentence(a.semantic.main_subject) or "the primary subject"
+    if _text_mode(mode):
+        return "a single primary subject"
     return "the primary subject of the reference image"
 
 
@@ -101,7 +109,7 @@ def _style_noun(a: AnalysisResult) -> str:
 def _palette_text(a: AnalysisResult) -> str:
     dom = a.colors.dominant_colors
     if not dom:
-        return "the measured palette of the reference"
+        return "the measured palette"
     main = ", ".join(f"{s.name} {s.hex} at about {s.share * 100:.0f}%" for s in dom)
     text = f"dominant palette {main}"
     if a.colors.secondary_colors:
@@ -176,8 +184,13 @@ def _semantic_or_none(a: AnalysisResult, field: str) -> str | None:
     return None
 
 
-def build_sections(a: AnalysisResult, knowledge: dict[str, Any] | None = None) -> dict[str, str]:
+def build_sections(
+    a: AnalysisResult,
+    knowledge: dict[str, Any] | None = None,
+    extra_features: str | None = None,
+) -> dict[str, str]:
     knowledge = knowledge or {}
+    extra = _clean_sentence(extra_features)
     sem = a.semantic
     subject = _subject_anchor(a)
     style_noun = _style_noun(a)
@@ -366,7 +379,11 @@ def build_sections(a: AnalysisResult, knowledge: dict[str, Any] | None = None) -
     fidelity_parts = [
         "Use the reference image as the authoritative source for subject identity, pose, placement, scale, crop, lighting direction, background layout, colour palette and grade",
         "Preserve the visual hierarchy and the relative positions and sizes of all objects",
-        "Do not add, remove, duplicate or substitute objects, people, text, logos or scenery",
+        (
+            "Do not remove, duplicate or substitute existing objects, people, text, logos or scenery; only add the requested extra features"
+            if extra
+            else "Do not add, remove, duplicate or substitute objects, people, text, logos or scenery"
+        ),
         "Do not change the framing, camera angle or aspect ratio",
         "If a property is not specified above, follow the reference rather than inventing detail",
         "Render a single photographic image, not a collage, illustration, UI mock-up, contact sheet or text overlay",
@@ -377,7 +394,7 @@ def build_sections(a: AnalysisResult, knowledge: dict[str, Any] | None = None) -
         )
     fidelity = _join_sentences(fidelity_parts)
 
-    return {
+    sections = {
         "main_subject": main_subject,
         "subject_identity": identity,
         "placement_scale": placement,
@@ -395,6 +412,9 @@ def build_sections(a: AnalysisResult, knowledge: dict[str, Any] | None = None) -
         "aspect_ratio": aspect,
         "reference_fidelity": fidelity,
     }
+    if extra:
+        sections["extra_features"] = _sentence(f"Requested extra features to add to the image: {extra}")
+    return sections
 
 
 def build_universal(sections: dict[str, str]) -> str:
@@ -402,7 +422,7 @@ def build_universal(sections: dict[str, str]) -> str:
         "main_subject", "subject_identity", "placement_scale", "composition",
         "camera_angle", "lens_perspective", "lighting", "shadows", "background",
         "color_palette", "color_grade", "materials_texture", "depth_of_field",
-        "image_quality", "aspect_ratio", "reference_fidelity",
+        "image_quality", "aspect_ratio", "extra_features", "reference_fidelity",
     ]
     paragraphs = [sections[key].strip() for key in order if sections.get(key, "").strip()]
     return "\n\n".join(paragraphs).strip() + "\n"
@@ -435,7 +455,7 @@ def build_negative(a: AnalysisResult, knowledge: dict[str, Any] | None = None) -
         terms.extend(["flat high-key lighting", "lifted shadows"])
     elif a.colors.tonal_style.startswith("high-key"):
         terms.extend(["dark moody shadows", "underexposed subject"])
-    if a.lighting.rim_light and "not detected" not in a.lighting.rim_light:
+    if a.lighting.rim_light and "rim light visible" in a.lighting.rim_light:
         terms.append("missing rim light")
     if a.composition.symmetry_score >= 0.72:
         terms.append("asymmetric composition")
@@ -457,15 +477,22 @@ def build_negative(a: AnalysisResult, knowledge: dict[str, Any] | None = None) -
     return ", ".join(out) + "\n"
 
 
-def build_adaptations(a: AnalysisResult, universal: str, negative: str) -> dict[str, str]:
+def build_adaptations(
+    a: AnalysisResult,
+    universal: str,
+    negative: str,
+    extra_features: str | None = None,
+) -> dict[str, str]:
     ratio = a.metadata.aspect_ratio
     mj_ratio = ratio if re.fullmatch(r"\d+:\d+", ratio) else f"{a.metadata.width}:{a.metadata.height}"
+    extra = _clean_sentence(extra_features)
     concise = (
         f"{_style_noun(a)} of {_subject_anchor(a)}. "
         f"Subject {_placement(a.subject.center)[0]}, {_placement(a.subject.center)[1]}, occupying about {a.subject.area_share * 100:.0f}% of the frame. "
         f"{a.composition.framing}. Key light {_light_direction(a)}, {a.lighting.contrast_ratio} ratio, {_light_quality(a)}. "
         f"{a.background.texture}; palette {', '.join(f'{s.name} {s.hex}' for s in a.colors.dominant_colors[:3])}. "
         f"{a.camera.depth_of_field}; {a.colors.grading_style}; {a.metadata.aspect_ratio}."
+        + (f" Extra features to add: {extra}." if extra else "")
     )
     return {
         "midjourney": universal.rstrip() + f" --ar {mj_ratio}",
@@ -482,14 +509,17 @@ def generate_prompt(
     analysis: AnalysisResult,
     *,
     knowledge: dict[str, Any] | None = None,
+    extra_features: str | None = None,
 ) -> PromptResult:
-    sections = build_sections(analysis, knowledge)
+    extra = _clean_sentence(extra_features)
+    sections = build_sections(analysis, knowledge, extra_features=extra)
     universal = build_universal(sections)
     negative = build_negative(analysis, knowledge)
-    adaptations = build_adaptations(analysis, universal, negative)
+    adaptations = build_adaptations(analysis, universal, negative, extra_features=extra)
     return PromptResult(
         universal=universal,
         negative=negative,
+        extra_features=extra,
         sections=sections,
         adaptations=adaptations,
     )

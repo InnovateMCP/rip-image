@@ -10,7 +10,7 @@ htmlcov/
 .env
 .env.local
 out/
-analysis/
+/analysis/
 tests/_out/
 tests/_review/
 *.log
